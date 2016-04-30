@@ -3,6 +3,7 @@
 An OAI-PMH endpoint is by default installed with the LibreCat installation.
 
 BaseURL: http://your_server/oai
+
 MetadataFormats:
 * oai_dc - http://www.openarchives.org/OAI/2.0/oai_dc.xsd
 * oai_datacite - http://schema.datacite.org/meta/kernel-2.2/metadata.xsd
@@ -14,4 +15,5 @@ MetadataFormats:
 ##SRU
 
 BaseURL: http://your_server/sru
+
 Explain: http://your_server/sru?operation=explain&version=1.1&recordPacking=xml
