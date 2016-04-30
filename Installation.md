@@ -1,4 +1,4 @@
-Prereqs
+### Prereqs
 
 These are the installation instructions to install LibreCat on 6.X
 
@@ -23,6 +23,7 @@ Install the following packages with 'yum install':
 * libgearman-devel
 * gearmand
 
+### Installation steps
 Install the MySQL database:
 
 ```bash
