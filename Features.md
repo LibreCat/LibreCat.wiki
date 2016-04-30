@@ -57,6 +57,9 @@ The authentication is pluggable to local needs. By default a standalone and LDAP
 ##I18N
 The interface is multilingual and support currently German and English out of the box.
 
+##Storage Backend
+A pluggable storage backend is available. Examples for a file based, Bagit based and Fedora Commons 3.X based storage are shipped with the code.
+
 ##OAI-PMH
 
 An OAI-PMH endpoint is by default installed with the LibreCat installation.
