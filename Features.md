@@ -1,6 +1,12 @@
 ##Drag and Drop
 Submit a publication by drag and drop into the web browser.
 
+##Copycat
+Add new publication using a public identifier:
+* DOI
+* Pubmed ID
+* Arxiv ID
+
 ##Google Scholar support
 All publication pages contain the required HTML headers meta-tags to allow for a better indexation in Google Scholar. View the HTML source code of a publication page.
 
