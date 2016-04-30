@@ -25,6 +25,9 @@ All publications have citation styles available for:
 ##Latex
 Full MathJax Latex support to add mathematical formulas in abstracts and titles.
 
+##I18N
+The interface is multilingual and support currently German and English out of the box.
+
 ##OAI-PMH
 
 An OAI-PMH endpoint is by default installed with the LibreCat installation.
