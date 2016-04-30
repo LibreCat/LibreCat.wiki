@@ -10,3 +10,8 @@ MetadataFormats:
 * epicur - http://www.persistent-identifier.de/xepicur/version1.0/xepicur.xsd
 * rdf - http://www.openarchives.org/OAI/2.0/rdf.xsd
 * xMetaDissPlus - http://files.dnb.de/standards/xmetadissplus/xmetadissplus.xsd
+
+##SRU
+
+BaseURL: http://your_server/sru
+Explain: http://your_server/sru?operation=explain&version=1.1&recordPacking=xml
