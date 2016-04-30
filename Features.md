@@ -82,3 +82,6 @@ MetadataFormats:
 BaseURL: http://your_server/sru
 
 Explain: http://your_server/sru?operation=explain&version=1.1&recordPacking=xml
+
+##Open Source
+The LibreCat is open source and shipped with the same license as the Perl language: http://dev.perl.org/licenses/
