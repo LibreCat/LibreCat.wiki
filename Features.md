@@ -32,3 +32,6 @@ All publications have citation styles available for:
 * MLA
 * BibTeX
 * RIS
+
+##Latex
+Full MathJax Latex support to add mathematical formulas in abstracts and titles.
