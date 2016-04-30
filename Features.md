@@ -60,6 +60,9 @@ The interface is multilingual and support currently German and English out of th
 ##Storage Backend
 A pluggable storage backend is available. Examples for a file based, Bagit based and Fedora Commons 3.X based storage are shipped with the code.
 
+##Command line support
+With Catmandu and the librecat command line tools data processing and cleaning is possible using UNIX scripts.
+
 ##OAI-PMH
 
 An OAI-PMH endpoint is by default installed with the LibreCat installation.
