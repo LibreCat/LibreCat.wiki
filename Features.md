@@ -1,0 +1,12 @@
+##OAI-PMH
+
+An OAI-PMH endpoint is by default installed with the LibreCat installation.
+
+BaseURL: http://your_server/oai
+MetadataFormats:
+* oai_dc - http://www.openarchives.org/OAI/2.0/oai_dc.xsd
+* oai_datacite - http://schema.datacite.org/meta/kernel-2.2/metadata.xsd
+* mods - http://www.loc.gov/standards/mods/v3/mods-3-0.xsd
+* epicur - http://www.persistent-identifier.de/xepicur/version1.0/xepicur.xsd
+* rdf - http://www.openarchives.org/OAI/2.0/rdf.xsd
+* xMetaDissPlus - http://files.dnb.de/standards/xmetadissplus/xmetadissplus.xsd
