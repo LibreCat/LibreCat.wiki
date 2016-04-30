@@ -51,6 +51,9 @@ All publications have citation styles available for:
 ##Latex
 Full MathJax Latex support to add mathematical formulas in abstracts and titles.
 
+##Authentication
+The authentication is pluggable to local needs. By default a standalone and LDAP based mechanism is available.
+
 ##I18N
 The interface is multilingual and support currently German and English out of the box.
 
