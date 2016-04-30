@@ -109,8 +109,12 @@ Create a copy of the local settings and change it as needed:
 cp catmandu.local.yml-example catmandu.local.yml
 ```
 
+### Start the daemon
+
 Boot the development server Your application is now running on http://localhost:5001
 
 ```bash
 ./boot.sh
 ```
+
+In the web application a super user 'einstein' is available with password 'einstein'.
