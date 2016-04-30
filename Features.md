@@ -1,24 +1,25 @@
 ##Record Types:
+
 * Publications
-** Book
-** Book (Editor)
-** Book Chapter
-** Book Review
-** Conference Abstract
-** Conference (Editor)
-** Conference Paper
-** Dissertation
-** Encyclopedia Article
-** Journal Article
-** Special Issue
-** Newspaper Article
-** Preprint
-** Report
-** Translation
-** Translation (Section)
-** Working Paper
-** Thesis
-** Research Data
+ * Book
+ * Book (Editor)
+ * Book Chapter
+ * Book Review
+ * Conference Abstract
+ * Conference (Editor)
+ * Conference Paper
+ * Dissertation
+ * Encyclopedia Article
+ * Journal Article
+ * Special Issue
+ * Newspaper Article
+ * Preprint
+ * Report 
+ * Translation
+ * Translation (Section)
+ * Working Paper
+ * Thesis
+ * Research Data
 * Project
 * Award
 * Research Group
