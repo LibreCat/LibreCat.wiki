@@ -1,5 +1,7 @@
-### [[Roadmap]]
+## Table of contents
 
-### Developer's Documentation
+* [[Installation]]
+* [[Roadmap]]
+* Developer's Documentation
 
 - [[Test environment]]
