@@ -1,3 +1,24 @@
+##Drag and Drop
+Submit a publication by drag and drop into the web browser.
+
+##Google Scholar support
+All publication pages contain the required HTML headers meta-tags to allow for a better indexation in Google Scholar. View the HTML source code of a publication page.
+
+##Citation Styles
+All publications have citation styles available for:
+* AMA
+* APA
+* Frontiers
+* Harvard
+* IEEE
+* LNCS
+* MLA
+* BibTeX
+* RIS
+
+##Latex
+Full MathJax Latex support to add mathematical formulas in abstracts and titles.
+
 ##OAI-PMH
 
 An OAI-PMH endpoint is by default installed with the LibreCat installation.
@@ -17,21 +38,3 @@ MetadataFormats:
 BaseURL: http://your_server/sru
 
 Explain: http://your_server/sru?operation=explain&version=1.1&recordPacking=xml
-
-##Google Scholar support
-All publication pages contain the required HTML headers meta-tags to allow for a better indexation in Google Scholar. View the HTML source code of a publication page.
-
-##Citation Styles
-All publications have citation styles available for:
-* AMA
-* APA
-* Frontiers
-* Harvard
-* IEEE
-* LNCS
-* MLA
-* BibTeX
-* RIS
-
-##Latex
-Full MathJax Latex support to add mathematical formulas in abstracts and titles.
