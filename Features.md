@@ -17,3 +17,6 @@ MetadataFormats:
 BaseURL: http://your_server/sru
 
 Explain: http://your_server/sru?operation=explain&version=1.1&recordPacking=xml
+
+##Google Scholar support
+All publication pages contain the required HTML headers meta-tags to allow for a better indexation in Google Scholar. View the HTML source code of a publication page.
