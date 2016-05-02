@@ -1,6 +1,6 @@
 ### Prereqs
 
-These are the installation instructions to install LibreCat on 6.X
+These are the installation instructions to install LibreCat on CentOS 6.X
 
 Install the following packages with 'yum install':
 
