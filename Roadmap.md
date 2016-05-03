@@ -4,11 +4,11 @@
 
 ## FileStore
 
-- [ ] abstraction layer
-- [ ] filestores
-  - [ ] Simple
-  - [ ] BagIt
-  - [ ] FedoraCommons 
+- [x] abstraction layer
+- [x] filestores
+  - [x] Simple
+  - [x] BagIt
+  - [x] FedoraCommons 
 - [ ] interaction with GUI
 
 ## MDStore
@@ -18,10 +18,10 @@
 
 ## Job server & job queue
 
-- [ ] using Gearman
-- [ ] jobs
-  - [ ] uploader
-  - [ ] image resizer
-  - [ ] indexer
+- [x] using Gearman
+- [x] jobs
+  - [x] uploader
+  - [x] image resizer
+  - [x] indexer
   - [ ] logger
-  - [ ] mailer
+  - [x] mailer
