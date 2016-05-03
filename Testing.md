@@ -2,8 +2,6 @@ Every new code contribution should be accompanied by tests. This document descri
 
 The structure of the test suite follows the structure of the software:
 
-#```
-
 ```bash
 $ tree t/
 t
