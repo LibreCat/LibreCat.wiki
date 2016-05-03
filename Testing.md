@@ -4,13 +4,51 @@ The structure of the test suite follows the structure of the software:
 
 #```
 
-```
+```bash
 $ tree t/
-
+t
+├── lib
+│   └── LibreCatTest.pm
+├── LibreCat
+│   ├── Auth
+│   │   ├── Bag.t
+│   │   ├── LDAP.t
+│   │   └── Multi.t
+│   ├── Auth.t
+│   ├── CLI.t
+│   ├── Cmd
+│   │   ├── award.t
+│   │   ├── department.t
+│   │   ├── project.t
+│   ├── Cmd.t
+│   ├── FileStore
+│   │   ├── BagIt.t
+│   │   ├── FedoraCommons.t
+│   │   └── Simple.t
+│   ├── FileStore.t
+│   ├── Validator.t
+│   ├── Worker
+│   │   ├── DataCite.t
+│   │   ├── ImageResizer.t
+│   │   └── Mailer.t
+│   └── Worker.t
+└── web
 ```
 
-The directory `t/lib` contains all common ..
+The directory `t/lib` contains all common testing utilities and testing functions. `t/LibreCat` is the home of all tests of LibreCat modules and `t/web` contains all Dancer tests.
 
-### Links
+Running the test is then as simple as
+
+```
+$ prove -rl t/
+```
+
+or if you'd like to test e.g. all the filestores only:
+
+```
+$ prove -rl t/LibreCat/FileStore
+```
+
+### Links on Perl testing
 - http://ovid.github.io/zen-of-test-suites/
 - http://kablamo.org/slides-perl-testing/#/
