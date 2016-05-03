@@ -6,7 +6,7 @@
 
 - [ ] abstraction layer
 - [ ] filestores
-  - [] Simple
+  - [ ] Simple
   - [ ] BagIt
   - [ ] FedoraCommons 
 - [ ] interaction with GUI
