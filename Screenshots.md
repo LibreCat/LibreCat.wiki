@@ -4,6 +4,9 @@
 ### Publication list
 [[images/publications.png]]
 
+### Publication full view
+[[images/publication.png]]
+
 ### Authors list
 [[images/authors.png]]
 
