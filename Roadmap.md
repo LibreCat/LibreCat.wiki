@@ -2,6 +2,15 @@
 
 (should be sorted by priority)
 
+## Feature layering
+- [ ] abstraction where layout files are stored, how they can override/add-to existing templates
+- [ ] abstraction of optional features
+
+## MDStore
+
+- [ ] abstraction layer needed?
+- [ ] separate storing and indexing
+
 ## FileStore
 
 - [x] abstraction layer
@@ -10,11 +19,6 @@
   - [x] BagIt
   - [x] FedoraCommons 
 - [ ] interaction with GUI
-
-## MDStore
-
-- [ ] abstraction layer needed?
-- [ ] separate storing and indexing
 
 ## Job server & job queue
 
