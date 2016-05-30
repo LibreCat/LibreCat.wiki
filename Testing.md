@@ -6,7 +6,7 @@ The structure of the test suite follows the structure of the software:
 $ tree t/
 t
 ├── lib
-│   └── LibreCatTest.pm
+│   └── TestHeader.pm
 ├── LibreCat
 │   ├── Auth
 │   │   ├── Bag.t
