@@ -6,7 +6,7 @@
 - [ ] abstraction where layout files are stored, how they can override/add-to existing templates
 - [ ] abstraction of optional features
 
-## MDStore
+## Metadata Store
 
 - [ ] abstraction layer needed?
 - [ ] separate storing and indexing
