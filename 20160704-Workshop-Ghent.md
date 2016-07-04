@@ -63,3 +63,4 @@ Bielefeld:
 * Support facets on phase queries . Better URI escaping in the templates needed
 * Handle server + handle support
 * Allow ORCID , CAS, OAuth authentication
+* Push+Pull records to/from ORCID
