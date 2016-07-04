@@ -1,0 +1,42 @@
+Librecat Workshop Notes
+
+
+
+1. Introduction
+
+Göttingen: 
+    - need a running system by the end of the year ; 
+        - start with a first upload of "fact science" data in October 2016
+        - invite users to check the data by email
+        - have data reusable for grant submission deadline in January 2017
+    - issues: how to stay in sync with CRIS system (no API defined yet)
+        - a commercial company is in charge of CRIS plugins
+
+Bielefeld:
+    - in production on a separate branch
+    - dev branch does not have features that require conversion fast
+        - interaction with CRIS systems will be the first
+
+
+2. Agenda
+
+- role of catmandu
+- state of current librecat
+- filestores
+- solr or elasticsearch
+- ...
+
+
+
+
+3. Schedule for version 1.0
+
+- local layouts
+- I18N
+- pluggable architecture
+- workflows, e.g. validate fields, follow-up actions
+
+
+4. Nice to have
+
+- 
