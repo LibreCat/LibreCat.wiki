@@ -39,4 +39,5 @@ Bielefeld:
 
 4. Nice to have
 
-- 
+- Continuous integration tests
+- Documentation how to enter the project (branches, versions)
