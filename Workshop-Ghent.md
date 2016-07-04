@@ -41,3 +41,4 @@ Bielefeld:
 
 - Continuous integration tests
 - Documentation how to enter the project (branches, versions)
+- Switch Bootstap to other frameworks? Support of disabled
