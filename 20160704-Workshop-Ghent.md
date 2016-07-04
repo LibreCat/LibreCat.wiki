@@ -69,3 +69,11 @@ Bielefeld:
 * Access to a specific version of a record on a date (e.g. the 2015-05-03 version of record 12313)
 * Finish the Memento plugin for Plack
 * Add versioning for the FileStore
+
+#5 Todo September 1th
+
+* Master version
+* Neutral (=unbranded + hardcoded bielefeld leftovers gone)
+* Backport productions fixes into dev (and master)
+* Documentation: installation guide , schema (what fields are expected) , layer + customization , how to add to development , coding style
+* Bielfeld/Göttingen meeting
