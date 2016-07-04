@@ -60,3 +60,4 @@ Bielefeld:
 * Thoughts on using Dancer? Or provide a clean backend API
 * Scenarios how to deploy the software using , git, puppet etc..
 * Upgrade to ElasticSearch 2.0
+* Support facets on phase queries . Better URI escaping in the templates needed
