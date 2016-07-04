@@ -37,7 +37,7 @@ Bielefeld:
 * state of current librecat
 * demonstration of LibreCat::Worker and command line tools
 * demonstration of layered templates
-* demonstration of I18N
+* demonstration of I18N (and support for Gettext Local::Maketext)
 * role of catmandu
 * filestores
 * solr or elasticsearch
