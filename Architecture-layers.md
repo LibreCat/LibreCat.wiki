@@ -1,3 +1,5 @@
+## Layers
+
 - web frontend
 
     - HTTP
@@ -27,7 +29,7 @@
 - command line tool `bin/librecat`, that will use the dancer app logic to list, store, export data
 
 
-At any time there will be at least 5 processes running:
+## At any time there will be at least 5 processes running:
 
 - apache or nginx
 - dancer app
@@ -35,10 +37,10 @@ At any time there will be at least 5 processes running:
 - search service
 - gearman
 
-For each kind of worker, there will be one deamon running in the back, e.g. logging, thumbnail creation, sending emails...
+For each kind of worker, there will be a deamon running in the back, e.g. logging, thumbnail creation, sending emails...
 
 
-External open source tools included:
+## External open source tools included:
 
 - For citation formating in styles, we use a CSL server ; needs refactoring to play with the new architecture with a worker.
 
