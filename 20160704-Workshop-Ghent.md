@@ -64,3 +64,4 @@ Bielefeld:
 * Handle server + handle support
 * Allow ORCID , CAS, OAuth authentication
 * Push+Pull records to/from ORCID
+* Field level locking of metadata for editing
