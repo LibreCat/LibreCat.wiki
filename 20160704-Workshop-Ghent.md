@@ -36,7 +36,8 @@ Bielefeld:
 
 * state of current librecat
 * demonstration of LibreCat::Worker and command line tools
-* demomstration of layered templates
+* demonstration of layered templates
+* demonstration of I18N
 * role of catmandu
 * filestores
 * solr or elasticsearch
