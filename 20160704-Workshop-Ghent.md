@@ -36,6 +36,8 @@ Bielefeld:
 
 * state of current librecat
 * demonstration of LibreCat::Worker and command line tools
+* demomstration of layered templates
+** add a 'layers' parameter in the configuration with a list of directories to use for templates/publics files
 * role of catmandu
 * filestores
 * solr or elasticsearch
