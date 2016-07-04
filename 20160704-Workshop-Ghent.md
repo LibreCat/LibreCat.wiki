@@ -19,42 +19,39 @@
 ## Introduction
 
 Göttingen: 
-    - need a running system by the end of the year ; 
-        - start with a first upload of "fact science" data in October 2016
-        - invite users to check the data by email
-        - have data reusable for grant submission deadline in January 2017
-    - issues: how to stay in sync with CRIS system (no API defined yet)
-        - a commercial company is in charge of CRIS plugins
+
+* need a running system by the end of the year ; 
+ * start with a first upload of "fact science" data in October 2016
+ * invite users to check the data by email
+ * have data reusable for grant submission deadline in January 2017
+* issues: how to stay in sync with CRIS system (no API defined yet)
+ * a commercial company is in charge of CRIS plugins
 
 Bielefeld:
-    - in production on a separate branch
-    - dev branch does not have features that require conversion fast
-        - interaction with CRIS systems will be the first
+* in production on a separate branch
+* dev branch does not have features that require conversion fast 
+  * interaction with CRIS systems will be the first
+
+## Agenda
+
+* state of current librecat
+* demonstration of LibreCat::Worker and command line tools
+* role of catmandu
+* filestores
+* solr or elasticsearch
+* ...
+
+## Schedule for version 1.0
+
+* local layouts
+* I18N
+* pluggable architecture
+* workflows, e.g. validate fields, follow-up actions
 
 
-2. Agenda
+## 4. Nice to have
 
-- state of current librecat
-- demonstration of LibreCat::Worker and command line tools
-- role of catmandu
-- filestores
-- solr or elasticsearch
-- ...
-
-
-
-
-3. Schedule for version 1.0
-
-- local layouts
-- I18N
-- pluggable architecture
-- workflows, e.g. validate fields, follow-up actions
-
-
-4. Nice to have
-
-- Continuous integration tests
-- Documentation how to enter the project (branches, versions)
-- Switch Bootstap to other frameworks? Support of disabled
-- Thoughts on using Dancer? Or provide a clean backend API
+* Continuous integration tests
+* Documentation how to enter the project (branches, versions)
+* Switch Bootstap to other frameworks? Support of disabled
+* Thoughts on using Dancer? Or provide a clean backend API
