@@ -65,3 +65,4 @@ Bielefeld:
 * Allow ORCID , CAS, OAuth authentication
 * Push+Pull records to/from ORCID
 * Field level locking of metadata for editing
+* Access to a specific version of a record on a date (e.g. the 2015-05-03 version of record 12313)
