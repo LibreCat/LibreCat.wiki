@@ -70,7 +70,7 @@ Bielefeld:
 * Finish the Memento plugin for Plack
 * Add versioning for the FileStore
 
-#5 Todo September 1th
+# Todo September 1st
 
 * Master version
 * Neutral (=unbranded + hardcoded bielefeld leftovers gone)
