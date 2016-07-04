@@ -34,8 +34,9 @@ Bielefeld:
 
 2. Agenda
 
-- role of catmandu
 - state of current librecat
+- demonstration of LibreCat::Worker and command line tools
+- role of catmandu
 - filestores
 - solr or elasticsearch
 - ...
