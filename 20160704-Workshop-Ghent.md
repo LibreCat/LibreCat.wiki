@@ -50,6 +50,7 @@ Bielefeld:
 * I18N
 * pluggable architecture
 * workflows, e.g. validate fields, follow-up actions
+* documentation , documentation, documentation ,documentation
 
 
 ## 4. Nice (must)/(to)  have
