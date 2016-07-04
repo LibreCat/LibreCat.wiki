@@ -52,7 +52,7 @@ Bielefeld:
 * workflows, e.g. validate fields, follow-up actions
 
 
-## 4. Nice to have
+## 4. Nice (or must)/(to)  have
 
 * Continuous integration tests
 * Documentation how to enter the project (branches, versions)
@@ -61,3 +61,4 @@ Bielefeld:
 * Scenarios how to deploy the software using , git, puppet etc..
 * Upgrade to ElasticSearch 2.0
 * Support facets on phase queries . Better URI escaping in the templates needed
+* Handle server + handle support
