@@ -38,6 +38,7 @@ Bielefeld:
 * demonstration of LibreCat::Worker and command line tools
 * demonstration of layered templates
 * demonstration of I18N (and support for Gettext, Local::Maketext and CSV)
+* introduction into Göttingen CDStar file store (based on CouchDB)
 * role of catmandu
 * filestores
 * solr or elasticsearch
