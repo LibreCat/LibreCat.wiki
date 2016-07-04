@@ -55,3 +55,4 @@ Bielefeld:
 * Documentation how to enter the project (branches, versions)
 * Switch Bootstap to other frameworks? Support of disabled
 * Thoughts on using Dancer? Or provide a clean backend API
+* Scenarios how to deploy the software using , git, puppet etc..
