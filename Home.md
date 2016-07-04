@@ -1,6 +1,7 @@
 ## Table of contents
 
 * [[Features]]
+* [[Architecture-layers]]
 * [[Screenshots]]
 * [[Installation]]
 * [[Deployment]]
