@@ -1,8 +1,22 @@
-Librecat Workshop Notes
+## Participants
+
+* Uni Göttingen
+    * Daniel Beucke
+    * Peter Kiraly
+    * Arash Samadi
+    * Nils Windisch
+
+* Uni Bielefeld
+    * Petra Kohorst
+    * Vitali Peil
+
+* Universiteit Gent
+	* Nicolas Franck
+	* Patrick Hochstenbach
+	* Nicolas Steenlant
 
 
-
-1. Introduction
+## Introduction
 
 Göttingen: 
     - need a running system by the end of the year ; 
