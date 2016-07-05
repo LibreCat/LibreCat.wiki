@@ -1,27 +1,24 @@
+Follow the installation steps below to install the first pre-release of LibreCat. The installation steps
+below assume a [CentOS](https://www.centos.org/) based installation. 
+
+### Download
+
+LibreCat is still under heavy development. In the next months, until September 1st 2016, the development teams
+will work towards a first release of the software. Until that date it is advised to install the 
+'dev' branch of LibreCat available at: https://github.com/LibreCat/LibreCat/tree/dev
+
+    $ sudo bash
+    # cd /opt
+    # git clone https://github.com/LibreCat/LibreCat.git librecat
+
 ### Prereqs
 
-These are the installation instructions to install LibreCat on CentOS 6.X
+To be able to compile LibreCat and run the system some RPM packages are require, which can be installed
+with the 'yum' command:
 
-Install the following packages with 'yum install':
-
-* expat-devel
-* expat
-* openssl-devel
-* openssl
-* libxml2
-* libxml2-devel
-* libxslt
-* libxslt-devel
-* gdbm
-* gdbm-devel
-* ImageMagick
-* mysql
-* mysql-server
-* mysql-devel
-* mysql-libs
-* libgearman
-* libgearman-devel
-* gearmand
+    # yum install -y expat-devel expat openssl-devel openssl libxml2 libxml2-devel \
+                     libxslt libxslt-devel gdbm gdbm-devel ImageMagick mysql mysql-server \
+                     mysql-devel mysql-libs libgearman libgearman-devel gearmand
 
 ### Installation steps
 Install the MySQL database:
