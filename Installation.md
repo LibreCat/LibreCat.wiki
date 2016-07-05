@@ -1,15 +1,15 @@
-Follow the installation steps below to install the first pre-release of LibreCat. The installation steps
-below assume a [CentOS](https://www.centos.org/) based installation. 
-
-### Download
 
 LibreCat is still under heavy development. In the next months, until September 1st 2016, the development teams
 will work towards a first release of the software. Until that date it is advised to install the 
 'dev' branch of LibreCat available at: https://github.com/LibreCat/LibreCat/tree/dev
 
+Follow the installation steps below to install the first pre-release of LibreCat. The installation steps
+below assume a [CentOS](https://www.centos.org/) based installation. 
+
+### Download
+
     $ sudo bash
-    # cd /opt
-    # git clone https://github.com/LibreCat/LibreCat.git librecat
+    $ git clone https://github.com/LibreCat/LibreCat.git librecat
 
 ### Prereqs
 
@@ -18,100 +18,69 @@ with the 'yum' command:
 
     # yum install -y expat-devel expat openssl-devel openssl libxml2 libxml2-devel \
                      libxslt libxslt-devel gdbm gdbm-devel ImageMagick mysql mysql-server \
-                     mysql-devel mysql-libs libgearman libgearman-devel gearmand
+                     mysql-devel mysql-libs libgearman libgearman-devel gearmand java-1.7.0-openjdk
 
-### Installation steps
-Install the MySQL database:
+### ElasticSearch
 
-```bash
-chkconfig --level 2345 mysqld on
-service mysqld start
-/usr/bin/mysqladmin -u root password '<NEWPASSWORD>'
-```
+An ElasticSearch 1.X version needs to be available on the system. At this time of writing ElasticSearch 2.X
+isn't yet supporter (due to changes in the REST API and handling of facets). Follow the steps below to add
+ElasticSearch 1.7 on your server:
 
-Install the Gearman daemon:
+Run the following command to import the Elasticsearch public GPG key into rpm:
 
-```bash
-chkconfig --level 2345 gearmand on
-service gearmand start
-```
+    # rpm --import http://packages.elastic.co/GPG-KEY-elasticsearch
 
-Install a 1.4.X version of ElasticSearch. Older 0.9 versions of ElasticSearch shipped by CentOS for example **will not work**.
+Create a new yum repository for ElasticSearch:
 
-```bash
-cat > /etc/yum.repos.d/elasticsearch-1.4.repo <<EOF
-[elasticsearch-1.4]
-name=Elasticsearch repository for 1.4.x packages
-gpgkey=http://packages.elasticsearch.org/GPG-KEY-elasticsearch
-enabled=1
-baseurl=http://packages.elasticsearch.org/elasticsearch/1.4/centos
-gpgcheck=1
-EOF
-```
+    # cat > /etc/yum.repos.d/elasticsearch-1.7.repo <<EOF
+    [elasticsearch-1.7]
+    name=Elasticsearch repository for 1.7.x packages
+    baseurl=http://packages.elastic.co/elasticsearch/1.7/centos
+    gpgcheck=1
+    gpgkey=http://packages.elastic.co/GPG-KEY-elasticsearch
+    enabled=1
+    EOF
 
-```bash
-sudo yum install -y java-1.7.0-openjdk elasticsearch
-chkconfig --add elasticsearch
-service elasticsearch start
-```
+And install the package:
 
-Edit your .profle and specify the path to your LibreCat installation:
+    # yum -y install elasticsearch
 
-```bash
-# Edit .profile add :
-# BEGIN TEXT vvvvvvvvvvvvvvv
-   export LIBRECATHOME=~/LibreCat
-   export PERLHOME=/usr
-   export PATH=${LIBRECATHOME}/local/bin:${PERLHOME}/bin:${PATH}
-   export PERL5LIB=${LIBRECATHOME}/local/lib/perl5:${LIBRECATHOME}/lib
-# END TEXT ^^^^^^^^^^^^^^^
-# Reload the .profile file
-source ~/.profile
-```
+Make sure the ElasticSearch service starts at boot time and is up and running:
 
-Go into the LibreCat directory and install all packages with Carton:
+    # chkconfig --add elasticsearch
+    # service elasticsearch start
 
-```bash
-cd $LIBRECATHOME
-cpan App::cpanminus
-cpanm Carton
-carton install
-```
+### MySQL
 
-Create the MySQL databases and tables:
+Install the MySQL database and set an administrative password:
 
-```bash
-mysql -u root -p < devel/mysql.sql
-mysql -u root -p librecat_system < devel/librecat_system.sql
-mysql -u root -p librecat_backup < devel/librecat_backup.sql
-mysql -u root -p librecat_metrics < devel/librecat_metrics.sql
-```
+    # chkconfig --level 2345 mysqld on
+    # service mysqld start
+    # /usr/bin/mysqladmin -u root password 'NEWPASSWORD'
 
-Generate the GUI forms:
+Where 'NEWPASSWORD' is a password you want to use for the database .
 
-```bash
-bin/generate_forms.pl
-```
+### Gearman
 
-Create a basic setup of the database:
+Start the Gearman daemon and make sure it is running at boot time:
 
-```bash
-./index.sh drop
-./index.sh create
-```
+    # chkconfig --level 2345 gearmand on
+    # service gearmand start
 
-Create a copy of the local settings and change it as needed:
+### Perl
 
-```bash
-cp catmandu.local.yml-example catmandu.local.yml
-```
+The LibreCat systems assumes a recent version of Perl installed on the system (version 5.10 or better). The development
+team in Bielefeld and Lund use the [plenv](https://github.com/tokuhirom/plenv) Perl binary manager to install a very
+recent versions of Perl (version 5.20 or better). Follow the steps below to install plenv:
 
-### Start the daemon
+Checkout and install plenv:
 
-Boot the development server Your application is now running on http://localhost:5001
+    $ git clone https://github.com/tokuhirom/plenv.git ~/.plenv
+    $ echo 'export PATH="$HOME/.plenv/bin:$PATH"' >> ~/.bash_profile
+    $ echo 'eval "$(plenv init -)"' >> ~/.bash_profile
+    $ exec $SHELL -l
+    $ git clone https://github.com/tokuhirom/Perl-Build.git ~/.plenv/plugins/perl-build/
 
-```bash
-./boot.sh
-```
+Now a recent version of Perl can be installed and compiled:
 
-In the web application a super user 'einstein' is available with password 'einstein'.
+    $ plenv install 5.20.2
