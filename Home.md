@@ -4,6 +4,7 @@
 * [[Configuration]]
 * [[Layers]]
 * [[Deployment]]
+* [[Upgrade]]
 * Developer's Documentation
   * [[Roadmap]]
   * [[Testing]]
