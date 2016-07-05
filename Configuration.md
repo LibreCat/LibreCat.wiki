@@ -74,3 +74,21 @@ the result of the merging process use the 'catmandu config' command:
 Or, if you prefer a YAML output:
 
     $ catmandu config to YAML
+
+A special key '_prefix' can be used in configuration files to ease the burden of typing very deep paths. These
+two configuration files are equivalent:
+
+    ---
+    my:
+     deep:
+       path: 1234
+       test: 5678
+
+and
+ 
+    ---
+    _prefix:
+       my: 
+        deep:
+    path: 1234
+    test: 5678
