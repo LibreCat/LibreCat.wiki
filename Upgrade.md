@@ -2,15 +2,15 @@ When working with a GitHub clone of the LibreCat code at regular intervals new f
 
 Pull in the latest changes to the LibreCat code:
 
-   $ cd ${HOME}/LibreCat
-   $ git pull
+    $ cd ${HOME}/LibreCat
+    $ git pull
 
 To check if all the Perl dependencies are still up-to-date run the 'carton' command:
 
-   $ carton
+    $ carton
 
 There might be changes to the HTML forms. They can be recreated using the 'generate_forms.pl' command:
 
-   $ bin/generate_forms.pl
+    $ bin/generate_forms.pl
 
 Check the 'catmandu.local.yml-example' file for any new configuration options that need to added your 'catmandu.local.yml' file.
