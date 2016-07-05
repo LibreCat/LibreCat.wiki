@@ -65,7 +65,7 @@ Start the Gearman daemon and make sure it is running at boot time:
 ### Perl
 
 The LibreCat systems assumes a recent version of Perl installed on the system (version 5.10 or better). The development
-team in Bielefeld and Lund use the [plenv](https://github.com/tokuhirom/plenv) Perl binary manager to install a very
+team in Bielefeld and Ghent use the [plenv](https://github.com/tokuhirom/plenv) Perl binary manager to install a very
 recent versions of Perl (version 5.20 or better). Follow the steps below to install plenv:
 
 Checkout and install plenv:
