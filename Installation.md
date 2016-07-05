@@ -88,13 +88,22 @@ LibreCat has many CPAN dependencies, they can be easiest installed using 'cpanm'
 
 ### Download and Compile
 
-    $ git clone https://github.com/LibreCat/LibreCat.git librecat
+    $ git clone https://github.com/LibreCat/LibreCat.git
 
 In the 'librecat' directory the 'carton' command can now be executed to download all CPAN dependencies as listed in the 'cpanfile':
 
-    $ cd ${HOME}/librecat
+    $ cd ${HOME}/LibreCat
     $ ls -ld cpanfile
     $ carton
 
+Add your '.bash_profile' and add the following lines to be able to execute the LibreCat command line tools:
 
+    $ vi ~/.bash_profile
 
+    export LIBRECATHOME=${HOME}/LibreCat
+    export PATH=${LIBRECATHOME}/local/bin:${PATH}
+    export PERL5LIB=${LIBRECATHOME}/local/lib/perl5:${LIBRECATHOME}/lib
+
+And reload your profile:
+
+    $ source ~/.bash_profile
