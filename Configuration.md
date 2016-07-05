@@ -31,3 +31,46 @@
 * *cpanfile* - all CPAN dependencies
 * *index.sh* - script to create sample records in the LibreCat databases
 * *log4perl.conf* - log4perl configuration file
+
+### Configuration files
+
+LibreCat configuration options are set in the *catmandu.[...].yml* files for all Perl modules in the **lib** and **bin** directories and the *config.yml* for the Dancer application. 
+
+All *catmandu.[...].yml* files are merged when used in Perl and web applications. It makes no difference if configurations are stored in one or the other  *catmandu.[...].yml* file. One can overwrite existing configurations using two methods:
+
+1. Create a catmandu.local.yml file. This will be read after all other configurations are loaded.
+2. Create a catmandu.[...].yml file with a name that gets alphabetically sorted last. E.g. catmandu.zzzz.yml
+
+For instance, if the catmandu.foo.yml file contains:
+
+    ---
+    foo:
+      bar:
+       test: 123
+       name: Librecat
+
+And the catmandu.zzzz.yml file contains:
+
+    ---
+    foo:
+      bar:
+        test: 456
+        rest: 789
+
+Then as a result of the merging process, the Perl modules will see as configuration options:
+
+    ---
+    foo:
+      bar:
+        test: 456
+        rest: 789
+        name: Librecat
+
+It is easy to add and change configuration options this way, it can be hard to delete an option. To see
+the result of the merging process use the 'catmandu config' command:
+
+    $ catmandu config
+
+Or, if you prefer a YAML output:
+
+    $ catmandu config to YAML
