@@ -2,10 +2,12 @@
 
 * [[Installation]]
 * [[Configuration]]
+* [[Layers]]
 * [[Deployment]]
 * Developer's Documentation
   * [[Roadmap]]
   * [[Testing]]
+  * [[Workers]]
 * Events
   * [[20160704-Workshop-Ghent]]
   * [[20160704-Architecture-Layers]]
