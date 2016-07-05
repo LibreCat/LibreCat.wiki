@@ -17,4 +17,4 @@
  * backend
     * forms - HTML form used for cataloging publications
     * generator - HTML templates that used to generate the backend/forms
-* catmandu.*.yml - LibreCat configuration files. All these files are read into memory and merged. The filenames are used to group related configuration options, but these option could be written in any catmandu.*.yml file.
+* catmandu.[...].yml - LibreCat configuration files. All these files are read into memory and merged. The filenames are used to group related configuration options, but these option could be written in any catmandu.[...].yml file.
