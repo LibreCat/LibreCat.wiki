@@ -107,3 +107,21 @@ Add your '.bash_profile' and add the following lines to be able to execute the L
 And reload your profile:
 
     $ source ~/.bash_profile
+
+### Create tables, indexes an forms
+
+LibreCat needs some MySQL tables to store the publications. Create these tables with the Mysql 'root' password created above:
+
+    $ mysql -u root -p < devel/mysql.sql
+    $ mysql -u root -p librecat_system < devel/librecat_system.sql
+    $ mysql -u root -p librecat_backup < devel/librecat_backup.sql
+    $ mysql -u root -p librecat_metrics < devel/librecat_metrics.sql
+
+A basic setup of the ElasticSearch database can be created with the following commands:
+
+    $ ./index.sh drop
+    $ ./index.sh create
+
+All web forms are generated from the configuration file catmandu.forms.yml using the 'generate_forms.pl' command:
+
+    $ bin/generate_forms.pl
