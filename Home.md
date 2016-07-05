@@ -8,5 +8,5 @@
 * Developer's Documentation
   * [[Roadmap]]
   * [[Testing]]
-* [[Events]]
+* Events
   * [[20160704-Workshop-Ghent]]
