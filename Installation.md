@@ -125,3 +125,15 @@ A basic setup of the ElasticSearch database can be created with the following co
 All web forms are generated from the configuration file catmandu.forms.yml using the 'generate_forms.pl' command:
 
     $ bin/generate_forms.pl
+
+### Start LibreCat
+
+To start the LibreCat application a local configuration file needs to be available:
+
+    $ cp catmandu.local.yml-example catmandu.local.yml
+
+Start the development server with the 'boot.sh' script:
+
+    $ ./boot.sh
+
+The application is now available at http://localhost:5001. Login with username 'einstein' and password 'einstein'.
