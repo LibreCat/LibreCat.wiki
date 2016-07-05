@@ -1,20 +1,29 @@
 ### The LibreCat directory tree
 
-* bin - command line tools
-* data - default directory where uploads are stored (see: catmandu.files.yml for the configuration)
-* devel - sample data and mysql tables
-* environments - Perl [Dancer](https://metacpan.org/pod/Dancer) configurations to use in a development or production environment
-* etc - initd and httpd configuration files required when deploying LibreCat in production environments
-* fixes - [Catmandu](https://metacpan.org/pod/Catmandu) fix routines that should be applied to records when exporting or importing data
-* lib - the main LibreCat application code
-* local - all local Perl dependencies managed by (Carton)[https://metacpan.org/pod/Carton] 
-* public - static html files, images, and JavaScript
-* t - Perl test scripts
-* views - Perl [Template Toolkit](https://metacpan.org/pod/Template) HTML templates
- * admin
-    * forms - HTML forms used in the admin interface
-    * generator - HTML templates that used to generate the admin/forms
- * backend
-    * forms - HTML form used for cataloging publications
-    * generator - HTML templates that used to generate the backend/forms
-* catmandu.[...].yml - LibreCat configuration files. All these files are read into memory and merged. The filenames are used to group related configuration options, but these option could be written in any catmandu.[...].yml file.
+* **bin** - command line tools
+ * *app.pl* - the start script for the LibreCat website
+ * *authentication.pl* - a script to test the authentication mechanisms of LibreCat
+ * *generate_forms.pl* - uses the *catmandu.forms.yml* configuration file to generate form in views/admin/forms and views/backend/forms
+ * *librecat* - a command line tool to manage publications, users, file and more
+* **data** - default directory where uploads are stored (see: catmandu.files.yml for the configuration)
+* **devel** - sample data and mysql tables
+* **environments** - Perl [Dancer](https://metacpan.org/pod/Dancer) configurations to use in a development or production environment
+* **etc** - initd and httpd configuration files required when deploying LibreCat in production environments
+* **fixes** - [Catmandu](https://metacpan.org/pod/Catmandu) fix routines that should be applied to records when exporting or importing data
+* **lib** - the main LibreCat application code
+* **local** - all local Perl dependencies managed by (Carton)[https://metacpan.org/pod/Carton] 
+* **public** - static html files, images, and JavaScript
+* **t** - Perl test scripts
+* **views** - Perl [Template Toolkit](https://metacpan.org/pod/Template) HTML templates
+ * **admin**
+    * **forms** - HTML forms used in the admin interface
+    * **generator** - HTML templates that used to generate the admin/forms
+ * **backend**
+    * **forms** - HTML form used for cataloging publications
+    * **generator** - HTML templates that used to generate the backend/forms
+* *app.log* - log4perl log file
+* *boot.sh* - script to start the LibreCat web server
+* *catmandu.[...].yml* - LibreCat configuration files. All these files are read into memory and merged. The filenames are used to group related configuration options, but these option could be written in any catmandu.[...].yml file.
+* *cpanfile* - all CPAN dependencies
+* *index.sh* - script to create sample records in the LibreCat databases
+* *log4perl.conf* - log4perl configuration file
