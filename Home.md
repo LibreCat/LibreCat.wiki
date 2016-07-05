@@ -1,7 +1,7 @@
 ## Table of contents
 
 * [[Installation]]
-* [[Features]]
+* [[Configuration]]
 * [[Deployment]]
 * Developer's Documentation
   * [[Roadmap]]
