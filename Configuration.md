@@ -57,7 +57,7 @@ And the catmandu.zzzz.yml file contains:
         test: 456
         rest: 789
 
-Then as a result of the merging process, the Perl modules will see as configuration options:
+Then, as a result of the merging process, the Perl modules will see as configuration options:
 
     ---
     foo:
