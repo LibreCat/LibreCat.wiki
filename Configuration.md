@@ -11,6 +11,10 @@
 * **etc** - initd and httpd configuration files required when deploying LibreCat in production environments
 * **fixes** - [Catmandu](https://metacpan.org/pod/Catmandu) fix routines that should be applied to records when exporting or importing data
 * **lib** - the main LibreCat application code
+   * **App** - LibreCat controller for the Dancer web application
+   * **LibreCat** - LibreCat backend API
+   * **Catmandu** - Catmandu extensions (which need to live in the Catmandu:: namespace)
+   * **Template** - Template Toolkit extensions (which need to live in the Template:: namespace)
 * **local** - all local Perl dependencies managed by (Carton)[https://metacpan.org/pod/Carton] 
 * **public** - static html files, images, and JavaScript
 * **t** - Perl test scripts
