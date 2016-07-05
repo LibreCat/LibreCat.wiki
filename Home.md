@@ -1,9 +1,9 @@
 ## Table of contents
 
+* [[Installation]]
 * [[Features]]
 * [[Architecture-layers]]
 * [[Screenshots]]
-* [[Installation]]
 * [[Deployment]]
 * Developer's Documentation
   * [[Roadmap]]
