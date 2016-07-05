@@ -6,11 +6,6 @@ will work towards a first release of the software. Until that date it is advised
 Follow the installation steps below to install the first pre-release of LibreCat. The installation steps
 below assume a [CentOS](https://www.centos.org/) based installation. 
 
-### Download
-
-    $ sudo bash
-    $ git clone https://github.com/LibreCat/LibreCat.git librecat
-
 ### Prereqs
 
 To be able to compile LibreCat and run the system some RPM packages are require, which can be installed
@@ -91,9 +86,14 @@ LibreCat has many CPAN dependencies, they can be easiest installed using 'cpanm'
     $ cpanm Carton
     $ plenv rehash
 
-In the 'librecat' directory the 'carton' command can now be executed to download all CPAN depencies as listed in the 'cpanfile':
+### Download and Compile
+
+    $ git clone https://github.com/LibreCat/LibreCat.git librecat
+
+In the 'librecat' directory the 'carton' command can now be executed to download all CPAN dependencies as listed in the 'cpanfile':
 
     $ cd ${HOME}/librecat
+    $ ls -ld cpanfile
     $ carton
 
 
