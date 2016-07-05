@@ -84,3 +84,17 @@ Checkout and install plenv:
 Now a recent version of Perl can be installed and compiled:
 
     $ plenv install 5.20.2
+
+LibreCat has many CPAN dependencies, they can be easiest installed using 'cpanm' and 'Carton' using the following commands:
+
+    $ plenv install-cpanm
+    $ cpanm Carton
+    $ plenv rehash
+
+In the 'librecat' directory the 'carton' command can now be executed to download all CPAN depencies as listed in the 'cpanfile':
+
+    $ cd ${HOME}/librecat
+    $ carton
+
+
+
