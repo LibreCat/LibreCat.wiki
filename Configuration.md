@@ -36,7 +36,7 @@
 
 LibreCat configuration options are set in the *catmandu.[...].yml* files for all Perl modules in the **lib** and **bin** directories and the *config.yml* for the Dancer application. 
 
-All *catmandu.[...].yml* files are merged when used in Perl and web applications. It makes no difference if configurations are stored in one or the other  *catmandu.[...].yml* file. One can overwrite existing configurations using two methods:
+All *catmandu.[...].yml* files are merged when used in Perl applications. It makes no difference if configurations are stored in one or the other  *catmandu.[...].yml* file. One can overwrite existing configurations using two methods:
 
 1. Create a catmandu.local.yml file. This will be read after all other configurations are loaded.
 2. Create a catmandu.[...].yml file with a name that gets alphabetically sorted last. E.g. catmandu.zzzz.yml
