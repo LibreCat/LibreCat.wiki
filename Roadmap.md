@@ -3,7 +3,7 @@
 (should be sorted by priority)
 
 ## Feature layering
-- [ ] abstraction where layout files are stored, how they can override/add-to existing templates
+- [x] abstraction where layout files are stored, how they can override/add-to existing templates
 - [ ] abstraction of optional features
 
 ## Metadata Store
