@@ -15,7 +15,7 @@
    * **LibreCat** - LibreCat backend API
    * **Catmandu** - Catmandu extensions (which need to live in the Catmandu:: namespace)
    * **Template** - Template Toolkit extensions (which need to live in the Template:: namespace)
-* **local** - all local Perl dependencies managed by (Carton)[https://metacpan.org/pod/Carton] 
+* **local** - all local Perl dependencies managed by [Carton](https://metacpan.org/pod/Carton)
 * **public** - static html files, images, and JavaScript
 * **t** - Perl test scripts
 * **views** - Perl [Template Toolkit](https://metacpan.org/pod/Template) HTML templates
