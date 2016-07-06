@@ -12,4 +12,6 @@ _provided by Margo Bargheer (SUB Göttingen)_
 * https://lup.lub.lu.se/search/
 
 ## Well done onboarding (read as: start page) examples:
+_taste is personal if course, but these pages implement some well working concepts_
 * https://www.google.com/docs/about/
+* http://themes.getbootstrap.com/products/marketing
