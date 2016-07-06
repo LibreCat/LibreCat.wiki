@@ -85,6 +85,38 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 
 ## project
 
+| machine name | data type | description |
+| --- | --- | --- |
+| _id | string ("^P[0-9]+$") | |
+| name | string | |
+| acronym | string | |
+| alternative_name | string | |
+| url | string, format: uri | |
+| grant_number | string | |
+| psp_element | string | |
+| description | string | |
+| start_date | string, format: date | |
+| end_date | string, format: date | |
+| date_created | string, format: date-time | |
+| date_updated | string, format: date-time | |
+| affiliation | string | |
+| owner | array | |
+| owner.first_name | string | |
+| owner.last_name | string | |
+| designated_editor | array | |
+| designated_editor.first_name | string | |
+| designated_editor.last_name | string | |
+| principal_investigator | array | |
+| principal_investigator.first_name | string | |
+| principal_investigator.last_name | string | |
+| uni_member | array | |
+| uni_member.first_name | string | |
+| uni_member.last_name | string | |
+| cooperator | array of string | |
+| funder | array of string | |
+| call_identifier | string | |
+| funded | boolean or integer (0 or 1) or string ("0" or "1") | |
+
 ## research_group
 
 | machine name | data type | description |
