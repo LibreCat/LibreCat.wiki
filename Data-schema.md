@@ -69,3 +69,24 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | abtract.lang | string, enumeration: "nl", "eng", "fr", "de" | |
 | abtract.text | string | |
 | language | array of enumerations (iso: "nl", name: "Dutch"; iso: "eng", name: "English"; iso: "fr", name: "French"; iso: "de", name: "German") | |
+
+## researcher
+
+## department
+
+## project
+
+## research_group
+
+| machine name | data type | description |
+| --- | --- | --- |
+| _id | string (pattern: "^RG[0-9]+$") | |
+| name | string | |
+| acronym | string | |
+| start_date | string | |
+| end_date | string | |
+| date_created | string | |
+| date_updated | string | |
+| affiliation | string | |
+| department | array | |
+| department._id | string ("^[0-9]+$") or integer | |
