@@ -4,7 +4,10 @@
 * [[Configuration]]
 * [[Import Data]]
 * [[File Store]]
-* [[Layers]]
+* Customization
+  * [[Layers]]
+  * [[Add/Change Forms]]
+  * [[Add/Change Applicatons]]
 * [[Deployment]]
 * [[Upgrade]]
 * Developer's Documentation
