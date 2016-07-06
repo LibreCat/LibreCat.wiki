@@ -9,3 +9,9 @@ schemas:
      ... // existing settings
      ... // new settings
 ```
+
+As it happens with other configuration files the LibreCat configuration mechanism reads in all configuration files in alphabetical order, so if you choose to use a custom configuration file, be sure that it will be listed as the last file in an alphabetical listings. To test whether your changes are the one LibreCat finally respect (and your settings are not overwritten by another file), you can use the following command line command:
+
+```unix
+catmandu config to YAML
+```
