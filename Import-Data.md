@@ -99,3 +99,5 @@ command:
     added 7
     added 8
     added 9
+
+[TODO: how to upload fulltext content and link it to the metadata record]
