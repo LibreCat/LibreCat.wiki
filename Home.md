@@ -9,6 +9,7 @@
   * [[Layers]]
   * [[Add/Change Forms]]
   * [[Add/Change Applicatons]]
+  * [[Add/Change Fields]]
 * [[Deployment]]
 * [[Upgrade]]
 * Developer's Documentation
