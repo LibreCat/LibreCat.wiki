@@ -2,6 +2,7 @@
 
 * [[Installation]]
 * [[Configuration]]
+* [[Contributing]]
 * [[Import Data]]
 * [[File Store]]
 * Customization
