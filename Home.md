@@ -8,9 +8,9 @@
 * [[File Store]]
 * Customization
   * [[Layers]]
-  * [[Add/Change Forms]]
-  * [[Add/Change Applicatons]]
   * [[Add/Change Fields]]
+  * [[Add/Change Forms]]
+  * [[Add/Change Applications]]
 * [[Deployment]]
 * [[Upgrade]]
 * Developer's Documentation
