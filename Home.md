@@ -3,6 +3,7 @@
 * [[Installation]]
 * [[Configuration]]
 * [[Import Data]]
+* [[File Store]]
 * [[Layers]]
 * [[Deployment]]
 * [[Upgrade]]
