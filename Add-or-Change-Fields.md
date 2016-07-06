@@ -23,7 +23,7 @@ Lets see a concrete example. Here is the definition of the _author_ field (in `c
         full_name: *hn
 ```
 
-Note #1: in yml `&` means a referencable section and `*` means reference. Here `&hn` defined as string type with minimal length as 1 character, and both `last_name` and `full_name` have the same settings.
+Note #1: in yml `&` means a referenceable section and `*` means reference. Here `&hn` defined as string type with minimal length as 1 character, and both `last_name` and `full_name` have the same settings.
 Note #2: at the top of the file there is an important information
 
 ```yml
