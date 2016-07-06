@@ -4,6 +4,7 @@
 * [[Configuration]]
 * [[Contributing]]
 * [[Import Data]]
+  * [[Data schema]]
 * [[File Store]]
 * Customization
   * [[Layers]]
