@@ -37,3 +37,35 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | honoree.last_name | string | |
 | honoree.full_name | string | |
 | honoree.title | string | |
+
+## publication
+
+| machine name | data type | description |
+| --- | --- | --- |
+| _id | string ("^[0-9]+$") or integer | |
+| type | string, enumeration: "original", "book", "book_editor", "book_chapter", "review", "conference_abstract", "conference_editor", "conference", "dissertation", "encyclopedia_article", "journal_article", "journal_editor", "newspaper_article", "patent", "preprint", "report", "translation", "translation_chapter", "working_paper", "bi_dissertation", "research_data" | |
+| date_created | string | |
+| date_submitted | string | |
+| date_updated | string | |
+| doi | string, pattern: ^10[.][0-9]{4,}(?:[.][0-9]+)*/(?:(?!["&'<>])\S)+$ | |
+| author | object | |
+| author.first_name | string | |
+| author.last_name | string | |
+| author.full_name | string | |
+| title | string | |
+| alternativeTitle | string | |
+| publication | string | |
+| publication_identifier | object | |
+| publication_identifier.issn | string, pattern: '^[0-9]{4}-[0-9]{3}[0-9Xx]$' | |
+| publication_status | string, enumeration: "draft", "submitted", "accepted", "inpress", "epub_ahead", "published" | |
+| pubmedID | string (pattern: '^[0-9]+$') or integer | |
+| quality_controlled | boolean or integer (0 or 1) or string ("0" or "1") | |
+| status | string, enumeration: "new", "submitted", "public", "returned", "private" | |
+| department | array or object | |
+| department._id | string (pattern: "^[0-9]+$") or integer | |
+| department.tree._id | string (pattern: "^[0-9]+$") or integer | |
+| year | string (pattern: "^[0-9]+$") or integer | |
+| abtract | array of objects | |
+| abtract.lang | string, enumeration: "nl", "eng", "fr", "de" | |
+| abtract.text | string | |
+| language | array of enumerations (iso: "nl", name: "Dutch"; iso: "eng", name: "English"; iso: "fr", name: "French"; iso: "de", name: "German") | |
