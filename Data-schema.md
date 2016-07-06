@@ -2,15 +2,14 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 
 ## award
 
-|---|---|---|
 | machine name | data type | description |
-|---|---|---|
+| --- | --- | --- |
 | _id | string | |
 | _version | string or integer | |
 | sort_id | string | |
 | oldid | string | |
-| award_id | string, pattern: "^AW[0-9]+$" | |
-| rec_type | string, enumeration: [preis,auszeichnung,akademie,record] | |
+| award_id | string, pattern: "^AW[0-9]+$" | Award identifier |
+| rec_type | string, enumeration: "preis", "auszeichnung", "akademie", "record" | Record type |
 | date_created | string | |
 | date_updated | string | |
 | title | string | |
@@ -30,7 +29,7 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | einrichtung._id | string | |
 | other_university | string | |
 | uni_member | string or integer | |
-| former_member | string, enumeration: ["ja","nein","emeritiert","in Rente"] | |
+| former_member | string, enumeration: "ja", "nein", "emeritiert", "in Rente" | |
 | extern | string or integer | |
 | organization | string | |
 | honoree | object | |
@@ -38,4 +37,3 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | honoree.last_name | string | |
 | honoree.full_name | string | |
 | honoree.title | string | |
-|---|---|---|
