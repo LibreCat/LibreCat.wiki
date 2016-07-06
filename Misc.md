@@ -10,3 +10,6 @@ _provided by Margo Bargheer (SUB Göttingen)_
 * http://publications.lib.chalmers.se/
 * https://biblio.ugent.be/
 * https://lup.lub.lu.se/search/
+
+## Well done onboarding (read as: start page) examples:
+* https://www.google.com/docs/about/
