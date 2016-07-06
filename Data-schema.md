@@ -74,6 +74,15 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 
 ## department
 
+| machine name | data type | description |
+| --- | --- | --- |
+| _id | string ("^[0-9]+$") or integer | |
+| display | string | |
+| layer | integer | |
+| name | string | |
+| tree | array | |
+| tree._id | string ("^[0-9]+$") or integer | |
+
 ## project
 
 ## research_group
