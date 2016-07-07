@@ -21,3 +21,10 @@ A [Gearman Job Server](http://gearman.org/) is available for load balancing some
 
 The complete management of the LibreCat collections (upload, change, edit, delete)  can be 
 handled via the HTML frontend as well as using a suite of command line tools.
+
+Authentication mechanism are pluggable using the [[Authentication]] module. In the current implementation two authentication methods are available:
+
+* Using one of the Metadata Stores
+* Using an LDAP backend
+
+Authentication modules can be chained so that if one authentication method fails an other one can be tried.
