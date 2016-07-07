@@ -6,6 +6,7 @@
 * [[Import Data]]
   * [[Data schema]]
 * [[File Store]]
+* [[CSL Server]]
 * Customization
   * [[Layers]]
   * [[Add/Change Fields]]
