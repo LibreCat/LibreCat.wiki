@@ -2,41 +2,41 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 
 ## award
 
-| machine name | data type | description |
-| --- | --- | --- |
-| _id | string | Award identifier |
-| _version | string or integer | Award version |
-| sort_id | string | Sortable identifier |
-| oldid | string | Old identifier |
-| award_id | string, pattern: "^AW[0-9]+$" | Award identifier |
-| rec_type | string, enumeration: "preis", "auszeichnung", "akademie", "record" | Record type |
-| date_created | string | The date the record is created |
-| date_updated | string | The date the record was last updated |
-| title | string | Award title |
-| title_en | string | Award title in English |
-| norm_title | string | Normalized title |
-| description | string | Description |
-| description_en | string | Description in English |
-| url | string | URL |
-| proof | string | |
-| year | string, pattern: "^[0-9]{4}$" | Year of award |
-| comment | string | Comment |
-| department | object | Department |
-| &mdash;department._id | string or integer | Department identifier |
-| &mdash;department.name | string | Department name |
-| einrichtung | object | |
-| &mdash;einrichtung.name | string | |
-| &mdash;einrichtung._id | string | |
-| other_university | string | Name of another university involved in the award |
-| uni_member | string or integer | |
-| former_member | string, enumeration: "ja", "nein", "emeritiert", "in Rente" | |
-| extern | string or integer | |
-| organization | string | Organization involved in the award |
-| honoree | object | |
-| &mdash;honoree.first_name | string | First name |
-| &mdash;honoree.last_name | string | Last name |
-| &mdash;honoree.full_name | string | Full name |
-| &mdash;honoree.title | string | Title |
+| machine name | data type | description | mandatory |
+| --- | --- | --- | --- |
+| _id | string | Award identifier | Y |
+| _version | string or integer | Award version |  |
+| sort_id | string | Sortable identifier |  |
+| oldid | string | Old identifier |  |
+| award_id | string, pattern: "^AW[0-9]+$" | Award identifier |  |
+| rec_type | string, enumeration: "preis", "auszeichnung", "akademie", "record" | Record type | Y |
+| date_created | string | The date the record is created |  |
+| date_updated | string | The date the record was last updated |  |
+| title | string | Award title | Y |
+| title_en | string | Award title in English |  |
+| norm_title | string | Normalized title |  |
+| description | string | Description |  |
+| description_en | string | Description in English |  |
+| url | string | URL |  |
+| proof | string | |  |
+| year | string, pattern: "^[0-9]{4}$" | Year of award |  |
+| comment | string | Comment |  |
+| department | object | Department |  |
+| &mdash;department._id | string or integer | Department identifier |  |
+| &mdash;department.name | string | Department name |  |
+| einrichtung | object | |  |
+| &mdash;einrichtung.name | string | |  |
+| &mdash;einrichtung._id | string | |  |
+| other_university | string | Name of another university involved in the award |  |
+| uni_member | string or integer | |  |
+| former_member | string, enumeration: "ja", "nein", "emeritiert", "in Rente" | |  |
+| extern | string or integer | |  |
+| organization | string | Organization involved in the award |  |
+| honoree | object | |  |
+| &mdash;honoree.first_name | string | First name |  |
+| &mdash;honoree.last_name | string | Last name |  |
+| &mdash;honoree.full_name | string | Full name |  |
+| &mdash;honoree.title | string | Title |  |
 
 ## publication
 
@@ -72,59 +72,59 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 
 ## researcher
 
-| machine name | data type | description |
-| --- | --- | --- |
-| _id | string ("^[0-9]+$") or integer | Researcher identifier |
-| account_status | string, enumeration: "active", "inactive" | Account status |
-| account_type | string | Account type |
-| password | string | Password |
-| login | string | Login name |
-| email | string, format: email | Email address |
-| first_name | string | First name |
-| last_name | string | Last name |
-| full_name | string | Full name |
-| department | array | Department |
-| &mdash;department._id | string ("^[0-9]+$") or integer | Department identifier |
-| citation | object | Citation |
-| &mdash;citation.ama | string | Citation is AMA (American Medical Association) style |
-| &mdash;citation.apa | string | Citation in APA (American Psychological Association) style |
-| &mdash;citation.apa_indent | string | Citation in indented APA style |
-| &mdash;citation.aps | string | Citation in APA (American Psychological Society) style |
-| &mdash;citation.bio1 | string | |
-| &mdash;citation.default | string | |
-| &mdash;citation.dgps | string | Citation in DGPS (Deutsche Gesellschaft für Psychologie) style |
-| &mdash;citation.ewi | string | |
-| &mdash;citation.frontShortTitle | string | |
-| &mdash;citation.frontiers | string | Citation in Frontiers journals style |
-| &mdash;citation.harvard1 | string | Citation in "Harvard Reference format 1" style |
-| &mdash;citation.ieee | string | Citation in IEEE (Institute of Electrical and Electronics Engineers) style |
-| &mdash;citation.lncs | string | |
-| &mdash;citation.mla | string | Citation in MLA (Modern Language Association) style |
-| &mdash;citation.pub | string | |
-| &mdash;citation.sfb882 | string | |
-| &mdash;citation.wels | string | |
-| creator | object | Creator |
-| &mdash;creator.login | string | Creator's login name |
-| external_id | object | External identifier |
-| &mdash;external_id.isi | string ("^[0-9]+$") | Web of Science  identifier |
-| &mdash;external_id.pmid | string ("^[0-9]+$") or integer | PubMed identifier |
-| intvolume | string | |
-| isi | string | Web of Science  identifier |
-| issue | string | Issue number |
-| marked | boolean or integer (0 or 1) or string ("0" or "1") | |
-| page | string ("^[0-9]+(-[0-9]+)?$") | Page number |
-| pmid | string ("^[0-9]+$") or integer | PubMed identifier |
+| machine name | data type | description | mandatory |
+| --- | --- | --- | --- |
+| _id | string ("^[0-9]+$") or integer | Researcher identifier | Y |
+| account_status | string, enumeration: "active", "inactive" | Account status | Y |
+| account_type | string | Account type | Y |
+| password | string | Password |  |
+| login | string | Login name |  |
+| email | string, format: email | Email address |  |
+| first_name | string | First name | Y |
+| last_name | string | Last name | Y |
+| full_name | string | Full name | Y |
+| department | array | Department |  |
+| &mdash;department._id | string ("^[0-9]+$") or integer | Department identifier |  |
+| citation | object | Citation |  |
+| &mdash;citation.ama | string | Citation is AMA (American Medical Association) style |  |
+| &mdash;citation.apa | string | Citation in APA (American Psychological Association) style |  |
+| &mdash;citation.apa_indent | string | Citation in indented APA style |  |
+| &mdash;citation.aps | string | Citation in APA (American Psychological Society) style |  |
+| &mdash;citation.bio1 | string | |  |
+| &mdash;citation.default | string | |  |
+| &mdash;citation.dgps | string | Citation in DGPS (Deutsche Gesellschaft für Psychologie) style |  |
+| &mdash;citation.ewi | string | |  |
+| &mdash;citation.frontShortTitle | string | |  |
+| &mdash;citation.frontiers | string | Citation in Frontiers journals style |  |
+| &mdash;citation.harvard1 | string | Citation in "Harvard Reference format 1" style |  |
+| &mdash;citation.ieee | string | Citation in IEEE (Institute of Electrical and Electronics Engineers) style |  |
+| &mdash;citation.lncs | string | |  |
+| &mdash;citation.mla | string | Citation in MLA (Modern Language Association) style |  |
+| &mdash;citation.pub | string | |  |
+| &mdash;citation.sfb882 | string | |  |
+| &mdash;citation.wels | string | |  |
+| creator | object | Creator |  |
+| &mdash;creator.login | string | Creator's login name |  |
+| external_id | object | External identifier |  |
+| &mdash;external_id.isi | string ("^[0-9]+$") | Web of Science  identifier |  |
+| &mdash;external_id.pmid | string ("^[0-9]+$") or integer | PubMed identifier |  |
+| intvolume | string | |  |
+| isi | string | Web of Science  identifier |  |
+| issue | string | Issue number |  |
+| marked | boolean or integer (0 or 1) or string ("0" or "1") | |  |
+| page | string ("^[0-9]+(-[0-9]+)?$") | Page number |  |
+| pmid | string ("^[0-9]+$") or integer | PubMed identifier |  |
 
 ## department
 
-| machine name | data type | description |
-| --- | --- | --- |
-| _id | string ("^[0-9]+$") or integer | Department identifier |
-| display | string | Displayed name |
-| layer | integer | |
-| name | string | Name |
-| tree | array | Hierarchical structure |
-| &mdash;tree._id | string ("^[0-9]+$") or integer | Parent department |
+| machine name | data type | description | mandatory |
+| --- | --- | --- | --- |
+| _id | string ("^[0-9]+$") or integer | Department identifier | Y |
+| display | string | Displayed name |  |
+| layer | integer | |  |
+| name | string | Name |  |
+| tree | array | Hierarchical structure | Y |
+| &mdash;tree._id | string ("^[0-9]+$") or integer | Parent department |  |
 
 ## project
 
