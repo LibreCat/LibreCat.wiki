@@ -65,9 +65,9 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | &mdash;department._id | string (pattern: "^[0-9]+$") or integer | Department identifier (reference to the department table) |
 | &mdash;department.tree._id | string (pattern: "^[0-9]+$") or integer | Department's hierarchical tree |
 | year | string (pattern: "^[0-9]+$") or integer | Pulication year |
-| abtract | array of objects | Abstract |
-| &mdash;abtract.lang | string, enumeration: "nl", "eng", "fr", "de" | Language of the abstract |
-| &mdash;abtract.text | string | The content of abstract |
+| abstract | array of objects | Abstract |
+| &mdash;abstract.lang | string, enumeration: "nl", "eng", "fr", "de" | Language of the abstract |
+| &mdash;abstract.text | string | The content of abstract |
 | language | array of enumerations (iso: "nl", name: "Dutch"; iso: "eng", name: "English"; iso: "fr", name: "French"; iso: "de", name: "German") | Language of publication |
 
 ## researcher
