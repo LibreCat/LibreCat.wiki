@@ -22,11 +22,11 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | year | string, pattern: "^[0-9]{4}$" | Year of award |
 | comment | string | Comment |
 | department | object | Department |
-|  &mdash; department._id | string or integer | Department identifier |
-|  &mdash; department.name | string | Department name |
+| &mdash;department._id | string or integer | Department identifier |
+| &mdash;department.name | string | Department name |
 | einrichtung | object | |
-| &mdash; einrichtung.name | string | |
-| &mdash; einrichtung._id | string | |
+| &mdash;einrichtung.name | string | |
+| &mdash;einrichtung._id | string | |
 | other_university | string | Name of another university involved in the award |
 | uni_member | string or integer | |
 | former_member | string, enumeration: "ja", "nein", "emeritiert", "in Rente" | |
