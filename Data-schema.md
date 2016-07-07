@@ -33,42 +33,42 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | extern | string or integer | |
 | organization | string | Organization involved in the award |
 | honoree | object | |
-| &nbsp; &nbsp; honoree.first_name | string | |
-| &nbsp; &nbsp; honoree.last_name | string | |
-| &nbsp; &nbsp; honoree.full_name | string | |
-| &nbsp; &nbsp; honoree.title | string | |
+| &nbsp; &nbsp; honoree.first_name | string | First name |
+| &nbsp; &nbsp; honoree.last_name | string | Last name |
+| &nbsp; &nbsp; honoree.full_name | string | Full name |
+| &nbsp; &nbsp; honoree.title | string | Title |
 
 ## publication
 
 | machine name | data type | description |
 | --- | --- | --- |
-| _id | string ("^[0-9]+$") or integer | |
-| type | string, enumeration: "original", "book", "book_editor", "book_chapter", "review", "conference_abstract", "conference_editor", "conference", "dissertation", "encyclopedia_article", "journal_article", "journal_editor", "newspaper_article", "patent", "preprint", "report", "translation", "translation_chapter", "working_paper", "bi_dissertation", "research_data" | |
+| _id | string ("^[0-9]+$") or integer | Publication identifier |
+| type | string, enumeration: "original", "book", "book_editor", "book_chapter", "review", "conference_abstract", "conference_editor", "conference", "dissertation", "encyclopedia_article", "journal_article", "journal_editor", "newspaper_article", "patent", "preprint", "report", "translation", "translation_chapter", "working_paper", "bi_dissertation", "research_data" | Publication type |
 | date_created | string | |
 | date_submitted | string | |
 | date_updated | string | |
-| doi | string, pattern: ^10[.][0-9]{4,}(?:[.][0-9]+)*/(?:(?!["&'<>])\S)+$ | |
-| author | object | |
-| &nbsp; &nbsp; author.first_name | string | |
-| &nbsp; &nbsp; author.last_name | string | |
-| &nbsp; &nbsp; author.full_name | string | |
-| title | string | |
-| alternativeTitle | string | |
+| doi | string, pattern: ^10[.][0-9]{4,}(?:[.][0-9]+)*/(?:(?!["&'<>])\S)+$ | DOI |
+| author | object | Author |
+| &nbsp; &nbsp; author.first_name | string | Author's first name|
+| &nbsp; &nbsp; author.last_name | string | Author's last name |
+| &nbsp; &nbsp; author.full_name | string | Author's full name |
+| title | string | Publication title |
+| alternativeTitle | string | Alternative title |
 | publication | string | |
-| publication_identifier | object | |
-| &nbsp; &nbsp; publication_identifier.issn | string, pattern: '^[0-9]{4}-[0-9]{3}[0-9Xx]$' | |
-| publication_status | string, enumeration: "draft", "submitted", "accepted", "inpress", "epub_ahead", "published" | |
-| pubmedID | string (pattern: '^[0-9]+$') or integer | |
-| quality_controlled | boolean or integer (0 or 1) or string ("0" or "1") | |
-| status | string, enumeration: "new", "submitted", "public", "returned", "private" | |
-| department | array or object | |
-| &nbsp; &nbsp; department._id | string (pattern: "^[0-9]+$") or integer | |
-| &nbsp; &nbsp; department.tree._id | string (pattern: "^[0-9]+$") or integer | |
-| year | string (pattern: "^[0-9]+$") or integer | |
-| abtract | array of objects | |
-| &nbsp; &nbsp; abtract.lang | string, enumeration: "nl", "eng", "fr", "de" | |
-| &nbsp; &nbsp; abtract.text | string | |
-| language | array of enumerations (iso: "nl", name: "Dutch"; iso: "eng", name: "English"; iso: "fr", name: "French"; iso: "de", name: "German") | |
+| publication_identifier | object | Publication identifier |
+| &nbsp; &nbsp; publication_identifier.issn | string, pattern: '^[0-9]{4}-[0-9]{3}[0-9Xx]$' | ISSN identifier |
+| publication_status | string, enumeration: "draft", "submitted", "accepted", "inpress", "epub_ahead", "published" | Publication status |
+| pubmedID | string (pattern: '^[0-9]+$') or integer | PubMed identifier |
+| quality_controlled | boolean or integer (0 or 1) or string ("0" or "1") | Flag of quality control |
+| status | string, enumeration: "new", "submitted", "public", "returned", "private" | Record status |
+| department | array or object | Department |
+| &nbsp; &nbsp; department._id | string (pattern: "^[0-9]+$") or integer | Department identifier (reference to the department table) |
+| &nbsp; &nbsp; department.tree._id | string (pattern: "^[0-9]+$") or integer | Department's hierarchical tree |
+| year | string (pattern: "^[0-9]+$") or integer | Pulication year |
+| abtract | array of objects | Abstract |
+| &nbsp; &nbsp; abtract.lang | string, enumeration: "nl", "eng", "fr", "de" | Language of the abstract |
+| &nbsp; &nbsp; abtract.text | string | The content of abstract |
+| language | array of enumerations (iso: "nl", name: "Dutch"; iso: "eng", name: "English"; iso: "fr", name: "French"; iso: "de", name: "German") | Language of publication |
 
 ## researcher
 
