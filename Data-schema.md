@@ -44,9 +44,9 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | --- | --- | --- |
 | _id | string ("^[0-9]+$") or integer | Publication identifier |
 | type | string, enumeration: "original", "book", "book_editor", "book_chapter", "review", "conference_abstract", "conference_editor", "conference", "dissertation", "encyclopedia_article", "journal_article", "journal_editor", "newspaper_article", "patent", "preprint", "report", "translation", "translation_chapter", "working_paper", "bi_dissertation", "research_data" | Publication type |
-| date_created | string | |
-| date_submitted | string | |
-| date_updated | string | ?not in use? |
+| date_created | string | Record creation date |
+| date_submitted | string | ?not in use? |
+| date_updated | string | Record last update date |
 | doi | string, pattern: ^10[.][0-9]{4,}(?:[.][0-9]+)*/(?:(?!["&'<>])\S)+$ | DOI |
 | author | object | Author |
 | &mdash;author.first_name | string | Author's first name|
