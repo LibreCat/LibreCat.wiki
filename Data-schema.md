@@ -167,10 +167,10 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | _id | string (pattern: "^RG[0-9]+$") | Research group identifier |
 | name | string | Name of research group |
 | acronym | string | Acronym |
-| start_date | string | |
-| end_date | string | |
-| date_created | string | |
-| date_updated | string | |
-| affiliation | string | |
+| start_date | string | The research group's starting date |
+| end_date | string | The research group's ending date |
+| date_created | string | The record's date of creation |
+| date_updated | string | The record's last modification date |
+| affiliation | string | Affiliation of the research group |
 | department | array | Departments involved |
 | &mdash;department._id | string ("^[0-9]+$") or integer | The department identifier|
