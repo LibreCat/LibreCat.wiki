@@ -74,57 +74,57 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 
 | machine name | data type | description |
 | --- | --- | --- |
-| _id | string ("^[0-9]+$") or integer | |
-| account_status | string, enumeration: "active", "inactive" | |
-| account_type | string | |
-| password | string | |
-| login | string | |
-| email | string, format: email | |
-| first_name | string | |
-| last_name | string | |
-| full_name | string | |
-| department | array | |
+| _id | string ("^[0-9]+$") or integer | Researcher identifier |
+| account_status | string, enumeration: "active", "inactive" | Account status |
+| account_type | string | Account type |
+| password | string | Password |
+| login | string | Login name |
+| email | string, format: email | Email address |
+| first_name | string | First name |
+| last_name | string | Last name |
+| full_name | string | Full name |
+| department | array | Department |
 | &mdash; department._id | string ("^[0-9]+$") or integer | Department identifier |
-| citation | object | |
-| &mdash; citation.ama | string | |
-| &mdash; citation.apa | string | Citation in APA style |
-| &mdash; citation.apa_indent | string | |
-| &mdash; citation.aps | string | |
+| citation | object | Citation |
+| &mdash; citation.ama | string | Citation is AMA (American Medical Association) style |
+| &mdash; citation.apa | string | Citation in APA (American Psychological Association) style |
+| &mdash; citation.apa_indent | string | Citation in indented APA style |
+| &mdash; citation.aps | string | Citation in APA (American Psychological Society) style |
 | &mdash; citation.bio1 | string | |
 | &mdash; citation.default | string | |
-| &mdash; citation.dgps | string | |
+| &mdash; citation.dgps | string | Citation in DGPS (Deutsche Gesellschaft für Psychologie) style |
 | &mdash; citation.ewi | string | |
 | &mdash; citation.frontShortTitle | string | |
-| &mdash; citation.frontiers | string | |
-| &mdash; citation.harvard1 | string | |
-| &mdash; citation.ieee | string | |
+| &mdash; citation.frontiers | string | Citation in Frontiers journals style |
+| &mdash; citation.harvard1 | string | Citation in "Harvard Reference format 1" style |
+| &mdash; citation.ieee | string | Citation in IEEE (Institute of Electrical and Electronics Engineers) style |
 | &mdash; citation.lncs | string | |
-| &mdash; citation.mla | string | |
+| &mdash; citation.mla | string | Citation in MLA (Modern Language Association) style |
 | &mdash; citation.pub | string | |
 | &mdash; citation.sfb882 | string | |
 | &mdash; citation.wels | string | |
-| creator | object | |
-| &mdash; creator.login | string | |
-| external_id | object | |
-| &mdash; external_id.isi | string ("^[0-9]+$") | |
-| &mdash; external_id.pmid | string ("^[0-9]+$") or integer | |
+| creator | object | Creator |
+| &mdash; creator.login | string | Creator's login name |
+| external_id | object | External identifier |
+| &mdash; external_id.isi | string ("^[0-9]+$") | Web of Science  identifier |
+| &mdash; external_id.pmid | string ("^[0-9]+$") or integer | PubMed identifier |
 | intvolume | string | |
-| isi | string | |
-| issue | string | |
+| isi | string | Web of Science  identifier |
+| issue | string | Issue number |
 | marked | boolean or integer (0 or 1) or string ("0" or "1") | |
-| page | string ("^[0-9]+(-[0-9]+)?$") | |
-| pmid | string ("^[0-9]+$") or integer | |
+| page | string ("^[0-9]+(-[0-9]+)?$") | Page number |
+| pmid | string ("^[0-9]+$") or integer | PubMed identifier |
 
 ## department
 
 | machine name | data type | description |
 | --- | --- | --- |
-| _id | string ("^[0-9]+$") or integer | |
-| display | string | |
+| _id | string ("^[0-9]+$") or integer | Department identifier |
+| display | string | Displayed name |
 | layer | integer | |
-| name | string | |
-| tree | array | |
-| &mdash; tree._id | string ("^[0-9]+$") or integer | |
+| name | string | Name |
+| tree | array | Hierarchical structure |
+| &mdash; tree._id | string ("^[0-9]+$") or integer | Parent department |
 
 ## project
 
