@@ -25,3 +25,4 @@
   * [[20160704-Workshop-Ghent]]
   * [[20160704-Architecture-Layers]]
 * [[Misc]]
+  * [[Development Göttingen]]
