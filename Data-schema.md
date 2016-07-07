@@ -23,20 +23,20 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | comment | string | Comment |
 | department | object | Department |
 |  &mdash; department._id | string or integer | Department identifier |
-|  &nbsp; &nbsp; department.name | string | Department name |
+|  &mdash; department.name | string | Department name |
 | einrichtung | object | |
-| &nbsp; &nbsp; einrichtung.name | string | |
-| &nbsp; &nbsp; einrichtung._id | string | |
+| &mdash; einrichtung.name | string | |
+| &mdash; einrichtung._id | string | |
 | other_university | string | Name of another university involved in the award |
 | uni_member | string or integer | |
 | former_member | string, enumeration: "ja", "nein", "emeritiert", "in Rente" | |
 | extern | string or integer | |
 | organization | string | Organization involved in the award |
 | honoree | object | |
-| &nbsp; &nbsp; honoree.first_name | string | First name |
-| &nbsp; &nbsp; honoree.last_name | string | Last name |
-| &nbsp; &nbsp; honoree.full_name | string | Full name |
-| &nbsp; &nbsp; honoree.title | string | Title |
+| &mdash; honoree.first_name | string | First name |
+| &mdash; honoree.last_name | string | Last name |
+| &mdash; honoree.full_name | string | Full name |
+| &mdash; honoree.title | string | Title |
 
 ## publication
 
@@ -49,25 +49,25 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | date_updated | string | |
 | doi | string, pattern: ^10[.][0-9]{4,}(?:[.][0-9]+)*/(?:(?!["&'<>])\S)+$ | DOI |
 | author | object | Author |
-| &nbsp; &nbsp; author.first_name | string | Author's first name|
-| &nbsp; &nbsp; author.last_name | string | Author's last name |
-| &nbsp; &nbsp; author.full_name | string | Author's full name |
+| &mdash; author.first_name | string | Author's first name|
+| &mdash; author.last_name | string | Author's last name |
+| &mdash; author.full_name | string | Author's full name |
 | title | string | Publication title |
 | alternativeTitle | string | Alternative title |
 | publication | string | |
 | publication_identifier | object | Publication identifier |
-| &nbsp; &nbsp; publication_identifier.issn | string, pattern: '^[0-9]{4}-[0-9]{3}[0-9Xx]$' | ISSN identifier |
+| &mdash; publication_identifier.issn | string, pattern: '^[0-9]{4}-[0-9]{3}[0-9Xx]$' | ISSN identifier |
 | publication_status | string, enumeration: "draft", "submitted", "accepted", "inpress", "epub_ahead", "published" | Publication status |
 | pubmedID | string (pattern: '^[0-9]+$') or integer | PubMed identifier |
 | quality_controlled | boolean or integer (0 or 1) or string ("0" or "1") | Flag of quality control |
 | status | string, enumeration: "new", "submitted", "public", "returned", "private" | Record status |
 | department | array or object | Department |
-| &nbsp; &nbsp; department._id | string (pattern: "^[0-9]+$") or integer | Department identifier (reference to the department table) |
-| &nbsp; &nbsp; department.tree._id | string (pattern: "^[0-9]+$") or integer | Department's hierarchical tree |
+| &mdash; department._id | string (pattern: "^[0-9]+$") or integer | Department identifier (reference to the department table) |
+| &mdash; department.tree._id | string (pattern: "^[0-9]+$") or integer | Department's hierarchical tree |
 | year | string (pattern: "^[0-9]+$") or integer | Pulication year |
 | abtract | array of objects | Abstract |
-| &nbsp; &nbsp; abtract.lang | string, enumeration: "nl", "eng", "fr", "de" | Language of the abstract |
-| &nbsp; &nbsp; abtract.text | string | The content of abstract |
+| &mdash; abtract.lang | string, enumeration: "nl", "eng", "fr", "de" | Language of the abstract |
+| &mdash; abtract.text | string | The content of abstract |
 | language | array of enumerations (iso: "nl", name: "Dutch"; iso: "eng", name: "English"; iso: "fr", name: "French"; iso: "de", name: "German") | Language of publication |
 
 ## researcher
@@ -84,30 +84,30 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | last_name | string | |
 | full_name | string | |
 | department | array | |
-| &nbsp; &nbsp; department._id | string ("^[0-9]+$") or integer | Department identifier |
+| &mdash; department._id | string ("^[0-9]+$") or integer | Department identifier |
 | citation | object | |
-| &nbsp; &nbsp; citation.ama | string | |
-| &nbsp; &nbsp; citation.apa | string | Citation in APA style |
-| &nbsp; &nbsp; citation.apa_indent | string | |
-| &nbsp; &nbsp; citation.aps | string | |
-| &nbsp; &nbsp; citation.bio1 | string | |
-| &nbsp; &nbsp; citation.default | string | |
-| &nbsp; &nbsp; citation.dgps | string | |
-| &nbsp; &nbsp; citation.ewi | string | |
-| &nbsp; &nbsp; citation.frontShortTitle | string | |
-| &nbsp; &nbsp; citation.frontiers | string | |
-| &nbsp; &nbsp; citation.harvard1 | string | |
-| &nbsp; &nbsp; citation.ieee | string | |
-| &nbsp; &nbsp; citation.lncs | string | |
-| &nbsp; &nbsp; citation.mla | string | |
-| &nbsp; &nbsp; citation.pub | string | |
-| &nbsp; &nbsp; citation.sfb882 | string | |
-| &nbsp; &nbsp; citation.wels | string | |
+| &mdash; citation.ama | string | |
+| &mdash; citation.apa | string | Citation in APA style |
+| &mdash; citation.apa_indent | string | |
+| &mdash; citation.aps | string | |
+| &mdash; citation.bio1 | string | |
+| &mdash; citation.default | string | |
+| &mdash; citation.dgps | string | |
+| &mdash; citation.ewi | string | |
+| &mdash; citation.frontShortTitle | string | |
+| &mdash; citation.frontiers | string | |
+| &mdash; citation.harvard1 | string | |
+| &mdash; citation.ieee | string | |
+| &mdash; citation.lncs | string | |
+| &mdash; citation.mla | string | |
+| &mdash; citation.pub | string | |
+| &mdash; citation.sfb882 | string | |
+| &mdash; citation.wels | string | |
 | creator | object | |
-| &nbsp; &nbsp; creator.login | string | |
+| &mdash; creator.login | string | |
 | external_id | object | |
-| &nbsp; &nbsp; external_id.isi | string ("^[0-9]+$") | |
-| &nbsp; &nbsp; external_id.pmid | string ("^[0-9]+$") or integer | |
+| &mdash; external_id.isi | string ("^[0-9]+$") | |
+| &mdash; external_id.pmid | string ("^[0-9]+$") or integer | |
 | intvolume | string | |
 | isi | string | |
 | issue | string | |
@@ -124,7 +124,7 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | layer | integer | |
 | name | string | |
 | tree | array | |
-| &nbsp; &nbsp; tree._id | string ("^[0-9]+$") or integer | |
+| &mdash; tree._id | string ("^[0-9]+$") or integer | |
 
 ## project
 
@@ -147,14 +147,14 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | owner.first_name | string | |
 | owner.last_name | string | |
 | designated_editor | array | |
-| &nbsp; &nbsp; designated_editor.first_name | string | |
-| &nbsp; &nbsp; designated_editor.last_name | string | |
+| &mdash; designated_editor.first_name | string | |
+| &mdash; designated_editor.last_name | string | |
 | principal_investigator | array | |
-| &nbsp; &nbsp; principal_investigator.first_name | string | |
-| &nbsp; &nbsp; principal_investigator.last_name | string | |
+| &mdash; principal_investigator.first_name | string | |
+| &mdash; principal_investigator.last_name | string | |
 | uni_member | array | |
-| &nbsp; &nbsp; uni_member.first_name | string | |
-| &nbsp; &nbsp; uni_member.last_name | string | |
+| &mdash; uni_member.first_name | string | |
+| &mdash; uni_member.last_name | string | |
 | cooperator | array of string | |
 | funder | array of string | |
 | call_identifier | string | |
@@ -173,4 +173,4 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | date_updated | string | |
 | affiliation | string | |
 | department | array | Departments involved |
-| &nbsp; &nbsp; department._id | string ("^[0-9]+$") or integer | The department identifier|
+| &mdash; department._id | string ("^[0-9]+$") or integer | The department identifier|
