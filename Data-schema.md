@@ -128,49 +128,49 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 
 ## project
 
-| machine name | data type | description |
-| --- | --- | --- |
-| _id | string ("^P[0-9]+$") | Project identifier |
-| name | string | Project name |
-| acronym | string | Project acronym |
-| alternative_name | string | Project's alternative name |
-| url | string, format: uri | Project's URL |
-| grant_number | string | Grant number |
-| psp_element | string | |
-| description | string | Description of the project |
-| start_date | string, format: date | Starting date |
-| end_date | string, format: date | Ending date |
-| date_created | string, format: date-time | The record creation date |
-| date_updated | string, format: date-time | The record's last modification date |
-| affiliation | string | Project's affiliation |
-| owner | array | Project's owners |
-| &mdash;owner.first_name | string | First name of project owner |
-| &mdash;owner.last_name | string | Last name of project owner |
-| designated_editor | array | Designated editor |
-| &mdash;designated_editor.first_name | string | First name of designated editor |
-| &mdash;designated_editor.last_name | string | Last name of designated editor |
-| principal_investigator | array | Principal investigators |
-| &mdash;principal_investigator.first_name | string | First name of principal investigator |
-| &mdash;principal_investigator.last_name | string | Last name of principal investigator |
-| uni_member | array | Participating university members |
-| &mdash;uni_member.first_name | string | First name of participant |
-| &mdash;uni_member.last_name | string | Last name of participant |
-| cooperator | array of string | Cooperating partner |
-| funder | array of string | Funding agency |
-| call_identifier | string | Identifier of the call |
-| funded | boolean or integer (0 or 1) or string ("0" or "1") | Flag of funding status |
+| machine name | data type | description | mandatory |
+| --- | --- | --- | --- |
+| _id | string ("^P[0-9]+$") | Project identifier | Y |
+| name | string | Project name | Y |
+| acronym | string | Project acronym |  |
+| alternative_name | string | Project's alternative name |  |
+| url | string, format: uri | Project's URL |  |
+| grant_number | string | Grant number |  |
+| psp_element | string | |  |
+| description | string | Description of the project |  |
+| start_date | string, format: date | Starting date |  |
+| end_date | string, format: date | Ending date |  |
+| date_created | string, format: date-time | The record creation date |  |
+| date_updated | string, format: date-time | The record's last modification date |  |
+| affiliation | string | Project's affiliation |  |
+| owner | array | Project's owners |  |
+| &mdash;owner.first_name | string | First name of project owner |  |
+| &mdash;owner.last_name | string | Last name of project owner |  |
+| designated_editor | array | Designated editor |  |
+| &mdash;designated_editor.first_name | string | First name of designated editor |  |
+| &mdash;designated_editor.last_name | string | Last name of designated editor |  |
+| principal_investigator | array | Principal investigators |  |
+| &mdash;principal_investigator.first_name | string | First name of principal investigator |  |
+| &mdash;principal_investigator.last_name | string | Last name of principal investigator |  |
+| uni_member | array | Participating university members |  |
+| &mdash;uni_member.first_name | string | First name of participant |  |
+| &mdash;uni_member.last_name | string | Last name of participant |  |
+| cooperator | array of string | Cooperating partner |  |
+| funder | array of string | Funding agency |  |
+| call_identifier | string | Identifier of the call |  |
+| funded | boolean or integer (0 or 1) or string ("0" or "1") | Flag of funding status |  |
 
 ## research_group
 
-| machine name | data type | description |
-| --- | --- | --- |
-| _id | string (pattern: "^RG[0-9]+$") | Research group identifier |
-| name | string | Name of research group |
-| acronym | string | Acronym |
-| start_date | string | The research group's starting date |
-| end_date | string | The research group's ending date |
-| date_created | string | The record's date of creation |
-| date_updated | string | The record's last modification date |
-| affiliation | string | Affiliation of the research group |
-| department | array | Departments involved |
-| &mdash;department._id | string ("^[0-9]+$") or integer | The department identifier|
+| machine name | data type | description | mandatory |
+| --- | --- | --- | --- |
+| _id | string (pattern: "^RG[0-9]+$") | Research group identifier | Y |
+| name | string | Name of research group | Y | 
+| acronym | string | Acronym |  |
+| start_date | string | The research group's starting date |  |
+| end_date | string | The research group's ending date |  |
+| date_created | string | The record's date of creation |  |
+| date_updated | string | The record's last modification date |  |
+| affiliation | string | Affiliation of the research group |  |
+| department | array | Departments involved |  |
+| &mdash;department._id | string ("^[0-9]+$") or integer | The department identifier|  |
