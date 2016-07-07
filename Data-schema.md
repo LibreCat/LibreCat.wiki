@@ -130,35 +130,35 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 
 | machine name | data type | description |
 | --- | --- | --- |
-| _id | string ("^P[0-9]+$") | |
-| name | string | |
-| acronym | string | |
-| alternative_name | string | |
-| url | string, format: uri | |
-| grant_number | string | |
+| _id | string ("^P[0-9]+$") | Project identifier |
+| name | string | Project name |
+| acronym | string | Project acronym |
+| alternative_name | string | Project's alternative name |
+| url | string, format: uri | Project's URL |
+| grant_number | string | Grant number |
 | psp_element | string | |
-| description | string | |
-| start_date | string, format: date | |
-| end_date | string, format: date | |
-| date_created | string, format: date-time | |
-| date_updated | string, format: date-time | |
-| affiliation | string | |
-| owner | array | |
-| owner.first_name | string | |
-| owner.last_name | string | |
-| designated_editor | array | |
-| &mdash; designated_editor.first_name | string | |
-| &mdash; designated_editor.last_name | string | |
-| principal_investigator | array | |
-| &mdash; principal_investigator.first_name | string | |
-| &mdash; principal_investigator.last_name | string | |
-| uni_member | array | |
-| &mdash; uni_member.first_name | string | |
-| &mdash; uni_member.last_name | string | |
-| cooperator | array of string | |
-| funder | array of string | |
-| call_identifier | string | |
-| funded | boolean or integer (0 or 1) or string ("0" or "1") | |
+| description | string | Description of the project |
+| start_date | string, format: date | Starting date |
+| end_date | string, format: date | Ending date |
+| date_created | string, format: date-time | The record creation date |
+| date_updated | string, format: date-time | The record's last modification date |
+| affiliation | string | Project's affiliation |
+| owner | array | Project's owners |
+| &mdash; owner.first_name | string | First name of project owner |
+| &mdash; owner.last_name | string | Last name of project owner |
+| designated_editor | array | Designated editor |
+| &mdash; designated_editor.first_name | string | First name of designated editor |
+| &mdash; designated_editor.last_name | string | Last name of designated editor |
+| principal_investigator | array | Principal investigators |
+| &mdash; principal_investigator.first_name | string | First name of principal investigator |
+| &mdash; principal_investigator.last_name | string | Last name of principal investigator |
+| uni_member | array | Participating university members |
+| &mdash; uni_member.first_name | string | First name of participant |
+| &mdash; uni_member.last_name | string | Last name of participant |
+| cooperator | array of string | Cooperating partner |
+| funder | array of string | Funding agency |
+| call_identifier | string | Identifier of the call |
+| funded | boolean or integer (0 or 1) or string ("0" or "1") | Flag of funding status |
 
 ## research_group
 
