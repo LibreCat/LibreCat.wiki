@@ -22,21 +22,21 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | year | string, pattern: "^[0-9]{4}$" | |
 | comment | string | |
 | department | object | |
-|  &nbsp; department._id | string or integer | |
-|  &nbsp; department.name | string | |
+| &nbsp; &nbsp; department._id | string or integer | |
+|  &nbsp; &nbsp; department.name | string | |
 | einrichtung | object | |
-| einrichtung.name | string | |
-| einrichtung._id | string | |
+| &nbsp; &nbsp; einrichtung.name | string | |
+| &nbsp; &nbsp; einrichtung._id | string | |
 | other_university | string | |
 | uni_member | string or integer | |
 | former_member | string, enumeration: "ja", "nein", "emeritiert", "in Rente" | |
 | extern | string or integer | |
 | organization | string | |
 | honoree | object | |
-| honoree.first_name | string | |
-| honoree.last_name | string | |
-| honoree.full_name | string | |
-| honoree.title | string | |
+| &nbsp; &nbsp; honoree.first_name | string | |
+| &nbsp; &nbsp; honoree.last_name | string | |
+| &nbsp; &nbsp; honoree.full_name | string | |
+| &nbsp; &nbsp; honoree.title | string | |
 
 ## publication
 
@@ -49,25 +49,25 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | date_updated | string | |
 | doi | string, pattern: ^10[.][0-9]{4,}(?:[.][0-9]+)*/(?:(?!["&'<>])\S)+$ | |
 | author | object | |
-| author.first_name | string | |
-| author.last_name | string | |
-| author.full_name | string | |
+| &nbsp; &nbsp; author.first_name | string | |
+| &nbsp; &nbsp; author.last_name | string | |
+| &nbsp; &nbsp; author.full_name | string | |
 | title | string | |
 | alternativeTitle | string | |
 | publication | string | |
 | publication_identifier | object | |
-| publication_identifier.issn | string, pattern: '^[0-9]{4}-[0-9]{3}[0-9Xx]$' | |
+| &nbsp; &nbsp; publication_identifier.issn | string, pattern: '^[0-9]{4}-[0-9]{3}[0-9Xx]$' | |
 | publication_status | string, enumeration: "draft", "submitted", "accepted", "inpress", "epub_ahead", "published" | |
 | pubmedID | string (pattern: '^[0-9]+$') or integer | |
 | quality_controlled | boolean or integer (0 or 1) or string ("0" or "1") | |
 | status | string, enumeration: "new", "submitted", "public", "returned", "private" | |
 | department | array or object | |
-| department._id | string (pattern: "^[0-9]+$") or integer | |
-| department.tree._id | string (pattern: "^[0-9]+$") or integer | |
+| &nbsp; &nbsp; department._id | string (pattern: "^[0-9]+$") or integer | |
+| &nbsp; &nbsp; department.tree._id | string (pattern: "^[0-9]+$") or integer | |
 | year | string (pattern: "^[0-9]+$") or integer | |
 | abtract | array of objects | |
-| abtract.lang | string, enumeration: "nl", "eng", "fr", "de" | |
-| abtract.text | string | |
+| &nbsp; &nbsp; abtract.lang | string, enumeration: "nl", "eng", "fr", "de" | |
+| &nbsp; &nbsp; abtract.text | string | |
 | language | array of enumerations (iso: "nl", name: "Dutch"; iso: "eng", name: "English"; iso: "fr", name: "French"; iso: "de", name: "German") | |
 
 ## researcher
@@ -84,30 +84,30 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | last_name | string | |
 | full_name | string | |
 | department | array | |
-| department._id | string ("^[0-9]+$") or integer | |
+| &nbsp; &nbsp; department._id | string ("^[0-9]+$") or integer | Department identifier |
 | citation | object | |
-| citation.ama | string | |
-| citation.apa | string | |
-| citation.apa_indent | string | |
-| citation.aps | string | |
-| citation.bio1 | string | |
-| citation.default | string | |
-| citation.dgps | string | |
-| citation.ewi | string | |
-| citation.frontShortTitle | string | |
-| citation.frontiers | string | |
-| citation.harvard1 | string | |
-| citation.ieee | string | |
-| citation.lncs | string | |
-| citation.mla | string | |
-| citation.pub | string | |
-| citation.sfb882 | string | |
-| citation.wels | string | |
+| &nbsp; &nbsp; citation.ama | string | |
+| &nbsp; &nbsp; citation.apa | string | Citation in APA style |
+| &nbsp; &nbsp; citation.apa_indent | string | |
+| &nbsp; &nbsp; citation.aps | string | |
+| &nbsp; &nbsp; citation.bio1 | string | |
+| &nbsp; &nbsp; citation.default | string | |
+| &nbsp; &nbsp; citation.dgps | string | |
+| &nbsp; &nbsp; citation.ewi | string | |
+| &nbsp; &nbsp; citation.frontShortTitle | string | |
+| &nbsp; &nbsp; citation.frontiers | string | |
+| &nbsp; &nbsp; citation.harvard1 | string | |
+| &nbsp; &nbsp; citation.ieee | string | |
+| &nbsp; &nbsp; citation.lncs | string | |
+| &nbsp; &nbsp; citation.mla | string | |
+| &nbsp; &nbsp; citation.pub | string | |
+| &nbsp; &nbsp; citation.sfb882 | string | |
+| &nbsp; &nbsp; citation.wels | string | |
 | creator | object | |
-| creator.login | string | |
+| &nbsp; &nbsp; creator.login | string | |
 | external_id | object | |
-| external_id.isi | string ("^[0-9]+$") | |
-| external_id.pmid | string ("^[0-9]+$") or integer | |
+| &nbsp; &nbsp; external_id.isi | string ("^[0-9]+$") | |
+| &nbsp; &nbsp; external_id.pmid | string ("^[0-9]+$") or integer | |
 | intvolume | string | |
 | isi | string | |
 | issue | string | |
@@ -124,7 +124,7 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | layer | integer | |
 | name | string | |
 | tree | array | |
-| tree._id | string ("^[0-9]+$") or integer | |
+| &nbsp; &nbsp; tree._id | string ("^[0-9]+$") or integer | |
 
 ## project
 
@@ -147,14 +147,14 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | owner.first_name | string | |
 | owner.last_name | string | |
 | designated_editor | array | |
-| designated_editor.first_name | string | |
-| designated_editor.last_name | string | |
+| &nbsp; &nbsp; designated_editor.first_name | string | |
+| &nbsp; &nbsp; designated_editor.last_name | string | |
 | principal_investigator | array | |
-| principal_investigator.first_name | string | |
-| principal_investigator.last_name | string | |
+| &nbsp; &nbsp; principal_investigator.first_name | string | |
+| &nbsp; &nbsp; principal_investigator.last_name | string | |
 | uni_member | array | |
-| uni_member.first_name | string | |
-| uni_member.last_name | string | |
+| &nbsp; &nbsp; uni_member.first_name | string | |
+| &nbsp; &nbsp; uni_member.last_name | string | |
 | cooperator | array of string | |
 | funder | array of string | |
 | call_identifier | string | |
@@ -164,13 +164,13 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 
 | machine name | data type | description |
 | --- | --- | --- |
-| _id | string (pattern: "^RG[0-9]+$") | |
-| name | string | |
-| acronym | string | |
+| _id | string (pattern: "^RG[0-9]+$") | Research group identifier |
+| name | string | Name of research group |
+| acronym | string | Acronym |
 | start_date | string | |
 | end_date | string | |
 | date_created | string | |
 | date_updated | string | |
 | affiliation | string | |
-| department | array | |
-| department._id | string ("^[0-9]+$") or integer | |
+| department | array | Departments involved |
+| &nbsp; &nbsp; department._id | string ("^[0-9]+$") or integer | The department identifier|
