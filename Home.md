@@ -1,6 +1,7 @@
 ## Table of contents
 
 * [[Installation]]
+* [[Architecture]]
 * [[Configuration]]
 * [[Contributing]]
 * [[Import Data]]
@@ -22,5 +23,3 @@
 * Events
   * [[20160704-Workshop-Ghent]]
   * [[20160704-Architecture-Layers]]
-
-[[images/architecture.jpg]]
