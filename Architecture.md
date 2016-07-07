@@ -4,12 +4,12 @@ The LibreCat application is a Perl [Dancer](https://metacpan.org/pod/Dancer) app
 catalog, a search engine and API interfaces such as [OAI-PMH](https://www.openarchives.org/pmh/) and 
 [SRU](http://www.loc.gov/standards/sru/). 
 
-All metadata records are stored in backend *metadata stores*. Two metadata stores are used in LibreCat: 
+All metadata records are stored in backend [[Metadata Stores|Import Data]]. Two metadata stores are used in LibreCat: 
 
 1. A *backup* store to keep a safe copy of all records. This should preferably be a relation database such as MySQL or PostGRES.
 2. A *search* store to query all the stored records. In the current version of LibreCat an ElasticSearch install is required.
 
-All binary files are store in a backend *file store*. This file store is an abstraction layer between the LibreCat application and the actual storage of content on disk. In the current version of LibreCat three different file store implementations are available:
+All binary files are store in a backend [[File Store]]. This file store is an abstraction layer between the LibreCat application and the actual storage of content on disk. In the current version of LibreCat three different file store implementations are available:
 
 * *Simple* - a simple disk based storage
 * *BagIt* - all binary files for a publication are stored in the [BagIt](https://en.wikipedia.org/wiki/BagIt) format.
