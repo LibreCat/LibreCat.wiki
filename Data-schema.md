@@ -4,34 +4,34 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 
 | machine name | data type | description |
 | --- | --- | --- |
-| _id | string | |
-| _version | string or integer | |
-| sort_id | string | |
-| oldid | string | |
+| _id | string | Award identifier |
+| _version | string or integer | Award version |
+| sort_id | string | Sortable identifier |
+| oldid | string | Old identifier |
 | award_id | string, pattern: "^AW[0-9]+$" | Award identifier |
 | rec_type | string, enumeration: "preis", "auszeichnung", "akademie", "record" | Record type |
-| date_created | string | |
-| date_updated | string | |
-| title | string | |
-| title_en | string | |
-| norm_title | string | |
-| description | string | |
-| description_en | string | |
-| url | string | |
+| date_created | string | The date the record is created |
+| date_updated | string | The date the record was last updated |
+| title | string | Award title |
+| title_en | string | Award title in English |
+| norm_title | string | Normalized title |
+| description | string | Description |
+| description_en | string | Description in English |
+| url | string | URL |
 | proof | string | |
-| year | string, pattern: "^[0-9]{4}$" | |
-| comment | string | |
-| department | object | |
-| &nbsp; &nbsp; department._id | string or integer | |
-|  &nbsp; &nbsp; department.name | string | |
+| year | string, pattern: "^[0-9]{4}$" | Year of award |
+| comment | string | Comment |
+| department | object | Department |
+| &nbsp; &nbsp; department._id | string or integer | Department identifier |
+|  &nbsp; &nbsp; department.name | string | Department name |
 | einrichtung | object | |
 | &nbsp; &nbsp; einrichtung.name | string | |
 | &nbsp; &nbsp; einrichtung._id | string | |
-| other_university | string | |
+| other_university | string | Name of another university involved in the award |
 | uni_member | string or integer | |
 | former_member | string, enumeration: "ja", "nein", "emeritiert", "in Rente" | |
 | extern | string or integer | |
-| organization | string | |
+| organization | string | Organization involved in the award |
 | honoree | object | |
 | &nbsp; &nbsp; honoree.first_name | string | |
 | &nbsp; &nbsp; honoree.last_name | string | |
