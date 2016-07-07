@@ -72,6 +72,49 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 
 ## researcher
 
+| machine name | data type | description |
+| --- | --- | --- |
+| _id | string ("^[0-9]+$") or integer | |
+| account_status | string, enumeration: "active", "inactive" | |
+| account_type | string | |
+| password | string | |
+| login | string | |
+| email | string, format: email | |
+| first_name | string | |
+| last_name | string | |
+| full_name | string | |
+| department | array | |
+| department._id | string ("^[0-9]+$") or integer | |
+| citation | object | |
+| citation.ama | string | |
+| citation.apa | string | |
+| citation.apa_indent | string | |
+| citation.aps | string | |
+| citation.bio1 | string | |
+| citation.default | string | |
+| citation.dgps | string | |
+| citation.ewi | string | |
+| citation.frontShortTitle | string | |
+| citation.frontiers | string | |
+| citation.harvard1 | string | |
+| citation.ieee | string | |
+| citation.lncs | string | |
+| citation.mla | string | |
+| citation.pub | string | |
+| citation.sfb882 | string | |
+| citation.wels | string | |
+| creator | object | |
+| creator.login | string | |
+| external_id | object | |
+| external_id.isi | string ("^[0-9]+$") | |
+| external_id.pmid | string ("^[0-9]+$") or integer | |
+| intvolume | string | |
+| isi | string | |
+| issue | string | |
+| marked | boolean or integer (0 or 1) or string ("0" or "1") | |
+| page | string ("^[0-9]+(-[0-9]+)?$") | |
+| pmid | string ("^[0-9]+$") or integer | |
+
 ## department
 
 | machine name | data type | description |
