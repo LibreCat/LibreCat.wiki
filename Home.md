@@ -8,7 +8,7 @@
   * [[Data schema]]
 * [[File Store]]
 * [[CSL Server]]
-* [[Authentuication]]
+* [[Authentication]]
 * Customization
   * [[Layers]]
   * [[Add/Change Fields]]
