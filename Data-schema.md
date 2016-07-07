@@ -40,35 +40,35 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 
 ## publication
 
-| machine name | data type | description |
-| --- | --- | --- |
-| _id | string ("^[0-9]+$") or integer | Publication identifier |
-| type | string, enumeration: "original", "book", "book_editor", "book_chapter", "review", "conference_abstract", "conference_editor", "conference", "dissertation", "encyclopedia_article", "journal_article", "journal_editor", "newspaper_article", "patent", "preprint", "report", "translation", "translation_chapter", "working_paper", "bi_dissertation", "research_data" | Publication type |
-| date_created | string | Record creation date |
-| date_submitted | string | ?not in use? |
-| date_updated | string | Record last update date |
-| doi | string, pattern: ^10[.][0-9]{4,}(?:[.][0-9]+)*/(?:(?!["&'<>])\S)+$ | DOI |
-| author | object | Author |
-| &mdash;author.first_name | string | Author's first name|
-| &mdash;author.last_name | string | Author's last name |
-| &mdash;author.full_name | string | Author's full name |
-| title | string | Publication title |
-| alternativeTitle | string | Alternative title |
-| publication | string | Title of host publication |
-| publication_identifier | object | Publication identifier |
-| &mdash;publication_identifier.issn | string, pattern: '^[0-9]{4}-[0-9]{3}[0-9Xx]$' | ISSN identifier |
-| publication_status | string, enumeration: "draft", "submitted", "accepted", "inpress", "epub_ahead", "published" | Publication status |
-| pubmedID | string (pattern: '^[0-9]+$') or integer | PubMed identifier |
-| quality_controlled | boolean or integer (0 or 1) or string ("0" or "1") | Flag of quality control |
-| status | string, enumeration: "new", "submitted", "public", "returned", "private" | Record status |
-| department | array or object | Department |
-| &mdash;department._id | string (pattern: "^[0-9]+$") or integer | Department identifier (reference to the department table) |
-| &mdash;department.tree._id | string (pattern: "^[0-9]+$") or integer | Department's hierarchical tree |
-| year | string (pattern: "^[0-9]+$") or integer | Pulication year |
-| abstract | array of objects | Abstract |
-| &mdash;abstract.lang | string, enumeration: "nl", "eng", "fr", "de" | Language of the abstract |
-| &mdash;abstract.text | string | The content of abstract |
-| language | array of enumerations (iso: "nl", name: "Dutch"; iso: "eng", name: "English"; iso: "fr", name: "French"; iso: "de", name: "German") | Language of publication |
+| machine name | data type | description | mandatory |
+| --- | --- | --- | --- |
+| _id | string ("^[0-9]+$") or integer | Publication identifier | Y |
+| type | string, enumeration: "original", "book", "book_editor", "book_chapter", "review", "conference_abstract", "conference_editor", "conference", "dissertation", "encyclopedia_article", "journal_article", "journal_editor", "newspaper_article", "patent", "preprint", "report", "translation", "translation_chapter", "working_paper", "bi_dissertation", "research_data" | Publication type | Y |
+| date_created | string | Record creation date | Y |
+| date_submitted | string | ?not in use? |  |
+| date_updated | string | Record last update date | Y |
+| doi | string, pattern: ^10[.][0-9]{4,}(?:[.][0-9]+)*/(?:(?!["&'<>])\S)+$ | DOI |  |
+| author | object | Author | Y |
+| &mdash;author.first_name | string | Author's first name| Y |
+| &mdash;author.last_name | string | Author's last name | Y |
+| &mdash;author.full_name | string | Author's full name | Y |
+| title | string | Publication title | Y |
+| alternativeTitle | string | Alternative title |  |
+| publication | string | Title of host publication |  |
+| publication_identifier | object | Publication identifier |  |
+| &mdash;publication_identifier.issn | string, pattern: '^[0-9]{4}-[0-9]{3}[0-9Xx]$' | ISSN identifier |  |
+| publication_status | string, enumeration: "draft", "submitted", "accepted", "inpress", "epub_ahead", "published" | Publication status |  |
+| pubmedID | string (pattern: '^[0-9]+$') or integer | PubMed identifier |  |
+| quality_controlled | boolean or integer (0 or 1) or string ("0" or "1") | Flag of quality control |  |
+| status | string, enumeration: "new", "submitted", "public", "returned", "private" | Record status |  |
+| department | array or object | Department |  |
+| &mdash;department._id | string (pattern: "^[0-9]+$") or integer | Department identifier (reference to the department table) | Y |
+| &mdash;department.tree._id | string (pattern: "^[0-9]+$") or integer | Department's hierarchical tree |  |
+| year | string (pattern: "^[0-9]+$") or integer | Publication year | Y |
+| abstract | array of objects | Abstract |  |
+| &mdash;abstract.lang | string, enumeration: "nl", "eng", "fr", "de" | Language of the abstract |  |
+| &mdash;abstract.text | string | The content of abstract |  |
+| language | array of enumerations (iso: "nl", name: "Dutch"; iso: "eng", name: "English"; iso: "fr", name: "French"; iso: "de", name: "German") | Language of publication |  |
 
 ## researcher
 
