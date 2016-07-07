@@ -1,0 +1,1 @@
+Current progress is visible here: https://github.com/subugoe/LibreCat/tree/dev
