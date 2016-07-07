@@ -22,8 +22,8 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | year | string, pattern: "^[0-9]{4}$" | |
 | comment | string | |
 | department | object | |
-|   department._id | string or integer | |
-|   department.name | string | |
+|  &nbsp; department._id | string or integer | |
+|  &nbsp; department.name | string | |
 | einrichtung | object | |
 | einrichtung.name | string | |
 | einrichtung._id | string | |
