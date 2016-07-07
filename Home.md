@@ -1,6 +1,7 @@
 ## Table of contents
 
 * [[Installation]]
+* [[Architecture]]
 * [[Configuration]]
 * [[Contributing]]
 * [[Import Data]]
