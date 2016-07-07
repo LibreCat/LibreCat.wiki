@@ -100,4 +100,6 @@ command:
     added 8
     added 9
 
-[TODO: how to upload fulltext content and link it to the metadata record]
+Next steps: 
+* read in the [[Data schema]] section how to map your own data to LibreCat.
+* read in the [[File store]] section how to upload binary files.
