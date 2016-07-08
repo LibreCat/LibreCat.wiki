@@ -82,6 +82,15 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | volume | string | Volume |  |
 | issue | string | Issue number |  |
 | page | string ("^[0-9]+(-[0-9]+)?$") | Page number |  |
+| external_id | object | External identifier |  |
+| &mdash;isi | string | Web of Science  identifier |  |
+| &mdash;pmid | string | PubMed identifier |  |
+| &mdash;inspire | string | Inspire identifier |  |
+| &mdash;arxiv | string | Arxiv identifier |  |
+| &mdash;pihillister | string | Phillister identifier |  |
+| &mdash;ahf | string | ??? identifier |  |
+| &mdash;opac | string | Opac identifier |  |
+| &mdash;scoap3 | string | ??? identifier |  | 
 | file | array of objects | File uploads |  |
 | &mdash;access_level | string, enumeration: <ul type="square"><li>"open_access"</li><li>"local"</li><li>"closed"</li><li>"request"</li></ul> | Access level | Y |
 | &mdash;content_type | string | MIME Type | Y |
@@ -127,12 +136,6 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | full_name | string | Full name | Y |
 | department | array | Department |  |
 | &mdash;department._id | string ("^[0-9]+$") or integer | Department identifier |  |
-| external_id | object | External identifier |  |
-| &mdash;external_id.isi | string ("^[0-9]+$") | Web of Science  identifier |  |
-| &mdash;external_id.pmid | string ("^[0-9]+$") or integer | PubMed identifier |  |
-| isi | string | Web of Science  identifier |  |
-| marked | boolean or integer (0 or 1) or string ("0" or "1") | |  |
-| pmid | string ("^[0-9]+$") or integer | PubMed identifier |  |
 
 ## department
 
