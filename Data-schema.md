@@ -61,7 +61,7 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | pubmedID | string ("^[0-9]+$") or integer | PubMed identifier |  |
 | quality_controlled | boolean or integer (0 or 1) or string ("0" or "1") | Flag of quality control |  |
 | status | string, enumeration: <ul type="square"><li>"new"</li><li>"submitted"</li><li>"public"</li><li>"returned"</li><li>"private"</li></ul> | Record status |  |
-| department | array or object | Department |  |
+| department | array of objects | Department |  |
 | &mdash;department._id | string ("^[0-9]+$") or integer | Department identifier (reference to the department table) | Y |
 | &mdash;department.tree._id | string ("^[0-9]+$") or integer | Department's hierarchical tree |  |
 | year | string ("^[0-9]+$") or integer | Publication year | Y |
@@ -69,6 +69,17 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | &mdash;abstract.lang | string, enumeration: <ul type="square"><li>"nl"</li><li>"eng"</li><li>"fr"</li><li>"de"</li></ul> | Language of the abstract |  |
 | &mdash;abstract.text | string | The content of abstract |  |
 | language | array of enumerations <ul type="square"><li>iso: "nl", name: "Dutch"</li><li>iso: "eng", name: "English"</li><li>iso: "fr", name: "French"</li><li>iso: "de", name: "German"</li></ul> | Language of publication |  |
+| file | array of objects | File uploads |  |
+| &mdash;access_level | string, enumeration: <ul type="square"><li>"open_access"</li><li>"local"</li><li>"closed"</li><li>"request"</li></ul> | Access level | Y |
+| &mdash;content_type | string | MIME Type | Y |
+| &mdash;creator | string | User name | Y |
+| &mdash;date_created | string (date-time) | Upload date | Y |
+| &mdash;date_updated | string (date-time) | Last modification date | Y |
+| &mdash;file_id | integer | Persistent File Id | Y |
+| &mdash;file_name | string | File name | Y |
+| &mdash;file_size | integer | File size | Y |
+| &mdash;open_access | integer | ??? | Y |
+| &mdash;relation | string, enumeration: <ul type="square"><li>"main_file"</li><li>"confirmation"</li><li>"table_of_contents"</li><li>"erratum"</li><li>"supplementary_material"</li><li>"other"</li><li>"hidden"</li></ul> | Relation upload to main record | Y |
 
 ## researcher
 
