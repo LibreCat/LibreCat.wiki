@@ -83,15 +83,15 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | issue | string | Issue number |  |
 | page | string ("^[0-9]+(-[0-9]+)?$") | Page number |  |
 | external_id | object | External identifier |  |
-| &mdash;isi | string | Web of Science  identifier |  |
-| &mdash;pmid | string | PubMed identifier |  |
-| &mdash;inspire | string | Inspire identifier |  |
-| &mdash;arxiv | string | Arxiv identifier |  |
-| &mdash;pihillister | string | Phillister identifier |  |
-| &mdash;ahf | string | ??? identifier |  |
-| &mdash;opac | string | Opac identifier |  |
-| &mdash;scoap3 | string | ??? identifier |  | 
-| &mdash;unknown | string | Unknown source identifier |  |
+| &mdash;external_id.isi | string | Web of Science  identifier |  |
+| &mdash;external_id.pmid | string | PubMed identifier |  |
+| &mdash;external_id.inspire | string | Inspire identifier |  |
+| &mdash;external_id.arxiv | string | Arxiv identifier |  |
+| &mdash;external_id.pihillister | string | Phillister identifier |  |
+| &mdash;external_id.ahf | string | ??? identifier |  |
+| &mdash;external_id.opac | string | Opac identifier |  |
+| &mdash;external_id.scoap3 | string | ??? identifier |  | 
+| &mdash;external_id.unknown | string | Unknown source identifier |  |
 | file | array of objects | File uploads |  |
 | &mdash;access_level | string, enumeration: <ul type="square"><li>"open_access"</li><li>"local"</li><li>"closed"</li><li>"request"</li></ul> | Access level | Y |
 | &mdash;content_type | string | MIME Type | Y |
