@@ -44,6 +44,8 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | --- | --- | --- | --- |
 | _id | string ("^[0-9]+$") or integer | Publication identifier | Y |
 | type | string, enumeration: <ul type="square"><li>"original"</li><li>"book"</li><li>"book_editor"</li><li>"book_chapter"</li><li>"review"</li><li>"conference_abstract"</li><li>"conference_editor"</li><li>"conference"</li><li>"dissertation"</li><li>"encyclopedia_article"</li><li>"journal_article"</li><li>"journal_editor"</li><li>"newspaper_article"</li><li>"patent"</li><li>"preprint"</li><li>"report"</li><li>"translation"</li><li>"translation_chapter"</li><li>"working_paper"</li><li>"bi_dissertation"</li><li>"research_data"</li></ul> | Publication type | Y |
+| creator | object | Creator |  |
+| &mdash;creator.login | string | Creator's login name |  |
 | date_created | string (date-time) | Record creation date | Y |
 | date_submitted | string (date-time) | ?not in use? |  |
 | date_updated | string (date-time) | Record last update date | Y |
@@ -125,8 +127,6 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | &mdash;citation.pub | string | |  |
 | &mdash;citation.sfb882 | string | |  |
 | &mdash;citation.wels | string | |  |
-| creator | object | Creator |  |
-| &mdash;creator.login | string | Creator's login name |  |
 | external_id | object | External identifier |  |
 | &mdash;external_id.isi | string ("^[0-9]+$") | Web of Science  identifier |  |
 | &mdash;external_id.pmid | string ("^[0-9]+$") or integer | PubMed identifier |  |
