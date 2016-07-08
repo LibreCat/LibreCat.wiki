@@ -56,6 +56,7 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | &mdash;editor.first_name | string | Editor's first name | Y |
 | &mdash;editor.last_name | string | Editor's last name | Y |
 | &mdash;editor.full_name | string | Editor's full name | Y |
+| corporate_editor | array of string | Coporate editors |  |
 | title | string | Publication title | Y |
 | alternative_title | string | Alternative title |  |
 | publication | string | Title of host publication |  |
