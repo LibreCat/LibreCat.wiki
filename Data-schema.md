@@ -91,6 +91,7 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | &mdash;ahf | string | ??? identifier |  |
 | &mdash;opac | string | Opac identifier |  |
 | &mdash;scoap3 | string | ??? identifier |  | 
+| &mdash;unknown | string | Unknown source identifier |  |
 | file | array of objects | File uploads |  |
 | &mdash;access_level | string, enumeration: <ul type="square"><li>"open_access"</li><li>"local"</li><li>"closed"</li><li>"request"</li></ul> | Access level | Y |
 | &mdash;content_type | string | MIME Type | Y |
