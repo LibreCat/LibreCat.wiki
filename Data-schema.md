@@ -9,7 +9,7 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | sort_id | string | Sortable identifier |  |
 | oldid | string | Old identifier |  |
 | award_id | string, pattern: "^AW[0-9]+$" | Award identifier |  |
-| rec_type | string, enumeration: <ul><li>"preis"</li><li>"auszeichnung"</li><li>"akademie"</li><li>"record"</li></ul> | Record type | Y |
+| rec_type | string, enumeration: <ul type="square"><li>"preis"</li><li>"auszeichnung"</li><li>"akademie"</li><li>"record"</li></ul> | Record type | Y |
 | date_created | string | The date the record is created |  |
 | date_updated | string | The date the record was last updated |  |
 | title | string | Award title | Y |
@@ -29,7 +29,7 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | &mdash;einrichtung._id | string | |  |
 | other_university | string | Name of another university involved in the award |  |
 | uni_member | string or integer | |  |
-| former_member | string, enumeration: <ul><li>"ja"</li><li>"nein"</li><li>"emeritiert"</li><li>"in Rente"</li></ul> | Former member |  |
+| former_member | string, enumeration: <ul type="square"><li>"ja"</li><li>"nein"</li><li>"emeritiert"</li><li>"in Rente"</li></ul> | Former member |  |
 | extern | string or integer | |  |
 | organization | string | Organization involved in the award |  |
 | honoree | object | |  |
@@ -43,7 +43,7 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | machine name | data type | description | mandatory |
 | --- | --- | --- | --- |
 | _id | string ("^[0-9]+$") or integer | Publication identifier | Y |
-| type | string, enumeration: "original", "book", "book_editor", "book_chapter", "review", "conference_abstract", "conference_editor", "conference", "dissertation", "encyclopedia_article", "journal_article", "journal_editor", "newspaper_article", "patent", "preprint", "report", "translation", "translation_chapter", "working_paper", "bi_dissertation", "research_data" | Publication type | Y |
+| type | string, enumeration: <ul type="square"><li>"original"</li><li>"book"</li><li>"book_editor"</li><li>"book_chapter"</li><li>"review"</li><li>"conference_abstract"</li><li>"conference_editor"</li><li>"conference"</li><li>"dissertation"</li><li>"encyclopedia_article"</li><li>"journal_article"</li><li>"journal_editor"</li><li>"newspaper_article"</li><li>"patent"</li><li>"preprint"</li><li>"report"</li><li>"translation"</li><li>"translation_chapter"</li><li>"working_paper"</li><li>"bi_dissertation"</li><li>"research_data"</li></ul> | Publication type | Y |
 | date_created | string | Record creation date | Y |
 | date_submitted | string | ?not in use? |  |
 | date_updated | string | Record last update date | Y |
@@ -57,25 +57,25 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | publication | string | Title of host publication |  |
 | publication_identifier | object | Publication identifier |  |
 | &mdash;publication_identifier.issn | string, pattern: '^[0-9]{4}-[0-9]{3}[0-9Xx]$' | ISSN identifier |  |
-| publication_status | string, enumeration: "draft", "submitted", "accepted", "inpress", "epub_ahead", "published" | Publication status |  |
+| publication_status | string, enumeration: <ul type="square"><li>"draft"</li><li>"submitted"</li><li>"accepted"</li><li>"inpress"</li><li>"epub_ahead"</li><li>"published"</li></ul> | Publication status |  |
 | pubmedID | string (pattern: '^[0-9]+$') or integer | PubMed identifier |  |
 | quality_controlled | boolean or integer (0 or 1) or string ("0" or "1") | Flag of quality control |  |
-| status | string, enumeration: "new", "submitted", "public", "returned", "private" | Record status |  |
+| status | string, enumeration: <ul type="square"><li>"new"</li><li>"submitted"</li><li>"public"</li><li>"returned"</li><li>"private"</li></ul> | Record status |  |
 | department | array or object | Department |  |
 | &mdash;department._id | string (pattern: "^[0-9]+$") or integer | Department identifier (reference to the department table) | Y |
 | &mdash;department.tree._id | string (pattern: "^[0-9]+$") or integer | Department's hierarchical tree |  |
 | year | string (pattern: "^[0-9]+$") or integer | Publication year | Y |
 | abstract | array of objects | Abstract |  |
-| &mdash;abstract.lang | string, enumeration: "nl", "eng", "fr", "de" | Language of the abstract |  |
+| &mdash;abstract.lang | string, enumeration: <ul type="square"><li>"nl"</li><li>"eng"</li><li>"fr"</li><li>"de"</li></ul> | Language of the abstract |  |
 | &mdash;abstract.text | string | The content of abstract |  |
-| language | array of enumerations (iso: "nl", name: "Dutch"; iso: "eng", name: "English"; iso: "fr", name: "French"; iso: "de", name: "German") | Language of publication |  |
+| language | array of enumerations <ul type="square"><li>iso: "nl", name: "Dutch"</li><li>iso: "eng", name: "English"</li><li>iso: "fr", name: "French"</li><li>iso: "de", name: "German"</li></ul> | Language of publication |  |
 
 ## researcher
 
 | machine name | data type | description | mandatory |
 | --- | --- | --- | --- |
 | _id | string ("^[0-9]+$") or integer | Researcher identifier | Y |
-| account_status | string, enumeration: "active", "inactive" | Account status | Y |
+| account_status | string, enumeration: <ul type="square"><li>"active"</li><li>"inactive"</li></ul> | Account status | Y |
 | account_type | string | Account type | Y |
 | password | string | Password |  |
 | login | string | Login name |  |
