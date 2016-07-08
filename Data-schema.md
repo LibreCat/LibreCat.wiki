@@ -4,31 +4,31 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 
 | machine name | data type | description | mandatory |
 | --- | --- | --- | --- |
-| _id | string | Award identifier | Y |
+| _id | string ("^AW[0-9]+$") | Award identifier | Y |
 | _version | string or integer | Award version |  |
 | sort_id | string | Sortable identifier |  |
 | oldid | string | Old identifier |  |
-| award_id | string, pattern: "^AW[0-9]+$" | Award identifier |  |
+| award_id | string ("^AW[0-9]+$") | Award identifier |  |
 | rec_type | string, enumeration: <ul type="square"><li>"preis"</li><li>"auszeichnung"</li><li>"akademie"</li><li>"record"</li></ul> | Record type | Y |
-| date_created | string | The date the record is created |  |
-| date_updated | string | The date the record was last updated |  |
+| date_created | string (date-time) | The date the record is created |  |
+| date_updated | string (date-time) | The date the record was last updated |  |
 | title | string | Award title | Y |
 | title_en | string | Award title in English |  |
 | norm_title | string | Normalized title |  |
 | description | string | Description |  |
 | description_en | string | Description in English |  |
-| url | string | URL |  |
+| url | string (uri) | URL |  |
 | proof | string | |  |
-| year | string, pattern: "^[0-9]{4}$" | Year of award |  |
+| year | string ("^[0-9]{4}$") | Year of award |  |
 | comment | string | Comment |  |
 | department | object | Department |  |
-| &mdash;department._id | string or integer | Department identifier |  |
+| &mdash;department._id | string ("^[0-9]+$") or integer | Department identifier |  |
 | &mdash;department.name | string | Department name |  |
 | einrichtung | object | |  |
 | &mdash;einrichtung.name | string | |  |
 | &mdash;einrichtung._id | string | |  |
 | other_university | string | Name of another university involved in the award |  |
-| uni_member | string or integer | |  |
+| uni_member | string ("0" or "1") or integer | |  |
 | former_member | string, enumeration: <ul type="square"><li>"ja"</li><li>"nein"</li><li>"emeritiert"</li><li>"in Rente"</li></ul> | Former member |  |
 | extern | string or integer | |  |
 | organization | string | Organization involved in the award |  |
@@ -44,27 +44,27 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | --- | --- | --- | --- |
 | _id | string ("^[0-9]+$") or integer | Publication identifier | Y |
 | type | string, enumeration: <ul type="square"><li>"original"</li><li>"book"</li><li>"book_editor"</li><li>"book_chapter"</li><li>"review"</li><li>"conference_abstract"</li><li>"conference_editor"</li><li>"conference"</li><li>"dissertation"</li><li>"encyclopedia_article"</li><li>"journal_article"</li><li>"journal_editor"</li><li>"newspaper_article"</li><li>"patent"</li><li>"preprint"</li><li>"report"</li><li>"translation"</li><li>"translation_chapter"</li><li>"working_paper"</li><li>"bi_dissertation"</li><li>"research_data"</li></ul> | Publication type | Y |
-| date_created | string | Record creation date | Y |
-| date_submitted | string | ?not in use? |  |
-| date_updated | string | Record last update date | Y |
-| doi | string, pattern: ^10[.][0-9]{4,}(?:[.][0-9]+)*/(?:(?!["&'<>])\S)+$ | DOI |  |
+| date_created | string (date-time) | Record creation date | Y |
+| date_submitted | string (date-time) | ?not in use? |  |
+| date_updated | string (date-time) | Record last update date | Y |
+| doi | string ("^10[.][0-9]{4,}(?:[.][0-9]+)*/(?:(?!["&'<>])\S)+$") | DOI |  |
 | author | object | Author | Y |
-| &mdash;author.first_name | string | Author's first name| Y |
+| &mdash;author.first_name | string | Author's first name | Y |
 | &mdash;author.last_name | string | Author's last name | Y |
 | &mdash;author.full_name | string | Author's full name | Y |
 | title | string | Publication title | Y |
 | alternativeTitle | string | Alternative title |  |
 | publication | string | Title of host publication |  |
 | publication_identifier | object | Publication identifier |  |
-| &mdash;publication_identifier.issn | string, pattern: '^[0-9]{4}-[0-9]{3}[0-9Xx]$' | ISSN identifier |  |
+| &mdash;publication_identifier.issn | string ("^[0-9]{4}-[0-9]{3}[0-9Xx]$") | ISSN identifier |  |
 | publication_status | string, enumeration: <ul type="square"><li>"draft"</li><li>"submitted"</li><li>"accepted"</li><li>"inpress"</li><li>"epub_ahead"</li><li>"published"</li></ul> | Publication status |  |
-| pubmedID | string (pattern: '^[0-9]+$') or integer | PubMed identifier |  |
+| pubmedID | string ("^[0-9]+$") or integer | PubMed identifier |  |
 | quality_controlled | boolean or integer (0 or 1) or string ("0" or "1") | Flag of quality control |  |
 | status | string, enumeration: <ul type="square"><li>"new"</li><li>"submitted"</li><li>"public"</li><li>"returned"</li><li>"private"</li></ul> | Record status |  |
 | department | array or object | Department |  |
-| &mdash;department._id | string (pattern: "^[0-9]+$") or integer | Department identifier (reference to the department table) | Y |
-| &mdash;department.tree._id | string (pattern: "^[0-9]+$") or integer | Department's hierarchical tree |  |
-| year | string (pattern: "^[0-9]+$") or integer | Publication year | Y |
+| &mdash;department._id | string ("^[0-9]+$") or integer | Department identifier (reference to the department table) | Y |
+| &mdash;department.tree._id | string ("^[0-9]+$") or integer | Department's hierarchical tree |  |
+| year | string ("^[0-9]+$") or integer | Publication year | Y |
 | abstract | array of objects | Abstract |  |
 | &mdash;abstract.lang | string, enumeration: <ul type="square"><li>"nl"</li><li>"eng"</li><li>"fr"</li><li>"de"</li></ul> | Language of the abstract |  |
 | &mdash;abstract.text | string | The content of abstract |  |
@@ -76,10 +76,10 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | --- | --- | --- | --- |
 | _id | string ("^[0-9]+$") or integer | Researcher identifier | Y |
 | account_status | string, enumeration: <ul type="square"><li>"active"</li><li>"inactive"</li></ul> | Account status | Y |
-| account_type | string | Account type | Y |
-| password | string | Password |  |
-| login | string | Login name |  |
-| email | string, format: email | Email address |  |
+| account_type | string ("^\S+$") | Account type | Y |
+| password | string ("^\S+$") | Password |  |
+| login | string ("^\S+$") | Login name |  |
+| email | string (email) | Email address |  |
 | first_name | string | First name | Y |
 | last_name | string | Last name | Y |
 | full_name | string | Full name | Y |
@@ -164,7 +164,7 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 
 | machine name | data type | description | mandatory |
 | --- | --- | --- | --- |
-| _id | string (pattern: "^RG[0-9]+$") | Research group identifier | Y |
+| _id | string ("^RG[0-9]+$") | Research group identifier | Y |
 | name | string | Name of research group | Y | 
 | acronym | string | Acronym |  |
 | start_date | string | The research group's starting date |  |
