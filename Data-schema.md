@@ -9,7 +9,7 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | sort_id | string | Sortable identifier |  |
 | oldid | string | Old identifier |  |
 | award_id | string, pattern: "^AW[0-9]+$" | Award identifier |  |
-| rec_type | string, enumeration: "preis", "auszeichnung", "akademie", "record" | Record type | Y |
+| rec_type | string, enumeration: <ul><li>"preis"</li><li>"auszeichnung"</li><li>"akademie"</li><li>"record"</li></ul> | Record type | Y |
 | date_created | string | The date the record is created |  |
 | date_updated | string | The date the record was last updated |  |
 | title | string | Award title | Y |
