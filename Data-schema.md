@@ -53,7 +53,7 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | &mdash;author.last_name | string | Author's last name | Y |
 | &mdash;author.full_name | string | Author's full name | Y |
 | title | string | Publication title | Y |
-| alternativeTitle | string | Alternative title |  |
+| alternative_title | string | Alternative title |  |
 | publication | string | Title of host publication |  |
 | publication_identifier | object | Publication identifier |  |
 | &mdash;publication_identifier.issn | string ("^[0-9]{4}-[0-9]{3}[0-9Xx]$") | ISSN identifier |  |
