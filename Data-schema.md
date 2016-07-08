@@ -76,6 +76,10 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | language | array of enumerations <ul type="square"><li>iso: "nl", name: "Dutch"</li><li>iso: "eng", name: "English"</li><li>iso: "fr", name: "French"</li><li>iso: "de", name: "German"</li></ul> | Language of publication |  |
 | publisher| string | Publisher |  |
 | place | string | Place of publication |  |
+| intvolume | string | ??? |  |
+| volume | string | Volume |  |
+| issue | string | Issue number |  |
+| page | string ("^[0-9]+(-[0-9]+)?$") | Page number |  |
 | file | array of objects | File uploads |  |
 | &mdash;access_level | string, enumeration: <ul type="square"><li>"open_access"</li><li>"local"</li><li>"closed"</li><li>"request"</li></ul> | Access level | Y |
 | &mdash;content_type | string | MIME Type | Y |
@@ -126,11 +130,8 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | external_id | object | External identifier |  |
 | &mdash;external_id.isi | string ("^[0-9]+$") | Web of Science  identifier |  |
 | &mdash;external_id.pmid | string ("^[0-9]+$") or integer | PubMed identifier |  |
-| intvolume | string | |  |
 | isi | string | Web of Science  identifier |  |
-| issue | string | Issue number |  |
 | marked | boolean or integer (0 or 1) or string ("0" or "1") | |  |
-| page | string ("^[0-9]+(-[0-9]+)?$") | Page number |  |
 | pmid | string ("^[0-9]+$") or integer | PubMed identifier |  |
 
 ## department
