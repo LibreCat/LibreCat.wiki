@@ -29,7 +29,7 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | &mdash;einrichtung._id | string | |  |
 | other_university | string | Name of another university involved in the award |  |
 | uni_member | string or integer | |  |
-| former_member | string, enumeration: "ja", "nein", "emeritiert", "in Rente" | |  |
+| former_member | string, enumeration: <ul><li>"ja"</li><li>"nein"</li><li>"emeritiert"</li><li>"in Rente"</li></ul> | Former member |  |
 | extern | string or integer | |  |
 | organization | string | Organization involved in the award |  |
 | honoree | object | |  |
