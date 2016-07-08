@@ -93,22 +93,6 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | &mdash;file_size | integer | File size | Y |
 | &mdash;open_access | integer | ??? | Y |
 | &mdash;relation | string, enumeration: <ul type="square"><li>"main_file"</li><li>"confirmation"</li><li>"table_of_contents"</li><li>"erratum"</li><li>"supplementary_material"</li><li>"other"</li><li>"hidden"</li></ul> | Relation upload to main record | Y |
-
-## researcher
-
-| machine name | data type | description | mandatory |
-| --- | --- | --- | --- |
-| _id | string ("^[0-9]+$") or integer | Researcher identifier | Y |
-| account_status | string, enumeration: <ul type="square"><li>"active"</li><li>"inactive"</li></ul> | Account status | Y |
-| account_type | string ("^\S+$") | Account type | Y |
-| password | string ("^\S+$") | Password |  |
-| login | string ("^\S+$") | Login name |  |
-| email | string (email) | Email address |  |
-| first_name | string | First name | Y |
-| last_name | string | Last name | Y |
-| full_name | string | Full name | Y |
-| department | array | Department |  |
-| &mdash;department._id | string ("^[0-9]+$") or integer | Department identifier |  |
 | citation | object | Citation |  |
 | &mdash;citation.ama | string | Citation is AMA (American Medical Association) style |  |
 | &mdash;citation.apa | string | Citation in APA (American Psychological Association) style |  |
@@ -127,6 +111,22 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | &mdash;citation.pub | string | |  |
 | &mdash;citation.sfb882 | string | |  |
 | &mdash;citation.wels | string | |  |
+
+## researcher
+
+| machine name | data type | description | mandatory |
+| --- | --- | --- | --- |
+| _id | string ("^[0-9]+$") or integer | Researcher identifier | Y |
+| account_status | string, enumeration: <ul type="square"><li>"active"</li><li>"inactive"</li></ul> | Account status | Y |
+| account_type | string ("^\S+$") | Account type | Y |
+| password | string ("^\S+$") | Password |  |
+| login | string ("^\S+$") | Login name |  |
+| email | string (email) | Email address |  |
+| first_name | string | First name | Y |
+| last_name | string | Last name | Y |
+| full_name | string | Full name | Y |
+| department | array | Department |  |
+| &mdash;department._id | string ("^[0-9]+$") or integer | Department identifier |  |
 | external_id | object | External identifier |  |
 | &mdash;external_id.isi | string ("^[0-9]+$") | Web of Science  identifier |  |
 | &mdash;external_id.pmid | string ("^[0-9]+$") or integer | PubMed identifier |  |
