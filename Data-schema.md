@@ -74,6 +74,8 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | &mdash;abstract.lang | string, enumeration: <ul type="square"><li>"nl"</li><li>"eng"</li><li>"fr"</li><li>"de"</li></ul> | Language of the abstract |  |
 | &mdash;abstract.text | string | The content of abstract |  |
 | language | array of enumerations <ul type="square"><li>iso: "nl", name: "Dutch"</li><li>iso: "eng", name: "English"</li><li>iso: "fr", name: "French"</li><li>iso: "de", name: "German"</li></ul> | Language of publication |  |
+| publisher| string | Publisher |  |
+| place | string | Place of publication |  |
 | file | array of objects | File uploads |  |
 | &mdash;access_level | string, enumeration: <ul type="square"><li>"open_access"</li><li>"local"</li><li>"closed"</li><li>"request"</li></ul> | Access level | Y |
 | &mdash;content_type | string | MIME Type | Y |
