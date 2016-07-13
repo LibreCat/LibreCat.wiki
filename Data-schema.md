@@ -1,6 +1,6 @@
 The existing data schema is defined in the `catmandu.schemas.yml` file (at time of writing it is available only in the `dev` branch). The schema belows contains the following entities: award, publication, researcher, department, project, research group. 
 
-{*Generated on Wed Jul 13 13:47:19 2016  by  bin/schema2markdown.pl*}
+{*Generated on Wed Jul 13 14:05:38 2016  by  bin/schema2markdown.pl*}
 ## award
 
 | machine name | data type | description | mandatory |
@@ -120,6 +120,11 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | -citation.pub | string | ??? |  |
 | -citation.sfb882 | string | ??? |  |
 | -citation.wels | string | ??? |  |
+| conference | object | Conference details |  |
+| -conference.end_date | string | Conference end date |  |
+| -conference.location | string | Conference location |  |
+| -conference.name | string | Conference name |  |
+| -conference.start_date | string | Conference start date |  |
 | corporate_editor | array | Corporate editors |  |
 | creator | object | Creator |  |
 | -creator.login | string | Creator user name |  |
@@ -161,6 +166,7 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | -file.file_size | string or integer | File size |  |
 | -file.open_access | integer | ??? | Y |
 | -file.relation |  <ul type="square"><li>main_file</li><li>confirmation</li><li>table_of_contents</li><li>erratum</li><li>supplementary_material</li><li>other</li><li>hidden</li></ul> | Relation upload to main record | Y |
+| genbank | array | GenBank ID |  |
 | intvolume | string | ??? |  |
 | ipc | string | International patent classification |  |
 | ipn | string | Patent publication number |  |
@@ -169,12 +175,16 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | keyword | array | Keywords |  |
 | language | array | Language of publication |  |
 | -language.iso |  <ul type="square"><li>ara</li><li>chi</li><li>cze</li><li>dan</li><li>dut</li><li>eng</li><li>fin</li><li>fre</li><li>ger</li><li>gre</li><li>heb</li><li>hrv</li><li>hun</li><li>ice</li><li>ita</li><li>jpn</li><li>kor</li><li>lat</li><li>lav</li><li>mon</li><li>nor</li><li>other</li><li>pol</li><li>por</li><li>rum</li><li>rus</li><li>spa</li><li>srp</li><li>swe</li><li>tur</li></ul> |  |  |
+| locked | boolean or integer or  | Flag of locked for editing (except for admins) |  |
+| message | string | Notes, comments about this record |  |
 | msc_class | array | Mathematics Subject Classification |  |
+| nasc | array | NASC Seed Stock ID |  |
 | original_language | array | Language of original publication |  |
 | -original_language.iso |  <ul type="square"><li>ara</li><li>chi</li><li>cze</li><li>dan</li><li>dut</li><li>eng</li><li>fin</li><li>fre</li><li>ger</li><li>gre</li><li>heb</li><li>hrv</li><li>hun</li><li>ice</li><li>ita</li><li>jpn</li><li>kor</li><li>lat</li><li>lav</li><li>mon</li><li>nor</li><li>other</li><li>pol</li><li>por</li><li>rum</li><li>rus</li><li>spa</li><li>srp</li><li>swe</li><li>tur</li></ul> |  |  |
 | pacs_class | array | Physics and Astronomy Classification Scheme |  |
 | page | string | Page number |  |
 | place | string | Place of publication |  |
+| popular_science | boolean or integer or  | Flag of popular science |  |
 | project | array | Related projects |  |
 | -project._id | string (^P[0-9]+$) | Project identifier | Y |
 | -project.name | string | Project name |  |
@@ -206,6 +216,7 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | -translator.full_name | string | Person full name |  |
 | -translator.last_name | string | Person last name |  |
 | type |  <ul type="square"><li>original</li><li>book</li><li>book_editor</li><li>book_chapter</li><li>review</li><li>conference_abstract</li><li>conference_editor</li><li>conference</li><li>dissertation</li><li>encyclopedia_article</li><li>journal_article</li><li>journal_editor</li><li>newspaper_article</li><li>patent</li><li>preprint</li><li>report</li><li>translation</li><li>translation_chapter</li><li>working_paper</li><li>bi_dissertation</li><li>research_data</li></ul> | Publication type | Y |
+| ubi_funded | boolean or integer or  | Flag of APC co-financed by DFG |  |
 | urn | string | Universal Resource Name |  |
 | volume | string | Volume |  |
 | year | string or integer | Publication year | Y |
