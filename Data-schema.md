@@ -1,6 +1,6 @@
 The existing data schema is defined in the `catmandu.schemas.yml` file (at time of writing it is available only in the `dev` branch). The schema belows contains the following entities: award, publication, researcher, department, project, research group. 
 
-{*Generated on Wed Jul 13 14:05:38 2016  by  bin/schema2markdown.pl*}
+{*Generated on Wed Jul 13 14:26:00 2016  by  ./bin/schema2markdown.pl*}
 ## award
 
 | machine name | data type | description | mandatory |
@@ -19,7 +19,7 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | einrichtung | array | ??? |  |
 | -einrichtung._id | string | ??? |  |
 | -einrichtung.name | string | ??? |  |
-| extern |  or integer | ??? |  |
+| extern | <ul type="square"><li>0</li><li>1</li></ul> or integer | ??? |  |
 | former_member |  <ul type="square"><li>ja</li><li>nein</li><li>emeritiert</li><li>in Rente</li></ul> | Former member |  |
 | honoree | array | ??? |  |
 | -honoree.first_name | string | ??? | Y |
@@ -35,7 +35,7 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | sort_id | string | Sortable identifier |  |
 | title | string | Award title | Y |
 | title_en | string | Award title in English |  |
-| uni_member |  or integer | ??? |  |
+| uni_member | <ul type="square"><li>0</li><li>1</li></ul> or integer | ??? |  |
 | url | string | URL |  |
 | year | string (^[0-9]{4}$) | Year of award |  |
 
@@ -67,7 +67,7 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | -designated_editor.first_name | string | Designated editor first name |  |
 | -designated_editor.last_name | string | Designated editor last name |  |
 | end_date | string | Ending date |  |
-| funded | boolean or integer or  | Flag of funding status |  |
+| funded | boolean or integer or <ul type="square"><li>0</li><li>1</li></ul> | Flag of funding status |  |
 | funder | array | Funding agency |  |
 | grant_number | string | Grant number |  |
 | name | string | Project name | Y |
@@ -175,7 +175,7 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | keyword | array | Keywords |  |
 | language | array | Language of publication |  |
 | -language.iso |  <ul type="square"><li>ara</li><li>chi</li><li>cze</li><li>dan</li><li>dut</li><li>eng</li><li>fin</li><li>fre</li><li>ger</li><li>gre</li><li>heb</li><li>hrv</li><li>hun</li><li>ice</li><li>ita</li><li>jpn</li><li>kor</li><li>lat</li><li>lav</li><li>mon</li><li>nor</li><li>other</li><li>pol</li><li>por</li><li>rum</li><li>rus</li><li>spa</li><li>srp</li><li>swe</li><li>tur</li></ul> |  |  |
-| locked | boolean or integer or  | Flag of locked for editing (except for admins) |  |
+| locked | boolean or integer or <ul type="square"><li>0</li><li>1</li></ul> | Flag of locked for editing (except for admins) |  |
 | message | string | Notes, comments about this record |  |
 | msc_class | array | Mathematics Subject Classification |  |
 | nasc | array | NASC Seed Stock ID |  |
@@ -184,7 +184,7 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | pacs_class | array | Physics and Astronomy Classification Scheme |  |
 | page | string | Page number |  |
 | place | string | Place of publication |  |
-| popular_science | boolean or integer or  | Flag of popular science |  |
+| popular_science | boolean or integer or <ul type="square"><li>0</li><li>1</li></ul> | Flag of popular science |  |
 | project | array | Related projects |  |
 | -project._id | string (^P[0-9]+$) | Project identifier | Y |
 | -project.name | string | Project name |  |
@@ -198,7 +198,7 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | publication_status |  <ul type="square"><li>draft</li><li>submitted</li><li>accepted</li><li>inpress</li><li>epub_ahead</li><li>published</li></ul> | Publication status |  |
 | publisher | string | Publisher |  |
 | pubmedID | string or integer | PubMed identifier |  |
-| quality_controlled | boolean or integer or  | Flag of quality control |  |
+| quality_controlled | boolean or integer or <ul type="square"><li>0</li><li>1</li></ul> | Flag of quality control |  |
 | report_number | string | Report number |  |
 | research_group | array | Research group |  |
 | -research_group._id | string (^RG[0-9]+$) | Research group identifier | Y |
@@ -215,8 +215,9 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | -translator.first_name | string | Person first name |  |
 | -translator.full_name | string | Person full name |  |
 | -translator.last_name | string | Person last name |  |
-| type |  <ul type="square"><li>original</li><li>book</li><li>book_editor</li><li>book_chapter</li><li>review</li><li>conference_abstract</li><li>conference_editor</li><li>conference</li><li>dissertation</li><li>encyclopedia_article</li><li>journal_article</li><li>journal_editor</li><li>newspaper_article</li><li>patent</li><li>preprint</li><li>report</li><li>translation</li><li>translation_chapter</li><li>working_paper</li><li>bi_dissertation</li><li>research_data</li></ul> | Publication type | Y |
-| ubi_funded | boolean or integer or  | Flag of APC co-financed by DFG |  |
+| type |  <ul type="square"><li>original</li><li>book</li><li>book_editor</li><li>book_chapter</li><li>revFixing schema to markdown generator for booleans
+iew</li><li>conference_abstract</li><li>conference_editor</li><li>conference</li><li>dissertation</li><li>encyclopedia_article</li><li>journal_article</li><li>journal_editor</li><li>newspaper_article</li><li>patent</li><li>preprint</li><li>report</li><li>translation</li><li>translation_chapter</li><li>working_paper</li><li>bi_dissertation</li><li>research_data</li></ul> | Publication type | Y |
+| ubi_funded | boolean or integer or <ul type="square"><li>0</li><li>1</li></ul> | Flag of APC co-financed by DFG |  |
 | urn | string | Universal Resource Name |  |
 | volume | string | Volume |  |
 | year | string or integer | Publication year | Y |
