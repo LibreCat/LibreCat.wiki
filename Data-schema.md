@@ -1,7 +1,6 @@
 The existing data schema is defined in the `catmandu.schemas.yml` file (at time of writing it is available only in the `dev` branch). The schema belows contains the following entities: award, publication, researcher, department, project, research group. 
 
-{*Generated on Wed Jul 13 11:37:50 2016  by  ./bin/schema2markdown.pl*}
-
+{*Generated on Wed Jul 13 12:02:06 2016  by  bin/schema2markdown.pl*}
 ## award
 
 | machine name | data type | description | mandatory |
@@ -91,7 +90,7 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | --- | --- | --- | --- |
 | _id | string or integer | Publication identifier | Y |
 | abstract | array | Abstract |  |
-| -abstract.lang | string <ul type="square"><li>nl</li><li>eng</li><li>fr</li><li>de</li></ul> | Abstract used language |  |
+| -abstract.lang | string <ul type="square"><li>ara</li><li>chi</li><li>cze</li><li>dan</li><li>dut</li><li>eng</li><li>fin</li><li>fre</li><li>ger</li><li>gre</li><li>heb</li><li>hrv</li><li>hun</li><li>ice</li><li>ita</li><li>jpn</li><li>kor</li><li>lat</li><li>lav</li><li>mon</li><li>nor</li><li>other</li><li>pol</li><li>por</li><li>rum</li><li>rus</li><li>spa</li><li>srp</li><li>swe</li><li>tur</li></ul> | Abstract used language |  |
 | -abstract.text | string | Abstract content |  |
 | alternative_title | array | Alternative title |  |
 | author | array | Author |  |
@@ -154,6 +153,7 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | intvolume | string | ??? |  |
 | issue | string | Issue number |  |
 | language | array | Language of publication |  |
+| -language.iso | string <ul type="square"><li>ara</li><li>chi</li><li>cze</li><li>dan</li><li>dut</li><li>eng</li><li>fin</li><li>fre</li><li>ger</li><li>gre</li><li>heb</li><li>hrv</li><li>hun</li><li>ice</li><li>ita</li><li>jpn</li><li>kor</li><li>lat</li><li>lav</li><li>mon</li><li>nor</li><li>other</li><li>pol</li><li>por</li><li>rum</li><li>rus</li><li>spa</li><li>srp</li><li>swe</li><li>tur</li></ul> | ISO language code |  |
 | page | string | Page number |  |
 | place | string | Place of publication |  |
 | publication | string | Title of host publication |  |
