@@ -1,6 +1,6 @@
 The existing data schema is defined in the `catmandu.schemas.yml` file (at time of writing it is available only in the `dev` branch). The schema belows contains the following entities: award, publication, researcher, department, project, research group. 
 
-{*Generated on Wed Jul 13 14:26:00 2016  by  ./bin/schema2markdown.pl*}
+{*Generated on Wed Jul 13 14:28:28 2016  by  ./bin/schema2markdown.pl*}
 ## award
 
 | machine name | data type | description | mandatory |
@@ -215,8 +215,7 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | -translator.first_name | string | Person first name |  |
 | -translator.full_name | string | Person full name |  |
 | -translator.last_name | string | Person last name |  |
-| type |  <ul type="square"><li>original</li><li>book</li><li>book_editor</li><li>book_chapter</li><li>revFixing schema to markdown generator for booleans
-iew</li><li>conference_abstract</li><li>conference_editor</li><li>conference</li><li>dissertation</li><li>encyclopedia_article</li><li>journal_article</li><li>journal_editor</li><li>newspaper_article</li><li>patent</li><li>preprint</li><li>report</li><li>translation</li><li>translation_chapter</li><li>working_paper</li><li>bi_dissertation</li><li>research_data</li></ul> | Publication type | Y |
+| type |  <ul type="square"><li>original</li><li>book</li><li>book_editor</li><li>book_chapter</li><li>review</li><li>conference_abstract</li><li>conference_editor</li><li>conference</li><li>dissertation</li><li>encyclopedia_article</li><li>journal_article</li><li>journal_editor</li><li>newspaper_article</li><li>patent</li><li>preprint</li><li>report</li><li>translation</li><li>translation_chapter</li><li>working_paper</li><li>bi_dissertation</li><li>research_data</li></ul> | Publication type | Y |
 | ubi_funded | boolean or integer or <ul type="square"><li>0</li><li>1</li></ul> | Flag of APC co-financed by DFG |  |
 | urn | string | Universal Resource Name |  |
 | volume | string | Volume |  |
