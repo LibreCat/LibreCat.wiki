@@ -1,4 +1,6 @@
-The existing data schema is defined in the `catmandu.schemas.yml` file (at time of writing it is available only in the `dev` branch). The schema contains the following entities: award, publication, researcher, department, project, research group.
+The existing data schema is defined in the `catmandu.schemas.yml` file (at time of writing it is available only in the `dev` branch). The schema belows contains the following entities: award, publication, researcher, department, project, research group. 
+
+{*Generated on Wed Jul 13 11:37:50 2016  by  ./bin/schema2markdown.pl*}
 
 ## award
 
