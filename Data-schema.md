@@ -1,6 +1,6 @@
 The existing data schema is defined in the `catmandu.schemas.yml` file (at time of writing it is available only in the `dev` branch). The schema belows contains the following entities: award, publication, researcher, department, project, research group. 
 
-{*Generated on Wed Jul 13 14:28:28 2016  by  ./bin/schema2markdown.pl*}
+{*Generated on Wed Jul 13 14:57:43 2016  by  bin/schema2markdown.pl*}
 ## award
 
 | machine name | data type | description | mandatory |
@@ -92,6 +92,7 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | abstract | array | Abstract |  |
 | -abstract.lang |  <ul type="square"><li>ara</li><li>chi</li><li>cze</li><li>dan</li><li>dut</li><li>eng</li><li>fin</li><li>fre</li><li>ger</li><li>gre</li><li>heb</li><li>hrv</li><li>hun</li><li>ice</li><li>ita</li><li>jpn</li><li>kor</li><li>lat</li><li>lav</li><li>mon</li><li>nor</li><li>other</li><li>pol</li><li>por</li><li>rum</li><li>rus</li><li>spa</li><li>srp</li><li>swe</li><li>tur</li></ul> | Abstract used language |  |
 | -abstract.text | string | Abstract content |  |
+| alternative_id | array | Returned Record Ids |  |
 | alternative_title | array | Alternative title |  |
 | applicant | array | Patent applicant |  |
 | application_date | string | Patent application date |  |
@@ -199,6 +200,15 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | publisher | string | Publisher |  |
 | pubmedID | string or integer | PubMed identifier |  |
 | quality_controlled | boolean or integer or <ul type="square"><li>0</li><li>1</li></ul> | Flag of quality control |  |
+| related_material | object | Links to related materials |  |
+| -related_material.link | array | Related external links |  |
+| -link.description | string |  |  |
+| -link.relation |  <ul type="square"><li>main_file</li><li>table_of_contents</li><li>erratum</li><li>supplementary_material</li><li>research_data</li><li>software</li><li>earlier_version</li><li>later_version</li><li>contains</li><li>published_in</li><li>dissertation_contains</li><li>part_of_dissertation</li><li>old_edition</li><li>new_edition</li><li>continues</li><li>is_continued_by</li><li>popular_science</li><li>research_paper</li><li>translation</li><li>original</li><li>other</li><li>cites</li><li>is_cited_by</li><li>confirmation</li><li>hidden</li></ul> |  |  |
+| -link.url | string | URL to related document |  |
+| -related_material.record | array | Related records |  |
+| -record.id | string or integer | Identifier of related document |  |
+| -record.relation |  <ul type="square"><li>main_file</li><li>table_of_contents</li><li>erratum</li><li>supplementary_material</li><li>research_data</li><li>software</li><li>earlier_version</li><li>later_version</li><li>contains</li><li>published_in</li><li>dissertation_contains</li><li>part_of_dissertation</li><li>old_edition</li><li>new_edition</li><li>continues</li><li>is_continued_by</li><li>popular_science</li><li>research_paper</li><li>translation</li><li>original</li><li>other</li><li>cites</li><li>is_cited_by</li><li>confirmation</li><li>hidden</li></ul> |  |  |
+| -record.status |  <ul type="square"><li>draft</li><li>submitted</li><li>accepted</li><li>inpress</li><li>epub_ahead</li><li>published</li></ul> |  |  |
 | report_number | string | Report number |  |
 | research_group | array | Research group |  |
 | -research_group._id | string (^RG[0-9]+$) | Research group identifier | Y |
