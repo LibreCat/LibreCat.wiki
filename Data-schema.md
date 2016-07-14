@@ -1,6 +1,7 @@
 The existing data schema is defined in the `catmandu.schemas.yml` file (at time of writing it is available only in the `dev` branch). The schema belows contains the following entities: award, publication, researcher, department, project, research group. 
 
-{*Generated on Wed Jul 13 14:59:59 2016  by  bin/schema2markdown.pl*}
+{*Generated on Thu Jul 14 09:51:31 2016 by 'bin/librecat schemas markdown'*}
+
 ## award
 
 | machine name | data type | description | mandatory |
@@ -252,12 +253,37 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | --- | --- | --- | --- |
 | _id | string or integer | Researcher identifier | Y |
 | account_status |  <ul type="square"><li>active</li><li>inactive</li></ul> | Account status | Y |
-| account_type | string (^\S+$) | Account type | Y |
+| account_type |  <ul type="square"><li>external</li><li>unib</li></ul> | Account type | Y |
+| alias | string | Researcher alias name |  |
+| arxiv | string | Researcher arXiv identifier |  |
+| authorClaim | string | Researcher authorClaim identifier |  |
+| award_admin | boolean or integer or <ul type="square"><li>0</li><li>1</li></ul> | Is this user an award admin? |  |
+| data_manager | array | Data manager for departments |  |
+| -data_manager._id | string or integer | Department identifier |  |
+| date_created | string | The record creation date |  |
+| date_updated | string | The record's last modification date |  |
+| delegate | array | Delegate for researchers |  |
 | department | array | Department |  |
 | -department._id | string or integer | Department identifier |  |
+| edit_mode |  <ul type="square"><li>normal</li><li>expert</li></ul> | Preferred web form edit mode |  |
 | email | string | Email address |  |
 | first_name | string | First name | Y |
 | full_name | string | Full name | Y |
+| googleScholar | string | Researcher Google Scholar identifier |  |
+| inspire | string | Researcher Inspire identifier |  |
 | last_name | string | Last name | Y |
 | login | string (^\S+$) | Login name |  |
+| old_first_name | string | Older First name |  |
+| old_full_name | string | Older Full name |  |
+| old_last_name | string | Older Last name |  |
+| orcid | string | Researcher ORCID identifier |  |
 | password | string (^\S+$) | Password |  |
+| photo | string | Researcher photo URL |  |
+| project_reviewer | array | Reviewer for departments |  |
+| -project_reviewer._id | string (^P[0-9]+$) | Project identifier |  |
+| researcherId | string | Researcher Researcher Id identifier |  |
+| reviewer | array | Reviewer for departments |  |
+| -reviewer._id | string or integer | Department identifier |  |
+| scopusId | string | Researcher Scopus identifier |  |
+| style |  <ul type="square"><li>ama</li><li>angewandte-chemie</li><li>apa</li><li>apa_indent</li><li>aps</li><li>bio1</li><li>chicago</li><li>default</li><li>dgps</li><li>frontiers</li><li>harvard1</li><li>ieee</li><li>lncs</li><li>mla</li><li>wels</li></ul> | Preferred citation style |  |
+| super_admin | boolean or integer or <ul type="square"><li>0</li><li>1</li></ul> | Is this user a super admin? |  |
