@@ -1,6 +1,6 @@
 The existing data schema is defined in the `catmandu.schemas.yml` file (at time of writing it is available only in the `dev` branch). The schema belows contains the following entities: award, publication, researcher, department, project, research group. 
 
-{*Generated on Thu Jul 14 09:51:31 2016 by 'bin/librecat schemas markdown'*}
+{*Generated on Thu Jul 14 11:15:07 2016 by 'bin/librecat schemas markdown'*}
 
 ## award
 
@@ -14,14 +14,13 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | date_updated | string | Record creation time |  |
 | department | array | Department |  |
 | -department._id | string or integer | Department name | Y |
-| -department.name | string | Department identifier |  |
 | description | string | Description |  |
 | description_en | string | Description in English |  |
 | einrichtung | array | ??? |  |
 | -einrichtung._id | string | ??? |  |
 | -einrichtung.name | string | ??? |  |
 | extern | <ul type="square"><li>0</li><li>1</li></ul> or integer | ??? |  |
-| former_member |  <ul type="square"><li>ja</li><li>nein</li><li>emeritiert</li><li>in Rente</li></ul> | Former member |  |
+| former_member | string | Former member |  |
 | honoree | array | ??? |  |
 | -honoree.first_name | string | ??? | Y |
 | -honoree.full_name | string | ??? | Y |
@@ -71,6 +70,9 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | funded | boolean or integer or <ul type="square"><li>0</li><li>1</li></ul> | Flag of funding status |  |
 | funder | array | Funding agency |  |
 | grant_number | string | Grant number |  |
+| member | array | Participating university members |  |
+| -member.first_name | string | Participating university members first name |  |
+| -member.last_name | string | Participating university members last name |  |
 | name | string | Project name | Y |
 | owner | array | Project's owners |  |
 | -owner.first_name | string | Project's owners first name |  |
@@ -79,10 +81,8 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | -principal_investigator.first_name | string | Principal investigators first name |  |
 | -principal_investigator.last_name | string | Principal investigators last name |  |
 | psp_element | string | ??? |  |
+| sc39 | boolean or integer or <ul type="square"><li>0</li><li>1</li></ul> | ??? |  |
 | start_date | string | Starting date |  |
-| uni_member | array | Participating university members |  |
-| -uni_member.first_name | string | Participating university members first name |  |
-| -uni_member.last_name | string | Participating university members last name |  |
 | url | string | Project's URL |  |
 
 ## publication
@@ -238,10 +238,9 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | --- | --- | --- | --- |
 | _id | string (^RG[0-9]+$) | Research group identifier | Y |
 | acronym | string | Acronym |  |
-| affiliation | string | Affiliation of the research group |  |
 | date_created | string | The research group's ending date |  |
 | date_updated | string | The record's last modification date |  |
-| department | array | Departments involved |  |
+| department | array | Affiliation of the research group |  |
 | -department._id | string or integer | The department identifier |  |
 | end_date | string | The research group's ending date |  |
 | name | string | Name of research group | Y |
