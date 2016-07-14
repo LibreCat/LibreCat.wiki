@@ -1,6 +1,15 @@
-The existing data schema is defined in the `catmandu.schemas.yml` file (at time of writing it is available only in the `dev` branch). The schema belows contains the following entities: award, publication, researcher, department, project, research group. 
+The existing data schema is defined in the `catmandu.schemas.yml` file. The schemas belows contains the following entities: award, publication, researcher, department, project, research group. All provides data types reflect the input validation of the web forms and should be treated as a "loose", "good enough" validation when the web forms are a free text field and as a strict, exact validation when the forms use a selection.
 
-{*Generated on Thu Jul 14 11:44:54 2016 by 'bin/librecat schemas markdown'*}
+Use the command line tool 'bin/librecat' to generate this documentation:
+
+    $ bin/librecat schemas markdown
+
+Or to view the JSON schema of one entity:
+
+    $ bin/librecat schemas get publication
+
+
+{*Generated on Thu Jul 14 11:53:30 2016 by 'bin/librecat schemas markdown'*}
 
 ## award
 
@@ -17,7 +26,7 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | description | string | Description |  |
 | description_en | string | Description in English |  |
 | einrichtung | array | ??? |  |
-| -einrichtung._id | string | ??? |  |
+| -einrichtung._id | string or integer | ??? |  |
 | -einrichtung.name | string | ??? |  |
 | extern | boolean or integer or <ul type="square"><li>0</li><li>1</li></ul> | ??? |  |
 | former_member | string | Former member |  |
@@ -45,7 +54,7 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | --- | --- | --- | --- |
 | _id | string or integer | Department identifier | Y |
 | display | string | Displayed name |  |
-| layer | integer | ??? |  |
+| layer | string or integer | ??? |  |
 | name | string | Department name |  |
 | tree | array | Hierarchical structure | Y |
 | -tree._id | string or integer | Parent department |  |
@@ -58,7 +67,7 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | acronym | string | Project acronym |  |
 | affiliation | string | Project's affiliation |  |
 | alternative_name | string | Project's alternative name |  |
-| call_identifier | string | Identifier of the call |  |
+| call_identifier | string or integer | Identifier of the call |  |
 | cooperator | array | Cooperating partner |  |
 | date_created | string | The record creation date |  |
 | date_updated | string | The record's last modification date |  |
@@ -69,7 +78,7 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | end_date | string | Ending date |  |
 | funded | boolean or integer or <ul type="square"><li>0</li><li>1</li></ul> | Flag of funding status |  |
 | funder | array | Funding agency |  |
-| grant_number | string | Grant number |  |
+| grant_number | string or integer | Grant number |  |
 | member | array | Participating university members |  |
 | -member.first_name | string | Participating university members first name |  |
 | -member.last_name | string | Participating university members last name |  |
@@ -80,7 +89,7 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | principal_investigator | array | Principal investigators |  |
 | -principal_investigator.first_name | string | Principal investigators first name |  |
 | -principal_investigator.last_name | string | Principal investigators last name |  |
-| psp_element | string | ??? |  |
+| psp_element | string or integer | ??? |  |
 | sc39 | boolean or integer or <ul type="square"><li>0</li><li>1</li></ul> | ??? |  |
 | start_date | string | Starting date |  |
 | url | string | Project's URL |  |
@@ -254,8 +263,8 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | account_status |  <ul type="square"><li>active</li><li>inactive</li></ul> | Account status | Y |
 | account_type |  <ul type="square"><li>external</li><li>unib</li></ul> | Account type | Y |
 | alias | string | Researcher alias name |  |
-| arxiv | string | Researcher arXiv identifier |  |
-| authorClaim | string | Researcher authorClaim identifier |  |
+| arxiv | string or integer | Researcher arXiv identifier |  |
+| authorClaim | string or integer | Researcher authorClaim identifier |  |
 | award_admin | boolean or integer or <ul type="square"><li>0</li><li>1</li></ul> | Is this user an award admin? |  |
 | data_manager | array | Data manager for departments |  |
 | -data_manager._id | string or integer | Department identifier |  |
@@ -268,21 +277,21 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | email | string | Email address |  |
 | first_name | string | First name | Y |
 | full_name | string | Full name | Y |
-| googleScholar | string | Researcher Google Scholar identifier |  |
-| inspire | string | Researcher Inspire identifier |  |
+| googleScholar | string or integer | Researcher Google Scholar identifier |  |
+| inspire | string or integer | Researcher Inspire identifier |  |
 | last_name | string | Last name | Y |
 | login | string (^\S+$) | Login name |  |
 | old_first_name | string | Older First name |  |
 | old_full_name | string | Older Full name |  |
 | old_last_name | string | Older Last name |  |
-| orcid | string | Researcher ORCID identifier |  |
+| orcid | string or integer | Researcher ORCID identifier |  |
 | password | string (^\S+$) | Password |  |
 | photo | string | Researcher photo URL |  |
 | project_reviewer | array | Reviewer for departments |  |
 | -project_reviewer._id | string (^P[0-9]+$) | Project identifier |  |
-| researcherId | string | Researcher Researcher Id identifier |  |
+| researcherId | string or integer | Researcher Researcher Id identifier |  |
 | reviewer | array | Reviewer for departments |  |
 | -reviewer._id | string or integer | Department identifier |  |
-| scopusId | string | Researcher Scopus identifier |  |
+| scopusId | string or integer | Researcher Scopus identifier |  |
 | style |  <ul type="square"><li>ama</li><li>angewandte-chemie</li><li>apa</li><li>apa_indent</li><li>aps</li><li>bio1</li><li>chicago</li><li>default</li><li>dgps</li><li>frontiers</li><li>harvard1</li><li>ieee</li><li>lncs</li><li>mla</li><li>wels</li></ul> | Preferred citation style |  |
 | super_admin | boolean or integer or <ul type="square"><li>0</li><li>1</li></ul> | Is this user a super admin? |  |
