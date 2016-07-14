@@ -1,6 +1,6 @@
 The existing data schema is defined in the `catmandu.schemas.yml` file (at time of writing it is available only in the `dev` branch). The schema belows contains the following entities: award, publication, researcher, department, project, research group. 
 
-{*Generated on Thu Jul 14 11:15:07 2016 by 'bin/librecat schemas markdown'*}
+{*Generated on Thu Jul 14 11:44:54 2016 by 'bin/librecat schemas markdown'*}
 
 ## award
 
@@ -19,7 +19,7 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | einrichtung | array | ??? |  |
 | -einrichtung._id | string | ??? |  |
 | -einrichtung.name | string | ??? |  |
-| extern | <ul type="square"><li>0</li><li>1</li></ul> or integer | ??? |  |
+| extern | boolean or integer or <ul type="square"><li>0</li><li>1</li></ul> | ??? |  |
 | former_member | string | Former member |  |
 | honoree | array | ??? |  |
 | -honoree.first_name | string | ??? | Y |
@@ -97,7 +97,7 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | alternative_title | array | Alternative title |  |
 | applicant | array | Patent applicant |  |
 | application_date | string | Patent application date |  |
-| application_number | string | Patent application number |  |
+| application_number | string or integer | Patent application number |  |
 | author | array | Author |  |
 | -author.first_name | string | Person first name |  |
 | -author.full_name | string | Person full name |  |
@@ -137,26 +137,26 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | defense_date | string | Date of dissertation defense |  |
 | department | array | Department |  |
 | -department._id | string or integer | Department identifier | Y |
-| -department.tree | array | Hierarchical structure | Y |
+| -department.tree | array | Hierarchical structure |  |
 | -tree._id | string or integer | Parent department |  |
 | document_type |  <ul type="square"><li>bi_dissertation</li><li>book</li><li>book_chapter</li><li>book_editor</li><li>conference</li><li>conference_abstract</li><li>conference_editor</li><li>dissertation</li><li>encyclopedia_article</li><li>journal_article</li><li>journal_editor</li><li>newspaper_article</li><li>patent</li><li>preprint</li><li>report</li><li>research_data</li><li>review</li><li>translation</li><li>translation_chapter</li><li>working_paper</li></ul> |  |  |
-| doi | string | DOI |  |
-| edition | string | Edition |  |
+| doi | string or integer | DOI |  |
+| edition | string or integer | Edition |  |
 | editor | array | Editor |  |
 | -editor.first_name | string | Person first name |  |
 | -editor.full_name | string | Person full name |  |
 | -editor.last_name | string | Person last name |  |
 | email | string | Email address (of dissertation student) |  |
-| extern | integer | Published while at external organization |  |
+| extern | boolean or integer or <ul type="square"><li>0</li><li>1</li></ul> | Published while at external organization |  |
 | external_id | object | External identifier |  |
-| -external_id.ahf | string | ??? |  |
-| -external_id.arxiv | string | Arxiv identifier |  |
-| -external_id.inspire | string | Inspire identifier |  |
-| -external_id.isi | string | Web of Science identifier |  |
-| -external_id.opac | string | Opac identifier |  |
-| -external_id.pmid | string | PubMed identifier |  |
-| -external_id.scoap3 | string | ??? |  |
-| -external_id.unknown | string | Unknown source identifier |  |
+| -external_id.ahf | string or integer | ??? |  |
+| -external_id.arxiv | string or integer | Arxiv identifier |  |
+| -external_id.inspire | string or integer | Inspire identifier |  |
+| -external_id.isi | string or integer | Web of Science identifier |  |
+| -external_id.opac | string or integer | Opac identifier |  |
+| -external_id.pmid | string or integer | PubMed identifier |  |
+| -external_id.scoap3 | string or integer | ??? |  |
+| -external_id.unknown | string or integer | Unknown source identifier |  |
 | file | array | File uploads |  |
 | -file.access_level |  <ul type="square"><li>open_access</li><li>local</li><li>closed</li><li>request</li></ul> | Access level | Y |
 | -file.content_type | string | MIME Type | Y |
@@ -164,34 +164,34 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | -file.date_created | string | Upload date | Y |
 | -file.date_updated | string | Last modification date | Y |
 | -file.file_id | string or integer | Persistent File Id | Y |
-| -file.file_name | string | File name |  |
+| -file.file_name | string or integer | File name |  |
 | -file.file_size | string or integer | File size |  |
 | -file.open_access | integer | ??? | Y |
 | -file.relation |  <ul type="square"><li>main_file</li><li>confirmation</li><li>table_of_contents</li><li>erratum</li><li>supplementary_material</li><li>other</li><li>hidden</li></ul> | Relation upload to main record | Y |
 | genbank | array | GenBank ID |  |
 | intvolume | string | ??? |  |
-| ipc | string | International patent classification |  |
-| ipn | string | Patent publication number |  |
-| issue | string | Issue number |  |
+| ipc | string or integer | International patent classification |  |
+| ipn | string or integer | Patent publication number |  |
+| issue | string or integer | Issue number |  |
 | jel | array | Journal of Economic Literature Classification |  |
 | keyword | array | Keywords |  |
 | language | array | Language of publication |  |
 | -language.iso |  <ul type="square"><li>ara</li><li>chi</li><li>cze</li><li>dan</li><li>dut</li><li>eng</li><li>fin</li><li>fre</li><li>ger</li><li>gre</li><li>heb</li><li>hrv</li><li>hun</li><li>ice</li><li>ita</li><li>jpn</li><li>kor</li><li>lat</li><li>lav</li><li>mon</li><li>nor</li><li>other</li><li>pol</li><li>por</li><li>rum</li><li>rus</li><li>spa</li><li>srp</li><li>swe</li><li>tur</li></ul> |  |  |
 | locked | boolean or integer or <ul type="square"><li>0</li><li>1</li></ul> | Flag of locked for editing (except for admins) |  |
-| message | string | Notes, comments about this record |  |
+| message | string or integer | Notes, comments about this record |  |
 | msc_class | array | Mathematics Subject Classification |  |
 | nasc | array | NASC Seed Stock ID |  |
 | original_language | array | Language of original publication |  |
 | -original_language.iso |  <ul type="square"><li>ara</li><li>chi</li><li>cze</li><li>dan</li><li>dut</li><li>eng</li><li>fin</li><li>fre</li><li>ger</li><li>gre</li><li>heb</li><li>hrv</li><li>hun</li><li>ice</li><li>ita</li><li>jpn</li><li>kor</li><li>lat</li><li>lav</li><li>mon</li><li>nor</li><li>other</li><li>pol</li><li>por</li><li>rum</li><li>rus</li><li>spa</li><li>srp</li><li>swe</li><li>tur</li></ul> |  |  |
 | pacs_class | array | Physics and Astronomy Classification Scheme |  |
-| page | string | Page number |  |
+| page | string or integer | Page number |  |
 | place | string | Place of publication |  |
 | popular_science | boolean or integer or <ul type="square"><li>0</li><li>1</li></ul> | Flag of popular science |  |
 | project | array | Related projects |  |
 | -project._id | string (^P[0-9]+$) | Project identifier | Y |
 | -project.name | string | Project name |  |
 | publication | string | Title of host publication |  |
-| publication_date | string | Date of publication (patent/newpaper) |  |
+| publication_date | string or integer | Date of publication (patent/newpaper) |  |
 | publication_identifier | object | Publication identifier |  |
 | -publication_identifier.eisbn | array | electronic ISBN number |  |
 | -publication_identifier.eissn | array | electonic ISSN number |  |
@@ -210,7 +210,7 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | --related_material.record.id | string or integer | Identifier of related document |  |
 | --related_material.record.relation |  <ul type="square"><li>main_file</li><li>table_of_contents</li><li>erratum</li><li>supplementary_material</li><li>research_data</li><li>software</li><li>earlier_version</li><li>later_version</li><li>contains</li><li>published_in</li><li>dissertation_contains</li><li>part_of_dissertation</li><li>old_edition</li><li>new_edition</li><li>continues</li><li>is_continued_by</li><li>popular_science</li><li>research_paper</li><li>translation</li><li>original</li><li>other</li><li>cites</li><li>is_cited_by</li><li>confirmation</li><li>hidden</li></ul> |  |  |
 | --related_material.record.status |  <ul type="square"><li>draft</li><li>submitted</li><li>accepted</li><li>inpress</li><li>epub_ahead</li><li>published</li></ul> |  |  |
-| report_number | string | Report number |  |
+| report_number | string or integer | Report number |  |
 | research_group | array | Research group |  |
 | -research_group._id | string (^RG[0-9]+$) | Research group identifier | Y |
 | -research_group.name | string | Research group name |  |
@@ -228,8 +228,8 @@ The existing data schema is defined in the `catmandu.schemas.yml` file (at time 
 | -translator.last_name | string | Person last name |  |
 | type |  <ul type="square"><li>original</li><li>book</li><li>book_editor</li><li>book_chapter</li><li>review</li><li>conference_abstract</li><li>conference_editor</li><li>conference</li><li>dissertation</li><li>encyclopedia_article</li><li>journal_article</li><li>journal_editor</li><li>newspaper_article</li><li>patent</li><li>preprint</li><li>report</li><li>translation</li><li>translation_chapter</li><li>working_paper</li><li>bi_dissertation</li><li>research_data</li></ul> | Publication type | Y |
 | ubi_funded | boolean or integer or <ul type="square"><li>0</li><li>1</li></ul> | Flag of APC co-financed by DFG |  |
-| urn | string | Universal Resource Name |  |
-| volume | string | Volume |  |
+| urn | string or integer | Universal Resource Name |  |
+| volume | string or integer | Volume |  |
 | year | string or integer | Publication year | Y |
 
 ## research_group
