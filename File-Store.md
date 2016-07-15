@@ -7,11 +7,11 @@ File Stores are used in LibreCat to store uploaded files. The location of the st
               root: data/file_uploads
 
 By default LibreCat will use the <tt>LibreCat::FileStore::Simple</tt> implementation of a file store. This implementation
-provide an easy file based storage of uploads in the directory 'date/file_uploads'. The directory tree is 
+provides an easy file based storage of uploads in the directory 'date/file_uploads'. The directory tree is 
 created based on the record identifier of the associated publication. For instance, all files for publication 
 12345 are stored in the directory <tt>data/file_uploads/000/012/345</tt>.
 
-It is possible to upload files into other filestore implementations. As a demonstration LibreCat provides an 
+It is possible to upload files using other filestore implementations. As a demonstration LibreCat provides an 
 implementation in the [BagIt](https://en.wikipedia.org/wiki/BagIt) format or into a [FedoraCommons 3](http://fedorarepository.org/) database. The 'catmandu.files.yml' contains an example of such a configuration.
 To use for instance the 'BagIt' implementation, overwrite the <tt>filestore.default</tt> settings:
 
@@ -88,3 +88,10 @@ Given this file the metadata record will be updated with the <tt>publication fil
 When updating the record all previous stored values will be overwritten if they are different from the provided
 CSV file. If files weren't previously available in the record, they will be added. Also an automatic regeneration
 of the record thumbnail will be triggered by this command.
+
+To get a CSV file for all records with file uploads use the 'publication files' command without a file argument:
+
+    $ bin/librecat publication file
+    id       	access_level        	relation            	embargo        	file_name
+    000000002  	open_access         	main_file           	NA             	183589768.pdf
+    000000002  	open_access         	main_file           	NA             	cpanfile
