@@ -128,6 +128,6 @@ Or, the the 'store --csv list' to get a CSV file for all containers:
     002737386	thumbnail.png
     002737396	README.rtf
 
-In all FileStore CS listings the access_level, relation and embargo aren't filled out. They are only available in the metadate store. These fields are provided as a template to be added by hand (if they need to be changed).
+In all FileStore CSV listings the access_level, relation and embargo fields aren't filled out. They are only available in the metadate store. These fields are provided as a template to be added by hand (if they need to be changed).
 
 The CSV files can be used to add uploads via the command line to the metadata records, but also to change the ordering of files in records or change any of the file metadata fields.
