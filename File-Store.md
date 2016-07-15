@@ -117,15 +117,11 @@ Or, the the 'store --csv list' to get a CSV file for all containers:
     id	file_name	access_level	relation	embargo
     000000002	183589768.pdf
     000000002	cpanfile
-    000000002	thumbnail.png
     000000005	183589768.pdf
-    000000005	thumbnail.png
     000000010	slides.pdf
-    000000010	thumbnail.png
     002737386	cpanfile
     002737386	iconen.png
     002737386	new ODS JC Assenede.jpg
-    002737386	thumbnail.png
     002737396	README.rtf
 
 In all FileStore CSV listings the access_level, relation and embargo fields aren't filled out. They are only available in the metadate store. These fields are provided as a template to be added by hand (if they need to be changed).
