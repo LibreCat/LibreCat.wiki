@@ -62,4 +62,29 @@ files to the container will not change the database, nor will they be visible in
 
 To keep the container in sync with the web interface a listing of files need to be uploaded into the database. 
 This can be done with the 'publication files' command and a CSV file containing the files and metadata that need
-to be added to the metadata record.
+to be added to the metadata record:
+
+    $ cat files.csv
+    id       	access_level        	relation            	embargo        	file_name
+    000000002  	open_access         	main_file           	NA             	183589768.pdf
+    000000002  	open_access         	main_file           	NA             	cpanfile
+
+At a minimum the CSV need to contain the <tt>id</tt> and <tt>file_name</tt> of the files that need to be added
+to the metadata record. All the field that can be set are:
+
+* **id** - record identifier
+* **file_name** - file name
+* **access_level** - file access (open_access,local,closed,request)
+* **creator** - creator of the file
+* **relation** - relation of the file to the record (see [[Data-schema#publication]])
+* **embargo** - embargo period (or NA to delete the embargo)
+* **title** - title of the file (or NA to delete the title)
+* **description**  - short description of the file (or NA to delete the description)
+
+Given this file the metadata record will be updated with the <tt>publication files</tt> command:
+
+    $ bin/librecat publication files files.csv
+
+When updating the record all previous stored values will be overwritten if they are different from the provided
+CSV file. If files weren't previously available in the record, they will be added. Also an automatic regeneration
+of the record thumbnail will be triggered by this command.
