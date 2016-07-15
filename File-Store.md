@@ -57,7 +57,7 @@ To view the content of a file use the <tt>store get</tt> command with the name o
 
 File can be deleted with the <tt>store delete</tt> command and the entire container can be deleted with the <tt>store purge</tt> command.
 
-When changing the content of a FileStore container, the metadata records aren't touched. Adding or deleting
+When changing the content of a FileStore container, the metadata records aren't updated. Adding or deleting
 files to the container will not change the database, nor will they be visible in the web interface. 
 
 To keep the container in sync with the web interface a listing of files need to be uploaded into the database. 
