@@ -110,3 +110,5 @@ To create a CSV file for a FileStore container use the 'store --csv get' command
     id       	file_name        access_level   relation  embargo
     000000002    183589768.pdf
     000000002    cpanfile
+
+The CSV files can be used to add uploads via the command line to the metadata records, but also to change the ordering of files in records or change any of the file metadata fields.
