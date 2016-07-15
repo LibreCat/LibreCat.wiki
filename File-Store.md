@@ -1,0 +1,65 @@
+Files stores are used in LibreCat to store uploaded files. The location of the store is configured in the file 'catmandu.files.yml'.
+
+    filestore:
+        default: &filestore_settings
+            package: Simple
+            options:
+              root: data/file_uploads
+
+By default LibreCat will use the <tt>LibreCat::FileStore::Simple</tt> implementation of a file store. This implementation
+provide an easy file based storage of uploads in the directory 'date/file_uploads'. The directory tree is 
+created based on the record identifier of the associated publication. For instance, all files for publication 
+12345 are stored in the directory <tt>data/file_uploads/000/012/345</tt>.
+
+It is possible to upload files into other filestore implementations. As a demonstration LibreCat provides an 
+implementation in the [BagIt](https://en.wikipedia.org/wiki/BagIt) format or into a [FedoraCommons 3](http://fedorarepository.org/) database. The 'catmandu.files.yml' contains an example of such a configuration.
+To use for instance the 'BagIt' implementation, overwrite the <tt>filestore.default</tt> settings:
+
+    filestore:
+        default: &filestore_settings
+            package: BagIt
+            options:
+              root: data/bag_uploads
+
+LibreCat provides command line tools to access the file store. To see all records that contain file uploads 
+use the <tt>store list</tt> command:
+
+    $ bin/librecat store list
+    000000002                                   2   1323228 2016-07-05T14:13:18  2016-07-05T14:13:18
+    000000005                                   2   1323228 2016-07-05T14:33:45  2016-07-05T14:33:45
+
+In the example above record with id *000000002* has two files with a total size of '1323228' bytes. To view
+all files for one record use the <tt>store get</tt> command:
+
+    $ bin/librecat store get 000000002
+    key: 2
+    created: Tue Jul  5 14:13:18 2016
+    modified: Tue Jul  5 14:13:18 2016
+    #files: 2
+    application/pdf                            1174241  2016-07-05T14:13:18 183589768.pdf
+    image/png                                   148987  2016-07-05T14:13:18 thumbnail.png
+
+Files can be added with the <tt>store add</tt> command. In the example below the file <tt>cpanfile</tt> will be added to the file store container with id <tt>000000002</tt>:
+
+    $ bin/librecat store add 000000002 cpanfile
+    key: 2
+    created: Fri Jul 15 12:20:30 2016
+    modified: Fri Jul 15 12:20:30 2016
+    #files: 3
+    application/pdf                            1174241  2016-07-05T14:13:18 183589768.pdf
+    application/octet-stream                      3110  2016-07-15T12:20:30 cpanfile
+    image/png                                   148987  2016-07-05T14:13:18 thumbnail.png
+
+To view the content of a file use the <tt>store get</tt> command with the name of the file:
+
+    $ bin/librecat store get 000000002 cpanfile
+    ... {content} ...
+
+File can be deleted with the <tt>store delete</tt> command and the entire container can be deleted with the <tt>store purge</tt> command.
+
+When changing the content of a FileStore container, the metadata records aren't touched. Adding or deleting
+files to the container will not change the database, nor will they be visible in the web interface. 
+
+To keep the container in sync with the web interface a listing of files need to be uploaded into the database. 
+This can be done with the 'publication files' command and a CSV file containing the files and metadata that need
+to be added to the metadata record.
