@@ -106,7 +106,7 @@ To see the CSV listing for a single publication use the 'publication files' comm
 
 To create a CSV file for a FileStore container use the 'store --csv get' command:
 
-   $ bin/librecat store --csv get 000000002
-   id       	file_name        access_level   relation  embargo
-   000000002    183589768.pdf
-   000000002    cpanfile
+    $ bin/librecat store --csv get 000000002
+    id       	file_name        access_level   relation  embargo
+    000000002    183589768.pdf
+    000000002    cpanfile
