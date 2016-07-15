@@ -1,4 +1,4 @@
-Files stores are used in LibreCat to store uploaded files. The location of the store is configured in the file 'catmandu.files.yml'.
+File Stores are used in LibreCat to store uploaded files. The location of the store is configured in the file 'catmandu.files.yml'.
 
     filestore:
         default: &filestore_settings
