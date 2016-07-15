@@ -111,4 +111,23 @@ To create a CSV file for a FileStore container use the 'store --csv get' command
     000000002    183589768.pdf
     000000002    cpanfile
 
+Or, the the 'store --csv list' to get a CSV file for all containers:
+
+    $ bin/librecat store --csv list
+    id	file_name	access_level	relation	embargo
+    000000002	183589768.pdf
+    000000002	cpanfile
+    000000002	thumbnail.png
+    000000005	183589768.pdf
+    000000005	thumbnail.png
+    000000010	slides.pdf
+    000000010	thumbnail.png
+    002737386	cpanfile
+    002737386	iconen.png
+    002737386	new ODS JC Assenede.jpg
+    002737386	thumbnail.png
+    002737396	README.rtf
+
+In all FileStore CS listings the access_level, relation and embargo aren't filled out. They are only available in the metadate store. These fields are provided as a template to be added by hand (if they need to be changed).
+
 The CSV files can be used to add uploads via the command line to the metadata records, but also to change the ordering of files in records or change any of the file metadata fields.
