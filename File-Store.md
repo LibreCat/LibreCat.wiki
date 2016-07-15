@@ -95,3 +95,18 @@ To get a CSV file for all records with file uploads use the 'publication files' 
     id       	access_level        	relation            	embargo        	file_name
     000000002  	open_access         	main_file           	NA             	183589768.pdf
     000000002  	open_access         	main_file           	NA             	cpanfile
+
+To see the CSV listing for a single publication use the 'publication files' command with a record identifier:
+
+    $ bin/librecat publication file 000000002
+    id       	access_level        	relation            	embargo        	file_name
+    000000002  	open_access         	main_file           	NA             	183589768.pdf
+    000000002  	open_access         	main_file           	NA             	cpanfile
+
+
+To create a CSV file for a FileStore container use the 'store --csv get' command:
+
+   $ bin/librecat store --csv get 000000002
+   id       	file_name        access_level   relation  embargo
+   000000002    183589768.pdf
+   000000002    cpanfile
