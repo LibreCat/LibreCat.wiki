@@ -72,11 +72,11 @@ Bielefeld:
 
 # Todo September 1st
 
-* [x] Short example of the 'layers' feature (see [Layers])
+* [x] Short example of the 'layers' feature (see [[Layers]])
 * [ ] Master version
 * [ ] Neutral (=unbranded + hardcoded bielefeld leftovers gone)
 * [x] Backport productions fixes into dev (and master)
-* [ ] Documentation: installation guide , schema (what fields are expected) , layer + customization , how to add to development , coding style
+* [x] Documentation: installation guide , schema (what fields are expected) , layer + customization , how to add to development , coding style (see [[Installation]], [[Data-schema]], [[Layers]], [[Configuration]], [[Contributing]])
 * [ ] ElasticSearch 2.X
 * [ ] Bielfeld/Göttingen meeting
 
