@@ -72,7 +72,7 @@ Bielefeld:
 
 # Todo September 1st
 
-* [ ] Short example of the 'layers' feature
+* [x] Short example of the 'layers' feature (see [Layers])
 * [ ] Master version
 * [ ] Neutral (=unbranded + hardcoded bielefeld leftovers gone)
 * [x] Backport productions fixes into dev (and master)
