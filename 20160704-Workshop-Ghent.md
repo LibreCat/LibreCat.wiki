@@ -73,11 +73,11 @@ Bielefeld:
 # Todo September 1st
 
 * [x] Short example of the 'layers' feature (see [[Layers]])
-* [ ] Master version
+* [x] Master version
 * [ ] Neutral (=unbranded + hardcoded bielefeld leftovers gone)
 * [x] Backport productions fixes into dev (and master)
 * [x] Documentation: installation guide , schema (what fields are expected) , layer + customization , how to add to development , coding style (see [[Installation]], [[Data-schema]], [[Layers]], [[Configuration]], [[Contributing]])
 * [ ] ElasticSearch 2.X
-* [ ] Bielfeld/Göttingen meeting
+* [ ] next workshop in Bielefeld in September
 
 Communication channel: GitHub issues https://github.com/LibreCat/LibreCat/issues
