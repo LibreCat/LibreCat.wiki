@@ -56,7 +56,6 @@ Bielefeld:
 ## 4. Nice (must)/(to)  have
 
 * Continuous integration tests
-* Documentation how to enter the project (branches, versions)
 * Switch Bootstap to other frameworks? https://github.com/twbs/bootstrap-sass
 * Thoughts on using Dancer? Or provide a clean backend API
 * Scenarios how to deploy the software using , git, puppet etc..
