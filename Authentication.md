@@ -38,4 +38,4 @@ credentials. This database can be managed via the administative website 'Admin' 
 a new user with 'Account Type' set to 'External' it will be added to the researcher database.
 
 Third, when a login doesn't match the previous section then the LDAP database will be queried for credentials. To be
-able to use the Librecat web interface *a user should be registered first*! Use the  the administative website 'Admin' > 'Manage Accounts' to register users.
+able to use the Librecat web interface **a user should be registered first**! Use the  the administative website 'Admin' > 'Manage Accounts' to register users.
