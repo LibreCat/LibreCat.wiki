@@ -48,4 +48,6 @@ configuration options available for the LDAP authentication mechanism:
 * **search_base** - The base to search with a search_filter. E.g. search_base => 'dc=ugent, dc=be'
 * **search_attr** - The attribute to return from a search filter. E.g search_attr: 'ugentID'
 
+Other authenticaton methods can be created by creating Perl modules with the 'LibreCat::Auth' role (see lib/LibreCat/Auth.pm).
+
 To be able to use the Librecat web interface **a user should be registered first**! Use the administative website 'Admin' > 'Manage Accounts' to register users.
