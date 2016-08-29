@@ -50,4 +50,18 @@ configuration options available for the LDAP authentication mechanism:
 
 Other authenticaton methods can be created by creating Perl modules with the 'LibreCat::Auth' role (see lib/LibreCat/Auth.pm).
 
-To be able to use the Librecat web interface **a user should be registered first**! Use the administative website 'Admin' > 'Manage Accounts' to register users.
+To be able to use the Librecat web interface with any of the authentication methods above **a user must be registered first in the LibreCat database**! Use the administative website 'Admin' > 'Manage Accounts' to register users.
+
+The authentication procedure can be tested with the 'authentication_admin.pl' command line script:
+
+```(bash)
+$ bin/authentication_admin.pl -p einstein
+Password:
+OK
+---
+_id: 1234
+login: einstein
+password: $2a$08$p1zhJInkNqy9nvMFsEPde./hU4ERNQuX2UQUjZA/ddrp1uUXikn/6
+super_admin: 1
+...
+```
