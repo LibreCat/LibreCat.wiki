@@ -31,7 +31,7 @@ authentication:
 
 The configuration above shows three authentication methods.
 
-First, the user credentials are matched against a 'builtin_users' users database which is available when installing LibreCat. This 'builtin_users' usually only contains one administrative user 'einstein'. The configuration for this account can be found in the 'catmandu.local.yml' file.
+First, the user credentials are matched against a 'builtin_users' users database which is available when installing LibreCat. These 'builtin_users' usually only contain one administrative user 'einstein'. The configuration for this account can be found in the 'catmandu.local.yml' file.
 
 Second, when a login doesn't match the previous section then 'researcher' database will be queried to find login
 credentials. This database can be managed via the administative website 'Admin' > 'Manage Accounts'. When creating
