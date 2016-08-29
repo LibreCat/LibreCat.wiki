@@ -37,5 +37,15 @@ Second, when a login doesn't match the previous section then 'researcher' databa
 credentials. This database can be managed via the administative website 'Admin' > 'Manage Accounts'. When creating
 a new user with 'Account Type' set to 'External' it will be added to the researcher database.
 
-Third, when a login doesn't match the previous section then the LDAP database will be queried for credentials. To be
-able to use the Librecat web interface **a user should be registered first**! Use the  the administative website 'Admin' > 'Manage Accounts' to register users.
+Third, when a login doesn't match the previous section then the LDAP database will be queried for credentials. The
+configuration options available for the LDAP authentication mechanism:
+
+* **host** - The URL to the LDAP server. Use ldaps:// for a secure connection. Required
+* **auth_base** - The base to use when authenticating user credentials. Required
+* **base** - When a double binding is required, the bind parameters before checking user credentials.
+* **password** - An optional password required when doing a double binding.
+* **search_filter** - Some LDAP servers may require you to lookup a user identifier. Set a search filter to lookup a user. E.g. search_filter => '(uid=%s)'.
+* **search_base** - The base to search with a search_filter. E.g. search_base => 'dc=ugent, dc=be'
+* **search_attr** - The attribute to return from a search filter. E.g search_attr: 'ugentID'
+
+To be able to use the Librecat web interface **a user should be registered first**! Use the administative website 'Admin' > 'Manage Accounts' to register users.
