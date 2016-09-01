@@ -72,7 +72,7 @@ the result of the merging process use the 'catmandu config' command:
 
 Or, if you prefer a YAML output:
 
-    $ bin/librecay config to YAML
+    $ bin/librecat config to YAML
 
 A special key '_prefix' can be used in configuration files to ease the burden of typing very deep paths. These
 two configuration files are equivalent:
