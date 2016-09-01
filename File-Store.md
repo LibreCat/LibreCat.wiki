@@ -24,14 +24,14 @@ To use for instance the 'BagIt' implementation, overwrite the <tt>filestore.defa
 LibreCat provides command line tools to access the file store. To see all records that contain file uploads 
 use the <tt>file_store list</tt> command:
 
-    $ bin/librecat store list
+    $ bin/librecat file_store list
     000000002                                   2   1323228 2016-07-05T14:13:18  2016-07-05T14:13:18
     000000005                                   2   1323228 2016-07-05T14:33:45  2016-07-05T14:33:45
 
 In the example above record with id *000000002* has two files with a total size of '1323228' bytes. To view
-all files for one record use the <tt>store get</tt> command:
+all files for one record use the <tt>file_store get</tt> command:
 
-    $ bin/librecat store get 000000002
+    $ bin/librecat file_store get 000000002
     key: 2
     created: Tue Jul  5 14:13:18 2016
     modified: Tue Jul  5 14:13:18 2016
@@ -41,7 +41,7 @@ all files for one record use the <tt>store get</tt> command:
 
 Files can be added with the <tt>store add</tt> command. In the example below the file <tt>cpanfile</tt> will be added to the file store container with id <tt>000000002</tt>:
 
-    $ bin/librecat store add 000000002 cpanfile
+    $ bin/librecat file_store add 000000002 cpanfile
     key: 2
     created: Fri Jul 15 12:20:30 2016
     modified: Fri Jul 15 12:20:30 2016
@@ -50,12 +50,12 @@ Files can be added with the <tt>store add</tt> command. In the example below the
     application/octet-stream                      3110  2016-07-15T12:20:30 cpanfile
     image/png                                   148987  2016-07-05T14:13:18 thumbnail.png
 
-To view the content of a file use the <tt>store get</tt> command with the name of the file:
+To view the content of a file use the <tt>file_store get</tt> command with the name of the file:
 
-    $ bin/librecat store get 000000002 cpanfile
+    $ bin/librecat file_store get 000000002 cpanfile
     ... {content} ...
 
-File can be deleted with the <tt>store delete</tt> command and the entire container can be deleted with the <tt>store purge</tt> command.
+File can be deleted with the <tt>file_store delete</tt> command and the entire container can be deleted with the <tt>file_store purge</tt> command.
 
 When changing the content of a FileStore container, the metadata records aren't updated. Adding or deleting
 files to the container will not change the database, nor will they be visible in the web interface. 
@@ -106,14 +106,14 @@ To see the CSV listing for a single publication use the 'publication files' comm
 
 To create a CSV file for a FileStore container use the 'store --csv get' command:
 
-    $ bin/librecat store --csv get 000000002
+    $ bin/librecat file_store --csv get 000000002
     id       	file_name        access_level   relation  embargo
     000000002    183589768.pdf
     000000002    cpanfile
 
-Or, the the 'store --csv list' to get a CSV file for all containers:
+Or, the the 'file_store --csv list' to get a CSV file for all containers:
 
-    $ bin/librecat store --csv list
+    $ bin/librecat file_store --csv list
     id	file_name	access_level	relation	embargo
     000000002	183589768.pdf
     000000002	cpanfile
