@@ -5,6 +5,7 @@
  * *authentication.pl* - a script to test the authentication mechanisms of LibreCat
  * *generate_forms.pl* - uses the *catmandu.forms.yml* configuration file to generate form in views/admin/forms and views/backend/forms
  * *librecat* - a command line tool to manage publications, users, file and more
+* **config** - LibreCat configuration files. All these files are read into memory and merged. The filenames are used to group related configuration options, but these option could be written in any [...].yml file.
 * **data** - default directory where uploads are stored (see: catmandu.files.yml for the configuration)
 * **devel** - sample data and mysql tables
 * **environments** - Perl [Dancer](https://metacpan.org/pod/Dancer) configurations to use in a development or production environment
@@ -27,21 +28,20 @@
     * **generator** - HTML templates that used to generate the backend/forms
 * *app.log* - log4perl log file
 * *boot.sh* - script to start the LibreCat web server
-* *catmandu.[...].yml* - LibreCat configuration files. All these files are read into memory and merged. The filenames are used to group related configuration options, but these option could be written in any catmandu.[...].yml file.
 * *cpanfile* - all CPAN dependencies
 * *index.sh* - script to create sample records in the LibreCat databases
 * *log4perl.conf* - log4perl configuration file
 
 ### Configuration files
 
-LibreCat configuration options are set in the *catmandu.[...].yml* files for all Perl modules in the **lib** and **bin** directories and the *config.yml* for the Dancer application. 
+LibreCat configuration options are set in the *local/[...].yml* files for all Perl modules in the **lib** and **bin** directories and the *config.yml* for the Dancer application. 
 
-All *catmandu.[...].yml* files are merged when used in Perl applications. It makes no difference if configurations are stored in one or the other  *catmandu.[...].yml* file. One can overwrite existing configurations using two methods:
+All *local/[...].yml* files are merged when used in Perl applications. It makes no difference if configurations are stored in one or the other  *local/[...].yml* file. One can overwrite existing configurations using two methods:
 
 1. Create a catmandu.local.yml file. This will be read after all other configurations are loaded.
-2. Create a catmandu.[...].yml file with a name that gets alphabetically sorted last. E.g. catmandu.zzzz.yml
+2. Create a [...].yml file with a name that gets alphabetically sorted last. E.g. zzzz.yml
 
-For instance, if the catmandu.foo.yml file contains:
+For instance, if the foo.yml file contains:
 
     ---
     foo:
@@ -49,7 +49,7 @@ For instance, if the catmandu.foo.yml file contains:
        test: 123
        name: Librecat
 
-And the catmandu.zzzz.yml file contains:
+And the zzzz.yml file contains:
 
     ---
     foo:
@@ -69,11 +69,11 @@ Then, as a result of the merging process, the Perl modules will see as configura
 It is easy to add and change configuration options this way, it can be hard to delete an option. To see
 the result of the merging process use the 'catmandu config' command:
 
-    $ catmandu config
+    $ bin/librecat config
 
 Or, if you prefer a YAML output:
 
-    $ catmandu config to YAML
+    $ bin/librecay config to YAML
 
 A special key '_prefix' can be used in configuration files to ease the burden of typing very deep paths. These
 two configuration files are equivalent:
