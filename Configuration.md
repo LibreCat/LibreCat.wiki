@@ -30,7 +30,6 @@
 * *boot.sh* - script to start the LibreCat web server
 * *cpanfile* - all CPAN dependencies
 * *index.sh* - script to create sample records in the LibreCat databases
-* *log4perl.conf* - log4perl configuration file
 
 ### Configuration files
 
