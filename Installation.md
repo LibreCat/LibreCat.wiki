@@ -130,7 +130,7 @@ All web forms are generated from the configuration file catmandu.forms.yml using
 
 To start the LibreCat application a local configuration file needs to be available:
 
-    $ cp catmandu.local.yml-example catmandu.local.yml
+    $ cp config/catmandu.local.yml-example config/catmandu.local.yml
 
 Start the development server with the 'boot.sh' script:
 
