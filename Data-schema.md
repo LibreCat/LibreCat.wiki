@@ -22,7 +22,7 @@ Or to view the JSON schema of one entity:
 | date_created | string | Record creation time |  |
 | date_updated | string | Record creation time |  |
 | department | array | Department |  |
-| -department._id | string or integer | Department name | Y |
+| -department._id | string or integer | Department identifier | Y |
 | description | string | Description |  |
 | description_en | string | Description in English |  |
 | einrichtung | array | ??? |  |
