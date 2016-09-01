@@ -39,7 +39,7 @@ all files for one record use the <tt>file_store get</tt> command:
     application/pdf                            1174241  2016-07-05T14:13:18 183589768.pdf
     image/png                                   148987  2016-07-05T14:13:18 thumbnail.png
 
-Files can be added with the <tt>store add</tt> command. In the example below the file <tt>cpanfile</tt> will be added to the file store container with id <tt>000000002</tt>:
+Files can be added with the <tt>file_store add</tt> command. In the example below the file <tt>cpanfile</tt> will be added to the file store container with id <tt>000000002</tt>:
 
     $ bin/librecat file_store add 000000002 cpanfile
     key: 2
