@@ -137,3 +137,12 @@ Start the development server with the 'boot.sh' script:
     $ ./boot.sh
 
 The application is now available at http://localhost:5001. Login with username 'einstein' and password 'einstein'.
+
+### Extra features
+
+#### Markdown
+To support Markdown in the LibreCat record input the a [Commonmark](http://commonmark.org/) JS distribution needs to be installed in your LibreCat environment:
+
+   $ mkdir -p public/javascripts/commonmarkjs/dist/
+   $ cd public/javascripts/commonmarkjs/dist/
+   $ wget --no-check-certificate https://raw.githubusercontent.com/jgm/commonmark.js/master/dist/commonmark.min.js
