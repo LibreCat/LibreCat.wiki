@@ -141,8 +141,17 @@ The application is now available at http://localhost:5001. Login with username '
 ### Extra features
 
 #### Markdown
-To support Markdown in the LibreCat record input the a [Commonmark](http://commonmark.org/) JS distribution needs to be installed in your LibreCat environment:
+To support Markdown in the LibreCat record input a [Commonmark](http://commonmark.org/) JS distribution needs to be installed in your LibreCat environment:
 
     $ mkdir -p public/javascripts/commonmarkjs/dist/
     $ cd public/javascripts/commonmarkjs/dist/
     $ wget --no-check-certificate https://raw.githubusercontent.com/jgm/commonmark.js/master/dist/commonmark.min.js
+
+#### MathJax
+
+To support MathJax in the LibreCat record input a [MathJax](https://www.mathjax.org/) JS distribution needs to be installed in your LibreCat environment:
+
+    $ wget https://github.com/mathjax/MathJax/archive/v2.6-latest.zip
+    $ cd public/javascripts
+    $ unzip ../../v2.6-latest.zip
+    $ mv MathJax-2.6-latest MathJax
