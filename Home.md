@@ -6,6 +6,8 @@
 * [[Contributing]]
 * [[Import Data]]
   * [[Data schema]]
+  * [[MathJax]]
+  * [[Markdown]]
 * [[File Store]]
 * [[CSL Server]]
 * [[Authentication]]
