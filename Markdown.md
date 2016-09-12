@@ -13,5 +13,3 @@ When installed any text field users are allowed to input Markdown syntax:
 
    ![images](/path/to/img.jpg "Title")
 ```
-
-When activating Markdown in an installation one has to be aware of the risks: **any HTML** expression will be allowed!
