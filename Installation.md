@@ -12,8 +12,8 @@ To be able to compile LibreCat and run the system some RPM packages are require,
 with the 'yum' command:
 
     # yum install -y expat-devel expat openssl-devel openssl libxml2 libxml2-devel \
-                     libxslt libxslt-devel gdbm gdbm-devel ImageMagick mysql mysql-server \
-                     mysql-devel mysql-libs libgearman libgearman-devel gearmand java-1.7.0-openjdk
+                     libxslt libxslt-devel gdbm gdbm-devel ImageMagick \
+                     libgearman libgearman-devel gearmand java-1.7.0-openjdk
 
 ### ElasticSearch
 
@@ -49,8 +49,10 @@ Make sure the ElasticSearch service starts at boot time and is up and running:
 
 Install the MySQL database and set an administrative password:
 
-    # chkconfig --level 2345 mysqld on
-    # service mysqld start
+    # yum install http://www.percona.com/downloads/percona-release/redhat/0.1-3/percona-release-0.1-3.noarch.rpm
+    # yum install Percona-Server-server-55 Percona-Server-server-55-devel
+    # chkconfig --level 2345 mysql on
+    # service mysql start
     # /usr/bin/mysqladmin -u root password 'NEWPASSWORD'
 
 Where 'NEWPASSWORD' is a password you want to use for the database .
