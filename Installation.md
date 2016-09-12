@@ -50,7 +50,7 @@ Make sure the ElasticSearch service starts at boot time and is up and running:
 Install the MySQL database and set an administrative password:
 
     # yum install http://www.percona.com/downloads/percona-release/redhat/0.1-3/percona-release-0.1-3.noarch.rpm
-    # yum install Percona-Server-server-55 Percona-Server-server-55-devel
+    # yum install Percona-Server-client-55 Percona-Server-server-55 Percona-Server-devel-55
     # chkconfig --level 2345 mysql on
     # service mysql start
     # /usr/bin/mysqladmin -u root password 'NEWPASSWORD'
