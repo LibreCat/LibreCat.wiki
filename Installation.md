@@ -12,7 +12,7 @@ To be able to compile LibreCat and run the system some RPM packages are require,
 with the 'yum' command:
 
     # yum install -y expat-devel expat openssl-devel openssl libxml2 libxml2-devel \
-                     libxslt libxslt-devel gdbm gdbm-devel ImageMagick \
+                     automake libxslt libxslt-devel gdbm gdbm-devel ImageMagick \
                      libgearman libgearman-devel gearmand java-1.7.0-openjdk
 
 ### ElasticSearch
