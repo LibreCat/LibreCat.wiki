@@ -9,7 +9,6 @@
   * [[MathJax]]
   * [[Markdown]]
 * [[File Store]]
-* [[CSL Server]]
 * [[Authentication]]
 * Customization
   * [[Layers]]
