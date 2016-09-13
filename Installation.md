@@ -177,7 +177,8 @@ Clone a the CSL repository and build a new docker image:
 
     # cd /opt
     # git clone --recursive https://github.com/vpeil/citeproc-node
-    # cd docker build -t myciteproc .
+    # cd citeproc-node
+    # docker build -t myciteproc .
 
 Start the CSL docker image:
 
@@ -186,3 +187,10 @@ Start the CSL docker image:
 Or, start it automatically at boot time:
 
     # docker run --restart=always -d -p 8085:8085 -t myciteproc
+
+Test if the CSL processor is running:
+
+    # cd /opt/citeproc-node
+    # curl --header "Content-type: application/json" \
+           --data @sampledata.json -X POST \
+           'http://127.0.0.1:8085?responseformat=html&style=modern-language-association'
