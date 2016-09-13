@@ -162,3 +162,27 @@ To support Markdown in the LibreCat record input a [Commonmark](http://commonmar
     $ wget --no-check-certificate https://raw.githubusercontent.com/jgm/commonmark.js/master/dist/commonmark.min.js
 
 See and read [[Markdown]] first before installing this library.
+
+#### CSL
+To support the CSL citation style processing a Docker image with the CSL software needs to be installed.
+
+Install docker:
+
+    # yum update -y
+    # yum -y install docker-io
+    # service docker start
+    # chkconfig docker on
+
+Clone a the CSL repository and build a new docker image:
+
+    # cd /opt
+    # git clone --recursive https://github.com/vpeil/citeproc-node
+    # cd docker build -t myciteproc .
+
+Start the CSL docker image:
+
+    # docker run -d -p 8085:8085 -t myciteproc
+
+Or, start it automatically at boot time:
+
+    # docker run --restart=always -d -p 8085:8085 -t myciteproc
