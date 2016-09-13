@@ -194,3 +194,5 @@ Test if the CSL processor is running:
     # curl --header "Content-type: application/json" \
            --data @sampledata.json -X POST \
            'http://127.0.0.1:8085?responseformat=html&style=modern-language-association'
+
+[TODO: CSL processing is still a work in progress]
