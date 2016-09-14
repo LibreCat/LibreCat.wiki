@@ -5,13 +5,13 @@ By default there is only one layer, the stock LibreCat application (e.g. install
 To create add local templates, settings and static files, create in the main LibreCat installation a new file configuration `layers.yml` which contains the path(s) to one or more directories with local settings:
 
     $ cd ${HOME}/LibreCat
-    $ ls -ld layers.yml
-    -rw-r--r--. 1 vagrant vagrant 22 Sep 13 14:19 layers.yml
+    $ cp layers.yml-example layers.yml
 
-The `layers.yml` contains a list of directories to search for extra settings
+The `layers.yml` contains a list of directories to search for extra configuration settings:
  
     $ cat layers.yml
     - /opt/librecat-myorg
+
     $ mkdir -p /opt/librecat-myorg/views
     $ mkdir -p /opt/librecat-myorg/public
     $ mkdir -p /opt/librecat-myorg/config
