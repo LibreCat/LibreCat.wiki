@@ -3,7 +3,6 @@
 * [[Installation]]
 * [[Architecture]]
 * [[Configuration]]
-* [[Contributing]]
 * [[Import Data]]
   * [[Data schema]]
   * [[MathJax]]
@@ -18,6 +17,7 @@
 * [[Deployment]]
 * [[Upgrade]]
 * Developer's Documentation
+  * [[Contributing]]
   * [[Development Environment]]
   * [[Roadmap]]
   * [[Testing]]
