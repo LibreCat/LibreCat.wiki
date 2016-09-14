@@ -33,15 +33,15 @@
 
 ### Configuration files
 
-LibreCat configuration options are set in the *local/[...].yml* files for all Perl modules in the **lib** and **bin** directories and the *config.yml* for the Dancer application. 
+LibreCat configuration options are set in the `config/[...].yml` files for all Perl modules and the `config.yml` for the Dancer application. 
 
-All *local/[...].yml* files are merged when used in Perl applications. It makes no difference if configurations are stored in one or the other  *local/[...].yml* file. One can overwrite existing configurations using three methods:
+All `config/[...].yml` files are merged when used in Perl applications. It makes no difference if configurations are stored in one or the other  `config/[...].yml` file. One can overwrite existing configurations using three methods:
 
 1. Create a catmandu.local.yml file. This will be read after all other configurations are loaded.
 2. Create a [...].yml file with a name that gets alphabetically sorted last. E.g. zzzz.yml
-3. **Recommended**: use the [[Layers]] feature and put all local changes in a separate new `config` directory.
+3. **Recommended**: use the [[Layers]] feature and put all local configuration changes in a separate new `config` directory.
 
-For instance, if the foo.yml file contains:
+For instance, if the `foo.yml` file contains:
 
     ---
     foo:
@@ -49,7 +49,7 @@ For instance, if the foo.yml file contains:
        test: 123
        name: Librecat
 
-And the zzzz.yml file contains:
+And the `zzz.yml` file contains:
 
     ---
     foo:
@@ -67,7 +67,7 @@ Then, as a result of the merging process, the Perl modules will see as configura
         name: Librecat
 
 It is easy to add and change configuration options this way, it can be hard to delete an option. To see
-the result of the merging process use the 'catmandu config' command:
+the result of the merging process use the `bin/librecat config` command:
 
     $ bin/librecat config
 
