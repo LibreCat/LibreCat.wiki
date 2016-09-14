@@ -5,7 +5,8 @@ Adding or changing a field in LibreCat requires quite a few steps. The field def
 * config/local.*.yml - defines the translation of field names in the supported languages
 * config/store.yml   - defines the search indexes in this field
 * views/backend/generator/fields - defines the HTML representation of the field in the input form
-* Apart from these configurations, these fields also end up in front-end, MODS, DC, etc which also need to be configured.
+
+Apart from these configuration files above, these fields also end up in front-end, MODS, DC, etc which also need to be configured (this will not be part of the current documentation).
 
 In the documentation below we explain a bit the process to add a new field to LibreCat. At the end of the process below a new `foobar` will be added to the cataloging interface and made searchable in the database.
 
