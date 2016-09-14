@@ -1,59 +1,10 @@
-The metadata schema supported by LibreCat is defined in the `schemas.yml` file in the `config` directory.
+Adding or changing a field in LibreCat does requires quite a few steps. The field definition are defined in a few places:
 
-If you want to add new fields of overwrite existing one you can do that in the `catmandu.local.yml` or your custom `catmandu.[your custom name].yml` file. Since the schema definition is hierarchical, you have to point to the appropriate place in the structure, and you have to define the full branch. Here is the basic usage:
+* config/schema.yml  - defines the validation rules for a field
+* config/forms.yml   - defines in which forms these fields need to be visible and in what order
+* config/local.*.yml - defines the translation of field names in the supported languages
+* config/store.yml   - defines the search indexes in this field
+* views/backend/generator/fields - defines the HTML representation of the field in the input form
+* Apart from these configurations, these fields also end up in front-end, MODS, DC, etc which also need to be configured.
 
-```yml
-schemas:
-  properties:
-    author:
-     ... // existing settings
-     ... // new settings
-```
-
-Lets see a concrete example. Here is the definition of the _author_ field (in `schemas.yml` file):
-
-```yml
-    author:
-      type: object
-      properties:
-        first_name: &hn
-          type: string
-          minLength: 1
-        last_name: *hn
-        full_name: *hn
-```
-
-Note #1: in yml `&` means a referenceable section and `*` means reference. Here `&hn` defined as string type with minimal length as 1 character, and both `last_name` and `full_name` have the same settings.
-Note #2: at the top of the file there is an important information
-
-```yml
-_prefix:
-schemas:
-```
-
-It means that all the settings in the file lives under the `schemas` prefix. We have to reference it in our new setting.
-
-We would like to add a new field: id.
-
-```yml
-schemas:
-  properties:
-    author:
-      properties:
-        first_name: &hn
-          type: string
-          minLength: 1
-        last_name: *hn
-        full_name: *hn
-        id:
-          type: integer
-          minimum: 0
-```
-
-As it happens with other configuration files the LibreCat configuration mechanism reads in all configuration files in alphabetical order, so if you choose to use a custom configuration file, be sure that it will be listed as the last file in an alphabetical listings. To test whether your changes are the one LibreCat finally respect (and your settings are not overwritten by another file), you can use the following command line command:
-
-```bash
-bin/librecat config to YAML
-```
-
-It lists all the configuration, and you can check your new setting.
+In the documentation below we explain a bit the process to add a new field to LibreCat. At the end of the process below a new `foobar` will be added to the cataloging interface and made searchable in the database.
