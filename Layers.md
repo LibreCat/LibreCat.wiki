@@ -1,10 +1,10 @@
 LibreCat has a feature called "layers" which enables LibreCat installations to override the builtin templates, configuration files, Perl modules and static files.
 
-By default there is only one layer, the stock LibreCat application.
+By default there is only one layer, the stock LibreCat application (e.g. installed in `${HOME}/LibreCat`).
 
 To create add local templates, settings and static files create in the main LibreCat installation a file `layers.yml` which contain the path(s) to a directory with local settings:
 
-    $ cd  cd ${HOME}/LibreCat
+    $ cd ${HOME}/LibreCat
     $ ls -ld layers.yml
     -rw-r--r--. 1 vagrant vagrant 22 Sep 13 14:19 layers.yml
 
