@@ -1,4 +1,4 @@
-Adding or changing a field in LibreCat does requires quite a few steps. The field definition are defined in a few places:
+Adding or changing a field in LibreCat requires quite a few steps. The field definitions are defined in a few places:
 
 * config/schema.yml  - defines the validation rules for a field
 * config/forms.yml   - defines in which forms these fields need to be visible and in what order
@@ -8,3 +8,106 @@ Adding or changing a field in LibreCat does requires quite a few steps. The fiel
 * Apart from these configurations, these fields also end up in front-end, MODS, DC, etc which also need to be configured.
 
 In the documentation below we explain a bit the process to add a new field to LibreCat. At the end of the process below a new `foobar` will be added to the cataloging interface and made searchable in the database.
+
+To start adding a new `foobar` field to a local installation a [[Layer | Layers]] directory needs to be defined to contain a local `config` and `views` directory. The example below shows the layout of this new directory:
+
+    $ cd ${HOME}/LibreCat
+    $ cat layers.yml
+    - my-org
+    $ mkdir -p my-org/config my-org/lib my-org/public my-org/views/backend/generator/fields
+
+First, we define the validation rules for the `foobar` field in the file `my-org/config/schema.yml`:
+
+```(yaml)
+_prefix:
+  schemas:
+
+publication:
+    properties:
+        foobar:
+          type: string
+          minItems: 0
+          description: "foobar"
+```
+
+Next, we need to define how this field ends up in the catalog part of LibreCat. In the example below the `foobar` will be added after the `publication` field. We need to set the  `forms.field_order.basic_fields` parameter to do that. Also this field will only be made available in the `journal_article` form. Here is the content of the file `my-org/config/forms.yml`:
+
+```(yaml)
+_prefix:
+  forms:
+
+field_order:
+  basic_fields:
+    - document_type
+    - bi_doctype
+    - doi
+    - translator
+    - author
+    - editor_solo
+    - corporate_editor_solo
+    - department
+    - project
+    - research_group
+    - supervisor
+    - applicant
+    - author_secondary
+    - title
+    - alternative_title
+    - publication
+    - foobar
+    - editor
+    - corporate_editor
+    - edition
+    - place
+    - publisher
+    - year
+    - year_extern
+    - publication_date
+    - application_date_number
+    - publication_date_number
+    - defense_date
+    - series_title_volume
+    - series_title
+    - issue
+    - page
+    - volume_issue_page
+    - report_number
+    - publication_identifier
+    - urn
+    - publication_status
+    - publication_status_language
+    - email
+    - abstract
+    - language
+    - original_language
+    - ddc
+    - jel
+    - keyword
+    - pacs_class
+    - msc_class
+    - ccs_class
+    - conference.divider
+    - conference.name
+    - conference.location
+    - conference.start_date
+    - conference.end_date
+    - conference.date
+    - ipc
+    - external_id
+    - link
+    - nasc
+    - genbank
+    - popular_science
+    - quality_controlled
+    - popular_science_quality_controlled
+    - ubi_funded
+    - message
+    - locked
+
+publication_types:
+    journal_article:
+        fields:
+            basic_fields:
+                foobar:
+                    label: "Foobar"
+```
