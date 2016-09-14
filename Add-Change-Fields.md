@@ -30,7 +30,8 @@ publication:
           description: "foobar"
 ```
 
-Next, we need to define how this field ends up in the catalog part of LibreCat. In the example below the `foobar` will be added after the `publication` field. We need to set the  `forms.field_order.basic_fields` parameter to do that. Also this field will only be made available in the `journal_article` form. Here is the content of the file `my-org/config/forms.yml`:
+Next, we need to define how this field ends up in the catalog part of LibreCat. In the example below the `foobar` will be added after the `publication` field. We need to set the  `forms.field_order.basic_fields` parameter to do that. Also this field will only be made available in the `journal_article` form. Here is the content of the file 
+`my-org/config/forms.yml`:
 
 ```(yaml)
 _prefix:
@@ -110,4 +111,56 @@ publication_types:
             basic_fields:
                 foobar:
                     label: "Foobar"
+```
+
+Next, we add two locale files that translate the names for these fields in German and English. The file `my-org/config/locale.de.yml`:
+
+```(yaml)
+_prefix:
+  locale:
+    de:
+
+forms:
+    journal_article:
+        field:
+            foobar:
+                label: "Foo bar"
+                label_short: "F.B."
+                placeholder: "Bla bla bla field"
+```
+
+The file `my-org/config/locale.en.yml`:
+
+```(yaml)
+_prefix:
+  locale:
+    en:
+
+forms:
+    journal_article:
+        field:
+            foobar:
+                label: "Foo bar"
+                label_short: "F.B."
+                placeholder: "Bla bla bla field"
+```
+
+Next, we add the field to a search index. This is defined in the `my-org/config/store.yml` file:
+
+```(yaml)
+_prefix:
+  store:
+
+search:
+    options:
+        bags:
+          publication:
+            cql_mapping:
+                indexes:
+                    foobar:
+                      op:
+                        '=': true
+                        '<>': true
+                      field: 'foobar'
+                      description: "foobar index"
 ```
