@@ -1,4 +1,4 @@
-LibreCat has a feature called layers which enables to override the builtin templates, configuration files, Perl modules and static files.
+LibreCat has a feature called "layers" which enables LibreCat installations to override the builtin templates, configuration files, Perl modules and static files.
 
 By default there is only one layer, the stock LibreCat application.
 
