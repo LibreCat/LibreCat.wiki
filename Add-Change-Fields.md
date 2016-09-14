@@ -1,4 +1,4 @@
-The metadata schema supported by LibreCat is defined in the `schemas.yml` file.
+The metadata schema supported by LibreCat is defined in the `schemas.yml` file in the `config` directory.
 
 If you want to add new fields of overwrite existing one you can do that in the `catmandu.local.yml` or your custom `catmandu.[your custom name].yml` file. Since the schema definition is hierarchical, you have to point to the appropriate place in the structure, and you have to define the full branch. Here is the basic usage:
 
