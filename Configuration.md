@@ -29,6 +29,8 @@
 * *app.log* - log4perl log file
 * *boot.sh* - script to start the LibreCat web server
 * *cpanfile* - all CPAN dependencies
+* *config.yml* - Dancer configuration file
+* *layers.yml-example* - Layers configuration example
 * *index.sh* - script to create sample records in the LibreCat databases
 
 ### Configuration files
