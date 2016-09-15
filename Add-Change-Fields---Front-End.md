@@ -6,7 +6,9 @@ Any local change to the LibreCat application is best managed via the LibreCat [[
     $ mkdir -p my-org/views/frontend
     $ cp views/frontend/tab_details.tt my-org/views/frontend
 
-Now the file `my-org/views/frontend/tab_details.tt` should be edited to add the HTML to display the new `foobar` field. For instance around line 100, after the display of the authors, this HTML fragment can be included:
+In the example above we assume that the directory `my-org` contains the layer for this application (see [[Layers]] for more information how to create a layer configuration).
+
+Next, the file `my-org/views/frontend/tab_details.tt` should be edited to add the HTML needed to display the new `foobar` field. For instance around line 100, after the display of the authors, this HTML fragment could be included:
 
 ```(html)
 [% IF foobar %]
@@ -17,7 +19,7 @@ Now the file `my-org/views/frontend/tab_details.tt` should be edited to add the 
 [% END %]
 ```
 
-Notice the `h.loc("frontdoor.tabs.details.foobar")` statement which provided a I18N locale message for this field. To configure this field the locale configuration files `my-org/config/locale.en.yml` and `my-org/config/locale.de.yml` need to include a new configuration for the `foobar` translation:
+Notice the `h.loc("frontdoor.tabs.details.foobar")` statement which provides a translated English/German/... name for this field. To configure this field the local configuration files `my-org/config/locale.en.yml` and `my-org/config/locale.de.yml` need to include a new configuration for the `foobar` translation:
 
 ```(yaml)
 frontdoor:
