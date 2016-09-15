@@ -1,6 +1,6 @@
 In the chapter [[Add/Change Fields]] we showed how to add a new field to a record in the catalogging part of LibreCat. The documentation below demonstrates how to add the `foobar` field to the front end. To follow the steps below, all the actions of the [[Add/Change Fields]] should be installed and working.
 
-Any local change to the LibreCat application is best managed via the [[Layers]] mechanism. To add a new field to the web front end the template `views/front-end/tab_details.tt` should be edited. To do this, follow the steps below:
+Any local change to the LibreCat application is best managed via the LibreCat [[Layers]] mechanism. To add a new field to the web front end the template `views/front-end/tab_details.tt` should be edited. To do this, follow the steps below:
 
     $ cd ${HOME}/LibreCat
     $ mkdir -p my-org/views/frontend
