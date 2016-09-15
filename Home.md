@@ -12,6 +12,7 @@
 * Customization
   * [[Layers]]
   * [[Add/Change Fields]]
+  * [[Add/Change Fields - Front-End]]
   * [[Add/Change Applications]]
 * [[Deployment]]
 * [[Upgrade]]
