@@ -40,3 +40,24 @@ When the system starts go to the OAI-PMH URL http://localhost:5001/oai?verb=Iden
 ```(bash)
 $ curl "http://localhost:5001/oai?verb=Identify"
 ```
+
+To change the way how publication fields are mapped to OAI-DC, MODS or other formats is configured by the `metadata_formats` parameter in the Dancer `config.yml` file. For instance the MODS configuration looks like:
+
+```(yaml)
+        metadataPrefix: mods
+        schema: "http://www.loc.gov/standards/mods/v3/mods-3-0.xsd"
+        metadataNamespace: "http://www.loc.gov/mods/v3"
+        template: views/export/mods.tt
+        cql: 'status exact public'
+        fix: ["fixes/to_mods.fix"]
+```
+
+To add an extra field to the MODS export file a local `views/export/mods.tt` template needs to be created:
+
+```(bash)
+$ cd /opt/librecat-myorg 
+$ mkdir -p views/export
+$ cp ${HOME}/LibreCat/views/export/mods.tt views/export
+```
+
+By editing the local copy of the MODS export file the fields structure can be changed.
