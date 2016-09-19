@@ -3,12 +3,11 @@ added or changed in the backend or front-end of the LibreCat. In this sections s
 fields to the OAI and SRU backends and change other configuration settings for these services.
 
 The OAI and SRU API-s are configured using the Dancer configuration file `config.yml` in the main LibreCat installation
-directory. This `config.yml` file can't be easily overwritten like and the previous sections for the Catmandu configuration
-files in the `config/` directory. To change any Dancer settings, the complete `config.yml` needs to be edited with new values.
+directory. This `config.yml` file can't be easily overwritten as demonstrated in the previous sections for the Catmandu configuration files in the `config/` directory. To change any Dancer configuration settings, the complete `config.yml` needs to be edited with new values.
 
-For the demonstration below it is assumed that all [[Layers]] configuration steps have been taken an a local layer directory is available in `/opt/librecat-myorg`.
+For the demonstration below it is assumed that all [[Layers]] configuration steps have been done and a local layer directory is available at `/opt/librecat-myorg`.
 
-To overwrite the Dancer configuration setting copy the `config.yml` file from the main installation directory to the local layer directory:
+To overwrite the Dancer configuration setting, copy the `config.yml` file from the main installation directory to the local layers directory:
 
 ```(bash)
 $ cd ${HOME}/LibreCat
@@ -16,7 +15,7 @@ $ cp config.yml /opt/librecat-myorg
 $ cd /opt/librecat-myorg
 ```
 
-In the local layer directory there is now a copy of the Dancer file which can be tuned to the local environment. For instance at line 63 the name of the OAI-PMH repository can be set:
+Now edit the Dancer configuration file with local setting. For instance, at line 63 the name of the OAI-PMH repository can be set:
 
 ```(yaml)
      repositoryName: 'PUB - Publications at Bielefeld University'
@@ -28,7 +27,7 @@ Change it into your own institution name:
      repositoryName: 'Open Papers - Open Access at MyOrg!'
 ```
 
-To set these new settings, the Dancer application needs to be started with the `DANCER_CONFDIR` environment parameter set to the local layers directory:
+To set these new settings, the Dancer application needs to be started with the `DANCER_CONFDIR` environmental parameter set to the local layers directory:
 
 ```(bash)
 $ cd ${HOME}/LibreCat
@@ -41,7 +40,7 @@ When the system starts go to the OAI-PMH URL http://localhost:5001/oai?verb=Iden
 $ curl "http://localhost:5001/oai?verb=Identify"
 ```
 
-To change the way how publication fields are mapped to OAI-DC, MODS or other formats is configured by the `metadata_formats` parameter in the Dancer `config.yml` file. For instance the MODS configuration looks like:
+To change the way how publication fields are mapped into OAI-DC, MODS or other formats, check the `metadata_formats` parameter in the Dancer `config.yml` file. For instance the MODS configuration looks like:
 
 ```(yaml)
         metadataPrefix: mods
@@ -60,4 +59,4 @@ $ mkdir -p views/export
 $ cp ${HOME}/LibreCat/views/export/mods.tt views/export
 ```
 
-By editing the local copy of the MODS export file the fields structure can be changed.
+By editing the local copy of the MODS export file the MODS structure can be changed.
