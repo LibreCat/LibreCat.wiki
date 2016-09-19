@@ -1,1 +1,42 @@
-BLa
+In the previous sections [[Add/Change Fields]] and [[Add/Change Fields - Front-End]] demonstrated how fields can be 
+added or changed in the backend or front-end of the LibreCat. In this sections some hints will be provided to add new 
+fields to the OAI and SRU backends and change other configuration settings for these services.
+
+The OAI and SRU API-s are configured using the Dancer configuration file `config.yml` in the main LibreCat installation
+directory. This `config.yml` file can't be easily overwritten like and the previous sections for the Catmandu configuration
+files in the `config/` directory. To change any Dancer settings, the complete `config.yml` needs to be edited with new values.
+
+For the demonstration below it is assumed that all [[Layers]] configuration steps have been taken an a local layer directory is available in `/opt/librecat-myorg`.
+
+To overwrite the Dancer configuration setting copy the `config.yml` file from the main installation directory to the local layer directory:
+
+```(bash)
+$ cd ${HOME}/LibreCat
+$ cp config.yml /opt/librecat-myorg
+$ cd /opt/librecat-myorg
+```
+
+In the local layer directory there is now a copy of the Dancer file which can be tuned to the local environment. For instance at line 63 the name of the OAI-PMH repository can be set:
+
+```(yaml)
+     repositoryName: 'PUB - Publications at Bielefeld University'
+```
+
+Change it into your own institution name:
+
+```(yaml)
+     repositoryName: 'Open Papers - Open Access at MyOrg!'
+```
+
+To set these new settings, the Dancer application needs to be started with the `DANCER_CONFDIR` environment parameter set to the local layers directory:
+
+```(bash)
+$ cd ${HOME}/LibreCat
+$ DANCER_CONFDIR=/opt/librecat-myorg ./boot.sh
+```
+
+When the system starts go to the OAI-PMH URL http://localhost:5001/oai?verb=Identify to view the new repositoryName setting in place:
+
+```(bash)
+$ curl "http://localhost:5001/oai?verb=Identify"
+```
