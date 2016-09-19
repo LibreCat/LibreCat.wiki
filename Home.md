@@ -13,7 +13,7 @@
   * [[Layers]]
   * [[Add/Change Fields]]
   * [[Add/Change Fields - Front-End]]
-  * [[Add/Change - OAI , SRU ]]
+  * [[Add/Change OAI SRU]]
   * [[Add/Change Applications]]
 * [[Deployment]]
 * [[Upgrade]]
