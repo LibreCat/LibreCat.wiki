@@ -60,3 +60,8 @@ $ cp ${HOME}/LibreCat/views/export/mods.tt views/export
 ```
 
 By editing the local copy of the MODS export file the MODS structure can be changed.
+
+When a local Dancer configuration file is used, then it must also be set in the global start up script. An example of such as script can be found in the 'etc' directory:
+
+    $ ls -ld etc/librecat.initd
+
