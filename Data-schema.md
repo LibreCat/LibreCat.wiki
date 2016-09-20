@@ -204,7 +204,6 @@ Or to view the JSON schema of one entity:
 | -project._id | string | Project identifier | Y |
 | -project.name | string | Project name |  |
 | publication | string | Title of host publication |  |
-| publication_abbreviation | string | Publication Title Abbreviation |  |
 | publication_date | string or integer | Date of publication (patent/newpaper) |  |
 | publication_identifier | object | Publication identifier |  |
 | -publication_identifier.eisbn | array | electronic ISBN number |  |
