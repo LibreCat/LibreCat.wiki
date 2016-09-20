@@ -194,3 +194,4 @@ These new field generators can be made active by generating all the forms and re
 
     $ bin/generate_forms.pl
 
+For a complete example, see the `devel/layers-example` directory in the LibreCat installation.
