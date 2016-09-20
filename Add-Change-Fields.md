@@ -31,7 +31,7 @@ publication:
           description: "foobar"
 ```
 
-Next, we need to define how this field ends up in the catalog part of LibreCat. In the example below the `foobar` will be added after the `publication` field. We need to set the  `forms.field_order.basic_fields` parameter to do that. Also this field will only be made available in the `journal_article` form. Here is the content of the file 
+Next, we need to define how this field ends up in the catalog part of LibreCat. In the example below the `foobar` will be added after the `publication` field. We need to add the new fields in  the  `forms.field_order.basic_fields` parameter to do that (to delete a field form the interface, it as to be deleted from the `forms.field_order` list). Also this field will only be made available in the `journal_article` form. Here is the content of the file 
 `my-org/config/forms.yml`:
 
 ```(yaml)
