@@ -24,6 +24,7 @@
   * [[Testing]]
   * [[Workers]]
 * Events
+  * [[20160921-Workshop-Bielefeld]]
   * [[20160704-Workshop-Ghent]]
   * [[20160704-Architecture-Layers]]
 * [[Misc]]
