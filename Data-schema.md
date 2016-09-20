@@ -9,15 +9,15 @@ Or to view the JSON schema of one entity:
     $ bin/librecat schemas get publication
 
 
-{*Generated on Thu Jul 14 11:53:30 2016 by 'bin/librecat schemas markdown'*}
+{*Generated on Tue Sep 20 11:33:02 2016 by 'bin/librecat schemas markdown'*}
 
 ## award
 
 | machine name | data type | description | mandatory |
 | --- | --- | --- | --- |
-| _id | string (^AW[0-9]+$) | Award identifier | Y |
+| _id | string | Award identifier | Y |
 | _version | string or integer | Award version |  |
-| award_id | string (^AW[0-9]+$) | Award identifier |  |
+| award_id | string | Award identifier |  |
 | comment | string | Comment |  |
 | date_created | string | Record creation time |  |
 | date_updated | string | Record creation time |  |
@@ -28,7 +28,7 @@ Or to view the JSON schema of one entity:
 | einrichtung | array | ??? |  |
 | -einrichtung._id | string or integer | ??? |  |
 | -einrichtung.name | string | ??? |  |
-| extern | boolean or integer or <ul type="square"><li>0</li><li>1</li></ul> | ??? |  |
+| extern | string or integer | ??? |  |
 | former_member | string | Former member |  |
 | honoree | array | ??? |  |
 | -honoree.first_name | string | ??? | Y |
@@ -54,7 +54,7 @@ Or to view the JSON schema of one entity:
 | --- | --- | --- | --- |
 | _id | string or integer | Department identifier | Y |
 | display | string | Displayed name |  |
-| layer | string or integer | ??? |  |
+| layer | string or integer | ??? | Y |
 | name | string | Department name |  |
 | tree | array | Hierarchical structure | Y |
 | -tree._id | string or integer | Parent department |  |
@@ -63,7 +63,7 @@ Or to view the JSON schema of one entity:
 
 | machine name | data type | description | mandatory |
 | --- | --- | --- | --- |
-| _id | string (^P[0-9]+$) | Project identifier | Y |
+| _id | string | Project identifier | Y |
 | acronym | string | Project acronym |  |
 | affiliation | string | Project's affiliation |  |
 | alternative_name | string | Project's alternative name |  |
@@ -76,7 +76,7 @@ Or to view the JSON schema of one entity:
 | -designated_editor.first_name | string | Designated editor first name |  |
 | -designated_editor.last_name | string | Designated editor last name |  |
 | end_date | string | Ending date |  |
-| funded | boolean or integer or <ul type="square"><li>0</li><li>1</li></ul> | Flag of funding status |  |
+| funded | string or integer | Flag of funding status |  |
 | funder | array | Funding agency |  |
 | grant_number | string or integer | Grant number |  |
 | member | array | Participating university members |  |
@@ -90,7 +90,7 @@ Or to view the JSON schema of one entity:
 | -principal_investigator.first_name | string | Principal investigators first name |  |
 | -principal_investigator.last_name | string | Principal investigators last name |  |
 | psp_element | string or integer | ??? |  |
-| sc39 | boolean or integer or <ul type="square"><li>0</li><li>1</li></ul> | ??? |  |
+| sc39 | string or integer | ??? |  |
 | start_date | string | Starting date |  |
 | url | string | Project's URL |  |
 
@@ -100,7 +100,7 @@ Or to view the JSON schema of one entity:
 | --- | --- | --- | --- |
 | _id | string or integer | Publication identifier | Y |
 | abstract | array | Abstract |  |
-| -abstract.lang |  <ul type="square"><li>ara</li><li>chi</li><li>cze</li><li>dan</li><li>dut</li><li>eng</li><li>fin</li><li>fre</li><li>ger</li><li>gre</li><li>heb</li><li>hrv</li><li>hun</li><li>ice</li><li>ita</li><li>jpn</li><li>kor</li><li>lat</li><li>lav</li><li>mon</li><li>nor</li><li>other</li><li>pol</li><li>por</li><li>rum</li><li>rus</li><li>spa</li><li>srp</li><li>swe</li><li>tur</li></ul> | Abstract used language |  |
+| -abstract.lang | string | Abstract used language |  |
 | -abstract.text | string | Abstract content |  |
 | alternative_id | array | Returned Record Ids |  |
 | alternative_title | array | Alternative title |  |
@@ -110,6 +110,7 @@ Or to view the JSON schema of one entity:
 | author | array | Author |  |
 | -author.first_name | string | Person first name |  |
 | -author.full_name | string | Person full name |  |
+| -author.id | string or integer | Identifier of person |  |
 | -author.last_name | string | Person last name |  |
 | cc_license |  <ul type="square"><li>cc_0</li><li>cc_by</li><li>cc_by_sa</li></ul> | Files copyright |  |
 | ccs_class | array | Computing Classification System |  |
@@ -154,9 +155,10 @@ Or to view the JSON schema of one entity:
 | editor | array | Editor |  |
 | -editor.first_name | string | Person first name |  |
 | -editor.full_name | string | Person full name |  |
+| -editor.id | string or integer | Identifier of person |  |
 | -editor.last_name | string | Person last name |  |
 | email | string | Email address (of dissertation student) |  |
-| extern | boolean or integer or <ul type="square"><li>0</li><li>1</li></ul> | Published while at external organization |  |
+| extern | string or integer | Published while at external organization |  |
 | external_id | object | External identifier |  |
 | -external_id.ahf | string or integer | ??? |  |
 | -external_id.arxiv | string or integer | Arxiv identifier |  |
@@ -172,11 +174,13 @@ Or to view the JSON schema of one entity:
 | -file.creator | string | User name | Y |
 | -file.date_created | string | Upload date | Y |
 | -file.date_updated | string | Last modification date | Y |
+| -file.description | string | File description |  |
 | -file.file_id | string or integer | Persistent File Id | Y |
 | -file.file_name | string or integer | File name |  |
 | -file.file_size | string or integer | File size |  |
-| -file.open_access | integer | ??? | Y |
+| -file.open_access | string or integer | Flag when file is open_access | Y |
 | -file.relation |  <ul type="square"><li>main_file</li><li>confirmation</li><li>table_of_contents</li><li>erratum</li><li>supplementary_material</li><li>other</li><li>hidden</li></ul> | Relation upload to main record | Y |
+| -file.title | string | File title |  |
 | genbank | array | GenBank ID |  |
 | intvolume | string | ??? |  |
 | ipc | string or integer | International patent classification |  |
@@ -185,21 +189,22 @@ Or to view the JSON schema of one entity:
 | jel | array | Journal of Economic Literature Classification |  |
 | keyword | array | Keywords |  |
 | language | array | Language of publication |  |
-| -language.iso |  <ul type="square"><li>ara</li><li>chi</li><li>cze</li><li>dan</li><li>dut</li><li>eng</li><li>fin</li><li>fre</li><li>ger</li><li>gre</li><li>heb</li><li>hrv</li><li>hun</li><li>ice</li><li>ita</li><li>jpn</li><li>kor</li><li>lat</li><li>lav</li><li>mon</li><li>nor</li><li>other</li><li>pol</li><li>por</li><li>rum</li><li>rus</li><li>spa</li><li>srp</li><li>swe</li><li>tur</li></ul> |  |  |
-| locked | boolean or integer or <ul type="square"><li>0</li><li>1</li></ul> | Flag of locked for editing (except for admins) |  |
+| -language.iso | string |  |  |
+| locked | string or integer | Flag of locked for editing (except for admins) |  |
 | message | string or integer | Notes, comments about this record |  |
 | msc_class | array | Mathematics Subject Classification |  |
 | nasc | array | NASC Seed Stock ID |  |
 | original_language | array | Language of original publication |  |
-| -original_language.iso |  <ul type="square"><li>ara</li><li>chi</li><li>cze</li><li>dan</li><li>dut</li><li>eng</li><li>fin</li><li>fre</li><li>ger</li><li>gre</li><li>heb</li><li>hrv</li><li>hun</li><li>ice</li><li>ita</li><li>jpn</li><li>kor</li><li>lat</li><li>lav</li><li>mon</li><li>nor</li><li>other</li><li>pol</li><li>por</li><li>rum</li><li>rus</li><li>spa</li><li>srp</li><li>swe</li><li>tur</li></ul> |  |  |
+| -original_language.iso | string |  |  |
 | pacs_class | array | Physics and Astronomy Classification Scheme |  |
 | page | string or integer | Page number |  |
 | place | string | Place of publication |  |
-| popular_science | boolean or integer or <ul type="square"><li>0</li><li>1</li></ul> | Flag of popular science |  |
+| popular_science | string or integer | Flag of popular science |  |
 | project | array | Related projects |  |
-| -project._id | string (^P[0-9]+$) | Project identifier | Y |
+| -project._id | string | Project identifier | Y |
 | -project.name | string | Project name |  |
 | publication | string | Title of host publication |  |
+| publication_abbreviation | string | Publication Title Abbreviation |  |
 | publication_date | string or integer | Date of publication (patent/newpaper) |  |
 | publication_identifier | object | Publication identifier |  |
 | -publication_identifier.eisbn | array | electronic ISBN number |  |
@@ -209,7 +214,7 @@ Or to view the JSON schema of one entity:
 | publication_status |  <ul type="square"><li>draft</li><li>submitted</li><li>accepted</li><li>inpress</li><li>epub_ahead</li><li>published</li></ul> | Publication status |  |
 | publisher | string | Publisher |  |
 | pubmedID | string or integer | PubMed identifier |  |
-| quality_controlled | boolean or integer or <ul type="square"><li>0</li><li>1</li></ul> | Flag of quality control |  |
+| quality_controlled | string or integer | Flag of quality control |  |
 | related_material | object | Links to related materials |  |
 | -related_material.link | array | Related external links |  |
 | --related_material.link.description | string |  |  |
@@ -221,22 +226,24 @@ Or to view the JSON schema of one entity:
 | --related_material.record.status |  <ul type="square"><li>draft</li><li>submitted</li><li>accepted</li><li>inpress</li><li>epub_ahead</li><li>published</li></ul> |  |  |
 | report_number | string or integer | Report number |  |
 | research_group | array | Research group |  |
-| -research_group._id | string (^RG[0-9]+$) | Research group identifier | Y |
+| -research_group._id | string | Research group identifier | Y |
 | -research_group.name | string | Research group name |  |
 | series_title | string | Title of (book) series |  |
 | status |  <ul type="square"><li>new</li><li>submitted</li><li>public</li><li>returned</li><li>private</li></ul> | Record status |  |
 | supervisor | array | Supervisor |  |
 | -supervisor.first_name | string | Person first name |  |
 | -supervisor.full_name | string | Person full name |  |
+| -supervisor.id | string or integer | Identifier of person |  |
 | -supervisor.last_name | string | Person last name |  |
 | thematic_area | array | Thematic publication area |  |
 | title | string | Publication title | Y |
 | translator | array | Translator |  |
 | -translator.first_name | string | Person first name |  |
 | -translator.full_name | string | Person full name |  |
+| -translator.id | string or integer | Identifier of person |  |
 | -translator.last_name | string | Person last name |  |
 | type |  <ul type="square"><li>original</li><li>book</li><li>book_editor</li><li>book_chapter</li><li>review</li><li>conference_abstract</li><li>conference_editor</li><li>conference</li><li>dissertation</li><li>encyclopedia_article</li><li>journal_article</li><li>journal_editor</li><li>newspaper_article</li><li>patent</li><li>preprint</li><li>report</li><li>translation</li><li>translation_chapter</li><li>working_paper</li><li>bi_dissertation</li><li>research_data</li></ul> | Publication type | Y |
-| ubi_funded | boolean or integer or <ul type="square"><li>0</li><li>1</li></ul> | Flag of APC co-financed by DFG |  |
+| ubi_funded | string or integer | Flag of APC co-financed by DFG |  |
 | urn | string or integer | Universal Resource Name |  |
 | volume | string or integer | Volume |  |
 | year | string or integer | Publication year | Y |
@@ -245,7 +252,7 @@ Or to view the JSON schema of one entity:
 
 | machine name | data type | description | mandatory |
 | --- | --- | --- | --- |
-| _id | string (^RG[0-9]+$) | Research group identifier | Y |
+| _id | string | Research group identifier | Y |
 | acronym | string | Acronym |  |
 | date_created | string | The research group's ending date |  |
 | date_updated | string | The record's last modification date |  |
@@ -265,7 +272,7 @@ Or to view the JSON schema of one entity:
 | alias | string | Researcher alias name |  |
 | arxiv | string or integer | Researcher arXiv identifier |  |
 | authorClaim | string or integer | Researcher authorClaim identifier |  |
-| award_admin | boolean or integer or <ul type="square"><li>0</li><li>1</li></ul> | Is this user an award admin? |  |
+| award_admin | string or integer | Is this user an award admin? |  |
 | data_manager | array | Data manager for departments |  |
 | -data_manager._id | string or integer | Department identifier |  |
 | date_created | string | The record creation date |  |
@@ -288,10 +295,10 @@ Or to view the JSON schema of one entity:
 | password | string (^\S+$) | Password |  |
 | photo | string | Researcher photo URL |  |
 | project_reviewer | array | Reviewer for departments |  |
-| -project_reviewer._id | string (^P[0-9]+$) | Project identifier |  |
+| -project_reviewer._id | string | Project identifier |  |
 | researcherId | string or integer | Researcher Researcher Id identifier |  |
 | reviewer | array | Reviewer for departments |  |
 | -reviewer._id | string or integer | Department identifier |  |
 | scopusId | string or integer | Researcher Scopus identifier |  |
 | style |  <ul type="square"><li>ama</li><li>angewandte-chemie</li><li>apa</li><li>apa_indent</li><li>aps</li><li>bio1</li><li>chicago</li><li>default</li><li>dgps</li><li>frontiers</li><li>harvard1</li><li>ieee</li><li>lncs</li><li>mla</li><li>wels</li></ul> | Preferred citation style |  |
-| super_admin | boolean or integer or <ul type="square"><li>0</li><li>1</li></ul> | Is this user a super admin? |  |
+| super_admin | string or integer | Is this user a super admin? |  |
