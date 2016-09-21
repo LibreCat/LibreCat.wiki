@@ -34,3 +34,27 @@
 * Validation & schema
 * Departments & Projects
 * Communication tools
+
+
+## Gent
+
+* Deadline in December
+* will use LibreCat for the registration part
+* needs generic layout
+* needs special fields; only editable for some roles
+
+## Göttingen
+
+* Deadline in November/December
+* collected data from WoS
+* import data from local CRIS
+* a lot of frontend improvements
+
+## Lund
+
+* Repository for Cambodia
+* Migrate student papers to LibreCat
+
+## Bielefeld
+
+* working on ORCID implementation (but should not be part of the core)
