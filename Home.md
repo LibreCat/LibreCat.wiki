@@ -8,6 +8,7 @@
   * [[MathJax]]
   * [[Markdown]]
 * [[File Store]]
+* [[User Roles]]
 * [[Authentication]]
 * Customization
   * [[Layers]]
