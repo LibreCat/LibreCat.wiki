@@ -10,6 +10,7 @@
 * [[File Store]]
 * [[User Roles]]
 * [[Authentication]]
+* [[Command Line Tools]]
 * Customization
   * [[Layers]]
   * [[Add/Change Fields]]
