@@ -24,5 +24,5 @@
 
 * State of the Union: LibreCat
 * Documentation
-* 
+* Neutral layout
 
