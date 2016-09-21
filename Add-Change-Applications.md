@@ -1,0 +1,3 @@
+The LibreCat application itself can be extended or changed by adding Perl packages to the `lib` directory which contain new functionality. Like when changing fields or the API-s, it is very strongly advised to use the LibreCat [[Layers]] mechanism to add new functionality. 
+
+For the demonstration below it is assumed that all [[Layers]] configuration steps have been done and a local layer directory is available at `/opt/librecat-myorg`. 
