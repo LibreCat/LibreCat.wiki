@@ -11,10 +11,10 @@
 * Georg-August-Universität Göttingen
   * Daniel Beucke
   * Nils Windisch
-  * Peter Kiraly
+  * Arash Samadi
 
 * GWDG
-  * Philipp Wieder
+  * Péter Király
 
 * Universität Bielefeld
   * Petra Kohorst
@@ -27,4 +27,10 @@
 * Neutral layout
 * Citation Style Engine
 * Update Schedule for version 1.0
-* ...
+* Fallback mechanism for display options
+* TESTS!
+* What is LibreCat?
+* Walkthrough
+* Validation & schema
+* Departments & Projects
+* Communication tools
