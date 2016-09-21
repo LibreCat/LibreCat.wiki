@@ -16,8 +16,6 @@ In the new `lib/LibreCat/App/Search/Route/` create a new file `home.pm` which co
 ```(perl)
 package LibreCat::App::Search::Route::home;
 
-use Catmandu::Sane;
-use Catmandu;
 use Dancer qw(:syntax);
 
 get qr{/en/*} => sub {
