@@ -10,11 +10,11 @@
 
 * Georg-August-Universität Göttingen
   * Daniel Beucke
-  * Niels Windisch
+  * Nils Windisch
   * Peter Kiraly
 
 * GWDG
-  * Phillip Wieder
+  * Philipp Wieder
 
 * Universität Bielefeld
   * Petra Kohorst
@@ -23,6 +23,8 @@
 ## Agenda
 
 * State of the Union: LibreCat
-* Documentation
+* Documentation: What's missing?
 * Neutral layout
-
+* Citation Style Engine
+* Update Schedule for version 1.0
+* ...
