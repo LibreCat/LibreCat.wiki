@@ -2,7 +2,7 @@ The LibreCat application itself can be extended or changed by adding Perl packag
 
 For the demonstration below it is assumed that all [[Layers]] configuration steps have been done and a local layer directory is available at `/opt/librecat-myorg`. 
 
-In the example below we will change the LibreCat installation to allow for a head-less install. This is an installation of the LibreCat application only containting the cataloging part but not the search engine front end. To do this the route to the start page `http://localhost:5001/` will be redirected to the cataloging page `http://localhost:5001/`.
+In this example we will change the LibreCat installation to allow for a head-less install. This is an installation of the LibreCat application only containting the cataloging part but not the search engine front end. To do this the route to the start page `http://localhost:5001/` will be redirected to the cataloging page `http://localhost:5001/`.
 
 Go to the layers directory and create a new route handler for the homepage of LibreCat:
 
