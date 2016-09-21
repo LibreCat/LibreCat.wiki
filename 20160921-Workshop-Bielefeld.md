@@ -58,3 +58,8 @@
 ## Bielefeld
 
 * working on ORCID implementation (but should not be part of the core)
+
+## TODO
+
+* [ ] Documenation: User roles
+* [ ] 
