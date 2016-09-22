@@ -14,72 +14,134 @@ You can find more information about Catmandu's commands in the following places:
 ## LibreCat
 
 ### award: manage librecat awards
+Lists all award records.
 ```
 librecat award [options] list
+```
+
+Adds new award recor(s) from a YAML file. This command apply validation as well (while similar Catmandu command `export` does not).
+```
 librecat award [options] add <FILE>
+```
+
+Retrieves an award record by its identifier.
+```
 librecat award [options] get <id>
+```
+
+Deletes an award record by its identifier.
+```
 librecat award [options] delete <id>
 ```
 
 ### department: manage librecat departments
+
+Lists all department records.
 ```
+librecat department [options] list
+```
+
+Adds new department record(s) from a YAML file. This command apply validation as well (while similar Catmandu command `export` does not). 
+```
+librecat department [options] add <FILE>
+```
+
+Retrieves a department record by its identifier.
+```
+librecat department [options] get <id>
+```
+
+Deletes a department record by its identifier.
+```
+librecat department [options] delete <id>
 ```
 
 ### project: manage librecat projects
+
+Lists all project records.
 ```
+librecat project [options] list
+```
+
+Adds new project record(s) from a YAML file.  This command apply validation as well (while similar Catmandu command `export` does not).
+```
+librecat project [options] add <FILE>
+```
+
+Retrieves a project record by its identifier.
+```
+librecat project [options] get <id>
+```
+
+Deletes a project record by its identifier.
+```
+librecat project [options] delete <id>
 ```
 
 ### publication: manage librecat publications
-
+Lists all publication records.
 ```
 librecat publication [options] list
+```
+
+Retrieves a publication record in YAML format by its identifier. 
+```
 librecat publication [options] get <id>
+```
+
+Adds new publication record(s) from a YAML file. This command apply validation as well (while similar Catmandu command `export` does not).
+```
 librecat publication [options] add <FILE>
+```
+
+Deletes a publication record by its identifier.
+```
 librecat publication [options] delete <id>
 ```
 
 ### queue: show job queue status
 ```
+librecat queue
 ```
 
 ### store: manage librecat stores
 
-List stores
+Lists stores.
 ```
 librecat store [options] list [recursive]
 ```
 
-Retrieve a store
+Retrieves a store by its identifier.
 ```
 librecat store [options] get <key> [<file>]
 ```
 
-Add a new store specified by an id and a configuration file
+Adds a new store specified by an id and a configuration file.
 ```
 librecat store [options] add <key> <file>
 ```
 
-Delete a store
+Deletes a store.
 ```
 librecat store [options] delete <key> <file>
 ```
 
-Purge a store
+Purges a store.
 ```
 librecat store [options] purge <key>
 ```
 
-Export store to a zip file
+Exports store to a zip file.
 ```
 librecat store [options] export <key> <zip>
 ```
 
-Import a store from a zipped file
+Imports a store from a zipped file.
 ```
 librecat store [options] import <key> <zip>
 ```
 
-Store a thumbnail
+Stores a thumbnail.
 ```
 librecat store [options] thumbnail <key> <file>
 ```
@@ -94,29 +156,46 @@ Options:
 * `--unzip STR` unzipper
 
 ### user: manage librecat users
-List users
+Lists user records.
 ```
 librecat user [options] list
 ```
 
-Add users from a YAML file
+Adds new user record(s) from a YAML file.
 ```
 librecat user [options] add <FILE>
 ```
 
-Retrieve a user from LibreCat storage
+Retrieves a user record.
 ```
 librecat user [options] get <id>
 ```
 
-Delete a user from LibreCat storage
+Deletes a user record from LibreCat storage.
 ```
 librecat user [options] delete <id>
 ```
 
 ### worker: manage librecat worker processes
+
+Starts worker(s).
 ```
-librecat worker [options] <worker> start|stop|restart|status
+librecat worker [options] <worker> start
+```
+
+Stops worker(s).
+```
+librecat worker [options] <worker> stop
+```
+
+Restart worker(s).
+```
+librecat worker [options] <worker> restart
+```
+
+Retrieves the status of worker(s).
+```
+librecat worker [options] <worker> status
 ```
 
 Examples:
