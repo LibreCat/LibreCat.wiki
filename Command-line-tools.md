@@ -182,6 +182,23 @@ Options:
 * `--zip STR` zipper
 * `--unzip STR` unzipper
 
+### schema: list JSON validation schemas in use
+
+Lists all JSON schemas available.
+```
+librecat schema list
+```
+
+View the JSON schema for for document type.
+```
+librecat schema get <document_type>
+```
+
+Generte a Markdown documentation table for the JSON schema.
+```
+librecat schema markdown
+```
+
 ### user: manage librecat users
 Lists user records.
 ```
