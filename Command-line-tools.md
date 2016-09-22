@@ -129,7 +129,7 @@ librecat publication valid <FILE>
 librecat queue
 ```
 
-### store: manage librecat file stores
+### file_store: manage librecat file stores
 
 A file store is the place where uploaded files are places. Each record can have a container for one of more files.
 
