@@ -129,46 +129,48 @@ librecat publication valid <FILE>
 librecat queue
 ```
 
-### store: manage librecat stores
+### store: manage librecat file stores
 
-Lists stores.
-```
-librecat store [options] list [recursive]
-```
+A file store is the place where uploaded files are places. Each record can have a container for one of more files.
 
-Retrieves a store by its identifier.
+Lists containers.
 ```
-librecat store [options] get <key> [<file>]
+librecat file_store list [recursive]
 ```
 
-Adds a new store specified by an id and a configuration file.
+Retrieves a containers or a in a container file by its identifier.
 ```
-librecat store [options] add <key> <file>
-```
-
-Deletes a store.
-```
-librecat store [options] delete <key> <file>
+librecat file_store get <key> [<file>]
 ```
 
-Purges a store.
+Adds a new file to a container specified by the container id and path to the file.
 ```
-librecat store [options] purge <key>
-```
-
-Exports store to a zip file.
-```
-librecat store [options] export <key> <zip>
+librecat file_store add <key> <file>
 ```
 
-Imports a store from a zipped file.
+Deletes a file from a container.
 ```
-librecat store [options] import <key> <zip>
+librecat file_store delete <key> <file>
 ```
 
-Stores a thumbnail.
+Purges the container.
 ```
-librecat store [options] thumbnail <key> <file>
+librecat file_store purge <key>
+```
+
+Exports container to a zip file.
+```
+librecat a file_store export <key> <zip>
+```
+
+Imports a container from a zipped file.
+```
+librecat file_store import <key> <zip>
+```
+
+Stores a thumbnail for a file
+```
+librecat file_store thumbnail <key> <file>
 ```
 
 Options:
@@ -183,44 +185,48 @@ Options:
 ### user: manage librecat users
 Lists user records.
 ```
-librecat user [options] list
+librecat user list
 ```
 
 Adds new user record(s) from a YAML file.
 ```
-librecat user [options] add <FILE>
+librecat user add <FILE>
 ```
 
 Retrieves a user record.
 ```
-librecat user [options] get <id>
+librecat user get <id>
 ```
 
 Deletes a user record from LibreCat storage.
 ```
-librecat user [options] delete <id>
+librecat user delete <id>
 ```
 
+Validate the content of a import YAML file, and report any errors.
+```
+librecat user valid <FILE>
+```
 ### worker: manage librecat worker processes
 
 Starts worker(s).
 ```
-librecat worker [options] <worker> start
+librecat worke <worker> start
 ```
 
 Stops worker(s).
 ```
-librecat worker [options] <worker> stop
+librecat worker <worker> stop
 ```
 
 Restart worker(s).
 ```
-librecat worker [options] <worker> restart
+librecat worker <worker> restart
 ```
 
 Retrieves the status of worker(s).
 ```
-librecat worker [options] <worker> status
+librecat worker <worker> status
 ```
 
 Examples:
