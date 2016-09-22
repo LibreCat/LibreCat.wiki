@@ -13,11 +13,59 @@ You can find more information about Catmandu's commands in the following places:
 
 ## LibreCat
 
+### award: manage librecat awards
+```
+librecat award [options] list
+librecat award [options] add <FILE>
+librecat award [options] get <id>
+librecat award [options] delete <id>
+```
+
+### department: manage librecat departments
+```
+```
+
+### project: manage librecat projects
+```
+```
+
+### publication: manage librecat publications
+
 ```
 librecat publication [options] list
 librecat publication [options] get <id>
 librecat publication [options] add <FILE>
 librecat publication [options] delete <id>
 ```
+
+### queue: show job queue status
+```
+```
+
+### store: manage librecat stores
+```
+```
+
+### user: manage librecat users
+```
+```
+
+### worker: manage librecat worker processes
+```
+librecat worker [options] <worker> start|stop|restart|status
+```
+
+Examples:
+
+```
+librecat worker mailer start --workers 2 --supervise
+librecat worker mailer stop --workers 2 --supervise
+```
+
+Options:
+* `-?` `-h` `--help`   print this usage screen
+* `--pid-dir STR`
+* `--workers INT`
+* `--supervise`
 
 
