@@ -14,90 +14,114 @@ You can find more information about Catmandu's commands in the following places:
 ## LibreCat
 The `librecat` command take place in `bin/librecat` file. You can add this file to your path, or specify a path such as `bin/librecat ...`.  
 
+    $ cd ${HOME}/LibreCat
+    $ bin/librecat
+    $ bin/librecat help
+
 ### award: manage librecat awards
 Lists all award records.
 ```
-librecat award [options] list
+librecat award list
 ```
 
-Adds new award recor(s) from a YAML file. This command apply validation as well (while similar Catmandu command `export` does not).
+Adds new award record(s) from a YAML file. This command apply validation as well (while similar Catmandu command `export` does not).
 ```
-librecat award [options] add <FILE>
+librecat award add <FILE>
 ```
 
 Retrieves an award record by its identifier.
 ```
-librecat award [options] get <id>
+librecat award get <id>
 ```
 
 Deletes an award record by its identifier.
 ```
-librecat award [options] delete <id>
+librecat award delete <id>
+```
+
+Validate the content of a YAML import file, and report any errors.
+```
+librecat award valid <FILE>
 ```
 
 ### department: manage librecat departments
 
 Lists all department records.
 ```
-librecat department [options] list
+librecat department list
 ```
 
 Adds new department record(s) from a YAML file. This command apply validation as well (while similar Catmandu command `export` does not). 
 ```
-librecat department [options] add <FILE>
+librecat department add <FILE>
 ```
 
 Retrieves a department record by its identifier.
 ```
-librecat department [options] get <id>
+librecat department  get <id>
 ```
 
 Deletes a department record by its identifier.
 ```
-librecat department [options] delete <id>
+librecat department delete <id>
+```
+
+Validate the content of a import YAML file, and report any errors.
+```
+librecat department valid <FILE>
 ```
 
 ### project: manage librecat projects
 
 Lists all project records.
 ```
-librecat project [options] list
+librecat project list
 ```
 
 Adds new project record(s) from a YAML file.  This command apply validation as well (while similar Catmandu command `export` does not).
 ```
-librecat project [options] add <FILE>
+librecat project add <FILE>
 ```
 
 Retrieves a project record by its identifier.
 ```
-librecat project [options] get <id>
+librecat project get <id>
 ```
 
 Deletes a project record by its identifier.
 ```
-librecat project [options] delete <id>
+librecat project delete <id>
+```
+
+Validate the content of a import YAML file, and report any errors.
+```
+librecat project valid <FILE>
 ```
 
 ### publication: manage librecat publications
 Lists all publication records.
 ```
-librecat publication [options] list
+librecat publication list
 ```
 
 Retrieves a publication record in YAML format by its identifier. 
 ```
-librecat publication [options] get <id>
+librecat publication get <id>
 ```
 
 Adds new publication record(s) from a YAML file. This command apply validation as well (while similar Catmandu command `export` does not).
 ```
-librecat publication [options] add <FILE>
+librecat publication add <FILE>
 ```
 
 Deletes a publication record by its identifier.
 ```
-librecat publication [options] delete <id>
+librecat publication delete <id>
+```
+
+Validate the content of a import YAML file, and report any errors.
+```
+librecat publication valid <FILE>
 ```
 
 ### queue: show job queue status
