@@ -259,4 +259,35 @@ Options:
 * `--workers INT` sets the number of workers
 * `--supervise`
 
+## generate_forms.pl
 
+Generate forms is the command to build all the HTML forms from field templates. Using all definitions in the configuration file `conf/forms.yml` the templates in:
+
+* `views/backend/generator`
+* `views/admin/generator`
+
+will be transformed into templates in:
+
+* `views/backend/forms`
+* `views/admin/forms`
+
+When there are changes in the `conf/forms.yml` or the `generator` templates, then the `bin/generate_forms.pl` command needs to be executed to regenerate all forms:
+
+```
+$ bin/generate_forms.pl
+[/opt/librecat-ugent/views/backend/forms]
+Generating /opt/librecat-ugent/views/backend/forms/dissertation.tt
+Generating /opt/librecat-ugent/views/backend/forms/expert/dissertation.tt
+.
+{snip}
+.
+Generating /opt/librecat-ugent/views/backend/forms/expert/journal_article.tt
+Generating /opt/librecat-ugent/views/backend/forms/book_chapter.tt
+Generating /opt/librecat-ugent/views/backend/forms/expert/book_chapter.tt
+[/opt/librecat-ugent/views/admin/forms]
+Generating /opt/librecat-ugent/views/admin/forms/edit_project page
+Generating /opt/librecat-ugent/views/admin/forms/edit_department page
+Generating /opt/librecat-ugent/views/admin/forms/edit_research_group page
+Generating /opt/librecat-ugent/views/admin/forms/edit_account page
+Generating /opt/librecat-ugent/views/admin/forms/edit_award page
+```
