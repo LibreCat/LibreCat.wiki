@@ -163,6 +163,13 @@ To support Markdown in the LibreCat record input a [Commonmark](http://commonmar
 
 See and read [[Markdown]] first before installing this library.
 
+#### Asset pipeline
+
+    install node (>= 5.8) and npm
+    $ cp package.json-example package.json
+    edit if necessary
+    $ npm install
+
 #### CSL
 To support the CSL citation style processing a Docker image with the CSL software needs to be installed.
 
