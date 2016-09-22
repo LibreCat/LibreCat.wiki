@@ -12,6 +12,7 @@ You can find more information about Catmandu's commands in the following places:
 * [Data Munging Tools in Preparation for RDF: Catmandu and LODRefine](http://journal.code4lib.org/articles/11013) by Christina Harlow at The Code4Lib Journal Issue 30, 2015-10-15
 
 ## LibreCat
+The `librecat` command take place in `bin/librecat` file. You can add this file to your path, or specify a path such as `bin/librecat ...`.  
 
 ### award: manage librecat awards
 Lists all award records.
