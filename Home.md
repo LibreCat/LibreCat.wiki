@@ -20,6 +20,7 @@
 * [[Deployment]]
 * [[Upgrade]]
 * Developer's Documentation
+  * [[Communication]]
   * [[Contributing]]
   * [[Development Environment]]
   * [[Roadmap]]
