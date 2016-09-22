@@ -47,7 +47,24 @@ librecat publication [options] delete <id>
 ```
 
 ### user: manage librecat users
+List users
 ```
+librecat user [options] list
+```
+
+Add users from a YAML file
+```
+librecat user [options] add <FILE>
+```
+
+Retrieve a user from LibreCat storage
+```
+librecat user [options] get <id>
+```
+
+Delete a user from LibreCat storage
+```
+librecat user [options] delete <id>
 ```
 
 ### worker: manage librecat worker processes
@@ -65,7 +82,7 @@ librecat worker mailer stop --workers 2 --supervise
 Options:
 * `-?` `-h` `--help`   print this usage screen
 * `--pid-dir STR`
-* `--workers INT`
+* `--workers INT` sets the number of workers
 * `--supervise`
 
 
