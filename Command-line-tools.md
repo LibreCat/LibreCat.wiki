@@ -43,8 +43,55 @@ librecat publication [options] delete <id>
 ```
 
 ### store: manage librecat stores
+
+List stores
 ```
+librecat store [options] list [recursive]
 ```
+
+Retrieve a store
+```
+librecat store [options] get <key> [<file>]
+```
+
+Add a new store specified by an id and a configuration file
+```
+librecat store [options] add <key> <file>
+```
+
+Delete a store
+```
+librecat store [options] delete <key> <file>
+```
+
+Purge a store
+```
+librecat store [options] purge <key>
+```
+
+Export store to a zip file
+```
+librecat store [options] export <key> <zip>
+```
+
+Import a store from a zipped file
+```
+librecat store [options] import <key> <zip>
+```
+
+Store a thumbnail
+```
+librecat store [options] thumbnail <key> <file>
+```
+
+Options:
+* `-?`, `-h`, `--help` print a usage screen
+* `--store STR` specify store name
+* `--file_store STR` store class
+* `--file_opt KEY=STR...` store options
+* `--tmp_dir STR` specify a temporary directory
+* `--zip STR` zipper
+* `--unzip STR` unzipper
 
 ### user: manage librecat users
 List users
