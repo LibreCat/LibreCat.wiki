@@ -170,6 +170,10 @@ See and read [[Markdown]] first before installing this library.
     edit if necessary
     $ npm install
 
+Run commands:
+
+    $ npm run build-css
+
 #### CSL
 To support the CSL citation style processing a Docker image with the CSL software needs to be installed.
 
