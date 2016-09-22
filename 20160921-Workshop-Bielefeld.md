@@ -62,4 +62,4 @@
 ## TODO
 
 * [ ] Documenation: User roles
-* [ ] 
+* [ ] Workshop in Göttingen in January
