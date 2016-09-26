@@ -165,13 +165,11 @@ See and read [[Markdown]] first before installing this library.
 
 #### Asset pipeline
 
+These steps are only necessary if you want to customize the built-in css.
+
     install node (>= 5.8) and npm
-    $ cp package.json-example package.json
-    edit if necessary
+    $ carton exec bin/librecat generate package.json
     $ npm install
-
-Run commands:
-
     $ npm run build-css
 
 #### CSL
