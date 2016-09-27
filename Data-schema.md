@@ -9,7 +9,7 @@ Or to view the JSON schema of one entity:
     $ bin/librecat schemas get publication
 
 
-{*Generated on Tue Sep 20 11:33:02 2016 by 'bin/librecat schemas markdown'*}
+{*Generated on Tue Sep 27 12:47:10 2016 by 'bin/librecat schemas markdown'*}
 
 ## award
 
@@ -54,7 +54,7 @@ Or to view the JSON schema of one entity:
 | --- | --- | --- | --- |
 | _id | string or integer | Department identifier | Y |
 | display | string | Displayed name |  |
-| layer | string or integer | ??? | Y |
+| layer | string or integer | Depth in the organizational tree | Y |
 | name | string | Department name |  |
 | tree | array | Hierarchical structure | Y |
 | -tree._id | string or integer | Parent department |  |
@@ -102,6 +102,7 @@ Or to view the JSON schema of one entity:
 | abstract | array | Abstract |  |
 | -abstract.lang | string | Abstract used language |  |
 | -abstract.text | string | Abstract content |  |
+| accept | string or integer | Flag agree with the copyright and license |  |
 | alternative_id | array | Returned Record Ids |  |
 | alternative_title | array | Alternative title |  |
 | applicant | array | Patent applicant |  |
@@ -140,6 +141,7 @@ Or to view the JSON schema of one entity:
 | corporate_editor | array | Corporate editors |  |
 | creator | object | Creator |  |
 | -creator.login | string | Creator user name |  |
+| data_reuse_license | string | Data re-use license |  |
 | date_created | string | Record creation date |  |
 | date_submitted | string | ?not in use? |  |
 | date_updated | string | Record last update date |  |
@@ -186,6 +188,7 @@ Or to view the JSON schema of one entity:
 | ipc | string or integer | International patent classification |  |
 | ipn | string or integer | Patent publication number |  |
 | issue | string or integer | Issue number |  |
+| issue_title | string | Special Issue Title |  |
 | jel | array | Journal of Economic Literature Classification |  |
 | keyword | array | Keywords |  |
 | language | array | Language of publication |  |
@@ -194,6 +197,7 @@ Or to view the JSON schema of one entity:
 | message | string or integer | Notes, comments about this record |  |
 | msc_class | array | Mathematics Subject Classification |  |
 | nasc | array | NASC Seed Stock ID |  |
+| open_data_release | string or integer | Flag agree with the copyright and license |  |
 | original_language | array | Language of original publication |  |
 | -original_language.iso | string |  |  |
 | pacs_class | array | Physics and Astronomy Classification Scheme |  |
@@ -204,6 +208,7 @@ Or to view the JSON schema of one entity:
 | -project._id | string | Project identifier | Y |
 | -project.name | string | Project name |  |
 | publication | string | Title of host publication |  |
+| publication_abbreviation | string | Publication Title Abbreviation |  |
 | publication_date | string or integer | Date of publication (patent/newpaper) |  |
 | publication_identifier | object | Publication identifier |  |
 | -publication_identifier.eisbn | array | electronic ISBN number |  |
@@ -228,7 +233,8 @@ Or to view the JSON schema of one entity:
 | -research_group._id | string | Research group identifier | Y |
 | -research_group.name | string | Research group name |  |
 | series_title | string | Title of (book) series |  |
-| status |  <ul type="square"><li>new</li><li>submitted</li><li>public</li><li>returned</li><li>private</li></ul> | Record status |  |
+| status |  <ul type="square"><li>new</li><li>submitted</li><li>public</li><li>returned</li><li>private</li></ul> | Record status | Y |
+| subject | array | Research Field |  |
 | supervisor | array | Supervisor |  |
 | -supervisor.first_name | string | Person first name |  |
 | -supervisor.full_name | string | Person full name |  |
