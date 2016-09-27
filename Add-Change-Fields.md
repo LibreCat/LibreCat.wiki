@@ -114,6 +114,8 @@ publication_types:
                     label: "Foobar"
 ```
 
+*Remark: The example above shows how to add a field with a single value. For multivalued fields other templates need to be written and the configuration `forms.array_field` needs to be set.*
+
 Next, we add two locale files that translate the names for these fields in German and English. The file `my-org/config/locale.de.yml`:
 
 ```(yaml)
