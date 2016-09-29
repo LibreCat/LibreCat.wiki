@@ -2,8 +2,6 @@ LibreCat ships with two approaches for displaying citation information. A simple
 
 # Configuration
 
-LibreCat ships with two 
-
 ```yaml
 # config/citation.yml
 
