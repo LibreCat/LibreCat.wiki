@@ -141,7 +141,7 @@ Start the development server with the 'boot.sh' script:
 
 The application is now available at http://localhost:5001. Login with username 'einstein' and password 'einstein'.
 
-### Extra features
+### Extra features (optional)
 
 #### MathJax
 
@@ -173,10 +173,10 @@ Install docker:
     # service docker start
     # chkconfig docker on
 
-Clone a the CSL repository and build a new docker image:
+Clone the CSL repository and build a new docker image:
 
     # cd /opt
-    # git clone --recursive https://github.com/vpeil/citeproc-node
+    # git clone --recursive https://github.com/LibreCat/citeproc-node
     # cd citeproc-node
     # docker build -t myciteproc .
 
@@ -195,4 +195,4 @@ Test if the CSL processor is running:
            --data @sampledata.json -X POST \
            'http://127.0.0.1:8085?responseformat=html&style=modern-language-association'
 
-[TODO: CSL processing is still a work in progress]
+See [[Citation Style Language]] for more information.
