@@ -26,5 +26,5 @@ _"pubdev_librecat_1" and paths might be different on your system!_
 `# ./index.sh create`  
 
 ### Map to local docker-entrypoint.sh
-edit socket-compose.yml, add this line  
+edit docker-compose.yml, add this line  
 `- "~/dev/sub/pub_dev/docker-entrypoint.sh:/srv/LibreCat/docker-entrypoint.sh"`
