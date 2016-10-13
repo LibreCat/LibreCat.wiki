@@ -5,18 +5,18 @@
 ### Copy new files to docker
 _"pubdev_librecat_1" and paths might be different on your system!_
 ```
-docker cp ~/Desktop/publications.yml pubdev_librecat_1:/srv/LibreCat
-docker cp ~/Desktop/researchers.yml pubdev_librecat_1:/srv/LibreCat
-docker cp ~/Desktop/departments.yml pubdev_librecat_1:/srv/LibreCat
+docker cp ~/Desktop/publications.yml pubdev_librecat_1:/tmp
+docker cp ~/Desktop/researchers.yml pubdev_librecat_1:/tmp
+docker cp ~/Desktop/departments.yml pubdev_librecat_1:/tmp
 ```
 ### Enter running container
-`docker exec -ti pubdev_librecat_1 bash`
+`docker exec -tiu root pubdev_librecat_1 env TERM=xterm bash`
 
 ### Run these commands
 ```
-bin/librecat publication add /srv/LibreCat/publications.yml
-bin/librecat researcher add /srv/LibreCat/researchers.yml
-bin/librecat department add /srv/LibreCat/departments.yml
+bin/librecat publication add /tmp/publications.yml
+bin/librecat researcher add /tmp/researchers.yml
+bin/librecat department add /tmp/departments.yml
 ```
 ### Edit docker-entrypoint - hide stuff
 ```
