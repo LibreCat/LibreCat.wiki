@@ -17,7 +17,10 @@ The `layers.yml` contains a list of directories to search for extra configuratio
     $ mkdir -p /opt/librecat-myorg/config
     $ mkdir -p /opt/librecat-myorg/lib
 
-LibreCat will now first search for templates in the `/opt/librecat-myorg/views` folders for static files in the `/opt/librecat-myorg/public` folder, etc. The file naming conventions in the layers directories are the same as
+LibreCat will now first search for templates in the `/opt/librecat-myorg/views` folders for static files in the `/opt/librecat-myorg/public` folder, etc. If the file isn't found in one of the layers directories it will be searched
+in the main installation directory.
+
+The file naming conventions in the layers directories are the same as
 in the main LibreCat installation.
 
 One of the files that could be placed in a local `config` directory using the 'Layers' feature is `config/catmandu.local.yml`:
