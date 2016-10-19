@@ -10,7 +10,7 @@ docker cp ~/Desktop/researchers.yml pubdev_librecat_1:/tmp
 docker cp ~/Desktop/departments.yml pubdev_librecat_1:/tmp
 ```
 ### Enter running container
-`docker exec -tiu root pubdev_librecat_1 env TERM=xterm bash`
+`docker exec -tiu root pubdev_librecat_1 env TERM=$TERM bash`
 
 ## Fix for big data!
 There is quick fix for each one of these data-files in the **fixes** sub folder. Before the import you should comment out 3 lines on each file containing `hash_array()`, `fix_too_many_departments()`, `add_citation()` related to their data. You can use this code for example for "publications":
