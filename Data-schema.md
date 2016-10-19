@@ -9,44 +9,7 @@ Or to view the JSON schema of one entity:
     $ bin/librecat schemas get publication
 
 
-{*Generated on Tue Sep 27 12:47:10 2016 by 'bin/librecat schemas markdown'*}
-
-## award
-
-| machine name | data type | description | mandatory |
-| --- | --- | --- | --- |
-| _id | string | Award identifier | Y |
-| _version | string or integer | Award version |  |
-| award_id | string | Award identifier |  |
-| comment | string | Comment |  |
-| date_created | string | Record creation time |  |
-| date_updated | string | Record creation time |  |
-| department | array | Department |  |
-| -department._id | string or integer | Department identifier | Y |
-| description | string | Description |  |
-| description_en | string | Description in English |  |
-| einrichtung | array | ??? |  |
-| -einrichtung._id | string or integer | ??? |  |
-| -einrichtung.name | string | ??? |  |
-| extern | string or integer | ??? |  |
-| former_member | string | Former member |  |
-| honoree | array | ??? |  |
-| -honoree.first_name | string | ??? | Y |
-| -honoree.full_name | string | ??? | Y |
-| -honoree.last_name | string | ??? | Y |
-| -honoree.title | string | ??? |  |
-| norm_title | string | Normalized title |  |
-| oldid | string | Old identifier |  |
-| organization | string | Organization involved in the award |  |
-| other_university | string | Name of another university involved in the award |  |
-| proof | string | ??? |  |
-| rec_type |  <ul type="square"><li>preis</li><li>auszeichnung</li><li>akademie</li><li>record</li></ul> | Record type | Y |
-| sort_id | string | Sortable identifier |  |
-| title | string | Award title | Y |
-| title_en | string | Award title in English |  |
-| uni_member | <ul type="square"><li>0</li><li>1</li></ul> or integer | ??? |  |
-| url | string | URL |  |
-| year | string (^[0-9]{4}$) | Year of award |  |
+{*Generated on Wed Oct 19 09:25:08 2016 by 'bin/librecat schemas markdown'*}
 
 ## department
 
@@ -108,6 +71,8 @@ Or to view the JSON schema of one entity:
 | applicant | array | Patent applicant |  |
 | application_date | string | Patent application date |  |
 | application_number | string or integer | Patent application number |  |
+| article_number | string | Article number |  |
+| article_type |  <ul type="square"><li>original</li><li>review</li><li>letter_note</li></ul> | Article type |  |
 | author | array | Author |  |
 | -author.first_name | string | Person first name |  |
 | -author.full_name | string | Person full name |  |
@@ -133,6 +98,7 @@ Or to view the JSON schema of one entity:
 | -citation.pub | string | ??? |  |
 | -citation.sfb882 | string | ??? |  |
 | -citation.wels | string | ??? |  |
+| classification |  <ul type="square"><li>A1</li><li>A2</li><li>A3</li><li>A4</li><li>B1</li><li>B2</li><li>B3</li><li>P1</li><li>C1</li><li>C3</li><li>D1</li><li>V</li></ul> | UGent classification |  |
 | conference | object | Conference details |  |
 | -conference.end_date | string | Conference end date |  |
 | -conference.location | string | Conference location |  |
@@ -151,7 +117,7 @@ Or to view the JSON schema of one entity:
 | -department._id | string or integer | Department identifier | Y |
 | -department.tree | array | Hierarchical structure |  |
 | -tree._id | string or integer | Parent department |  |
-| document_type |  <ul type="square"><li>bi_dissertation</li><li>book</li><li>book_chapter</li><li>book_editor</li><li>conference</li><li>conference_abstract</li><li>conference_editor</li><li>dissertation</li><li>encyclopedia_article</li><li>journal_article</li><li>journal_editor</li><li>newspaper_article</li><li>patent</li><li>preprint</li><li>report</li><li>research_data</li><li>review</li><li>translation</li><li>translation_chapter</li><li>working_paper</li></ul> |  |  |
+| document_type |  <ul type="square"><li>book</li><li>book_chapter</li><li>book_editor</li><li>conference</li><li>conference_abstract</li><li>conference_editor</li><li>dissertation</li><li>encyclopedia_article</li><li>journal_article</li><li>journal_editor</li><li>newspaper_article</li><li>patent</li><li>preprint</li><li>report</li><li>research_data</li><li>review</li><li>translation</li><li>translation_chapter</li><li>working_paper</li></ul> |  |  |
 | doi | string or integer | DOI |  |
 | edition | string or integer | Edition |  |
 | editor | array | Editor |  |
@@ -193,6 +159,7 @@ Or to view the JSON schema of one entity:
 | keyword | array | Keywords |  |
 | language | array | Language of publication |  |
 | -language.iso | string |  |  |
+| link | string | URL to resource |  |
 | locked | string or integer | Flag of locked for editing (except for admins) |  |
 | message | string or integer | Notes, comments about this record |  |
 | msc_class | array | Mathematics Subject Classification |  |
@@ -247,7 +214,7 @@ Or to view the JSON schema of one entity:
 | -translator.full_name | string | Person full name |  |
 | -translator.id | string or integer | Identifier of person |  |
 | -translator.last_name | string | Person last name |  |
-| type |  <ul type="square"><li>original</li><li>book</li><li>book_editor</li><li>book_chapter</li><li>review</li><li>conference_abstract</li><li>conference_editor</li><li>conference</li><li>dissertation</li><li>encyclopedia_article</li><li>journal_article</li><li>journal_editor</li><li>newspaper_article</li><li>patent</li><li>preprint</li><li>report</li><li>translation</li><li>translation_chapter</li><li>working_paper</li><li>bi_dissertation</li><li>research_data</li></ul> | Publication type | Y |
+| type |  <ul type="square"><li>original</li><li>book</li><li>book_editor</li><li>book_chapter</li><li>review</li><li>conference_abstract</li><li>conference_editor</li><li>conference</li><li>dissertation</li><li>encyclopedia_article</li><li>journal_article</li><li>journal_editor</li><li>newspaper_article</li><li>patent</li><li>preprint</li><li>report</li><li>translation</li><li>translation_chapter</li><li>working_paper</li><li>research_data</li></ul> | Publication type | Y |
 | ubi_funded | string or integer | Flag of APC co-financed by DFG |  |
 | urn | string or integer | Universal Resource Name |  |
 | volume | string or integer | Volume |  |
@@ -277,7 +244,6 @@ Or to view the JSON schema of one entity:
 | alias | string | Researcher alias name |  |
 | arxiv | string or integer | Researcher arXiv identifier |  |
 | authorClaim | string or integer | Researcher authorClaim identifier |  |
-| award_admin | string or integer | Is this user an award admin? |  |
 | data_manager | array | Data manager for departments |  |
 | -data_manager._id | string or integer | Department identifier |  |
 | date_created | string | The record creation date |  |
