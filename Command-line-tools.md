@@ -184,9 +184,14 @@ librecat schema markdown
 ```
 
 ### user: manage librecat users
-Lists user records.
+Lists user records. Optional provide a CQL query
 ```
-librecat user list
+librecat user list [<cql-query>]
+```
+
+Export user records as YAML. Optional provide a CQL query
+```
+librecat user export [<cql-query>]
 ```
 
 Adds new user record(s) from a YAML file.
