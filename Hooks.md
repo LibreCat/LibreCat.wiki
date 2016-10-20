@@ -14,9 +14,9 @@ hooks:
 
 In the example above, somewhere in the LibreCat code a `publication-update` hook is defined. Every time before publication gets updated, all the Perl modules in `before_fixes` get a chance to inspect the record to be updated. And after the record has been updated, all the Perl modules in `after_fixes` are executed with the new record as input. In the example, the hooks are used to send emails and register records at DataCite after updating a record. 
 
-LibreCat installations can add their own hooks by adding new Perl modules and changing the configuration file. It is very much advised to use a [[Layer]] for all local changes to the LibreCat installation.
+LibreCat installations can add their own hooks by adding new Perl modules and changing the configuration file. It is very much advised to use a [[Layer | Layers]] for all local changes to the LibreCat installation.
 
-In the example below, we assume a [[Layer]] directory has been created in `/opt/librecat-myorg`. Create a new 'hooks.yml' to overwrite the default one:
+In the example below, we assume a [[Layer | Layers]] directory has been created in `/opt/librecat-myorg`. Create a new 'hooks.yml' to overwrite the default one:
 
 ```(bash)
 $ cd  /opt/librecat-myorg/config
