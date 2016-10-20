@@ -108,6 +108,27 @@ Validate the content of a import YAML file, and report any errors.
 librecat publication valid <FILE>
 ```
 
+List all files for a record <id> or CQL query.
+```
+librecat publication files <id> | <cql-query>
+```
+
+Update the file metadata by providing a TSV (tab delimited file) with changes.
+```
+librecat publication files <FILE>
+```
+
+List all files that have an expired embargo date.
+```
+librecat publication embargo
+```
+
+Create a TSV file with file changes that will update the embargo date for expired files.
+This file needs to be uploaded using the `librecat publication files` command.
+```
+librecat publication embargo update
+```
+
 ### queue: show job queue status
 ```
 librecat queue
