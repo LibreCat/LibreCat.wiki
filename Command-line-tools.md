@@ -18,40 +18,19 @@ The `librecat` command take place in `bin/librecat` file. You can add this file 
     $ bin/librecat
     $ bin/librecat help
 
-### award: manage librecat awards
-Lists all award records.
-```
-librecat award list
-```
-
-Adds new award record(s) from a YAML file. This command apply validation as well (while similar Catmandu command `export` does not).
-```
-librecat award add <FILE>
-```
-
-Retrieves an award record by its identifier.
-```
-librecat award get <id>
-```
-
-Deletes an award record by its identifier.
-```
-librecat award delete <id>
-```
-
-Validate the content of a YAML import file, and report any errors.
-```
-librecat award valid <FILE>
-```
-
 ### department: manage librecat departments
 
-Lists all department records.
+Lists all department records. Optional provide a CQL query
 ```
-librecat department list
+librecat department list [<cql-query>]
 ```
 
-Adds new department record(s) from a YAML file. This command apply validation as well (while similar Catmandu command `export` does not). 
+Export all department records as YAML. Optional provide a CQL query
+```
+librecat department export [<cql-query>]
+```
+
+Add new department record(s) from a YAML file. This command apply validation as well (while similar Catmandu command `export` does not). 
 ```
 librecat department add <FILE>
 ```
@@ -73,9 +52,9 @@ librecat department valid <FILE>
 
 ### project: manage librecat projects
 
-Lists all project records.
+Lists all project records. Optional provide a CQL query
 ```
-librecat project list
+librecat project list [<cql-query>]
 ```
 
 Adds new project record(s) from a YAML file.  This command apply validation as well (while similar Catmandu command `export` does not).
@@ -99,9 +78,14 @@ librecat project valid <FILE>
 ```
 
 ### publication: manage librecat publications
-Lists all publication records.
+Lists all publication records. Optional provide a CQL query
 ```
-librecat publication list
+librecat publication list [<cql-query>]
+```
+
+Export all publication records as YAML. Optional provide a CQL query
+```
+librecat publication export [<cql-query>]
 ```
 
 Retrieves a publication record in YAML format by its identifier. 
