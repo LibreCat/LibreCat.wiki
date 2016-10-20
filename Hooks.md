@@ -1,6 +1,6 @@
 Hooks are Perl modules that extend or change the way how publications are managed in the LibreCat application. When creating, updating, deleting, returning, publishing publications one or more 'Hook' modules can be called that change the way how publications are stored, or execute all kind of side effects (sending emails, registering publications at external systems etc).
 
-The hooks are configured in a the file `config/hooks.yml`:
+These hooks are configured in a the file `config/hooks.yml`:
 
 ```(yaml)
 ---
