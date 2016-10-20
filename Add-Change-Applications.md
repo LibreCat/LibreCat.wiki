@@ -33,3 +33,5 @@ get '/' => sub {
 When restarting the LibreCat webserver, the new homepage will be redirected to the login screen where the users needs to fill in their credentials and enter the catalogging part.
 
 Using the same techniques, other routes can be added to the application by adding Perl modules in the Route directories of the cataloging or search engine part.
+
+For changing the way how publications are handled , or adding more functionality around publication processing use [[Hooks]].
