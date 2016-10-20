@@ -36,6 +36,7 @@ To create a `testing` hook a new Perl module should be created in the `lib/Libre
 ```(bash)
 $ cd /opt/librecat-myorg/lib/LibreCat/Hook
 $ cat testing.pm
+```
 
 ```(perl)
 package LibreCat::Hook::testing;
