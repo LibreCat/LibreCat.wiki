@@ -15,9 +15,9 @@ docker cp ~/Desktop/departments.yml pubdev_librecat_1:/tmp
 ## Fix for big data!
 There is quick fix for each one of these data-files in the **fixes** sub folder. Before the import you should comment out 3 lines on each file containing `hash_array()`, `fix_too_many_departments()`, `add_citation()` related to their data. You can use this code for example for "publications":
 ```
-sed -i 's/hash_array\(\)/#hash_array\(\)/g' fixes/update_publications.yml
-sed -i 's/fix_too_many_departments\(\)/#fix_too_many_departments\(\)/g' fixes/update_publications.yml
-sed -i 's/add_citation\(\)/#add_citation\(\)/g' fixes/update_publications.yml
+sed -i 's/hash_array\(\)/#hash_array\(\)/g' fixes/update_publication.fix
+sed -i 's/fix_too_many_departments\(\)/#fix_too_many_departments\(\)/g' fixes/update_publications.fix
+sed -i 's/add_citation\(\)/#add_citation\(\)/g' fixes/update_publication.fix
 ```
 Do the same for other two files, **fixes/update_departments.yml** and **fixes/update_researchers.yml**.
 ### Run these commands
