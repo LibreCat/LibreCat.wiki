@@ -19,6 +19,15 @@ sed -i 's/hash_array\(\)/#hash_array\(\)/g' fixes/update_publication.fix
 sed -i 's/fix_too_many_departments\(\)/#fix_too_many_departments\(\)/g' fixes/update_publication.fix
 sed -i 's/add_citation\(\)/#add_citation\(\)/g' fixes/update_publication.fix
 ```
+and for the other two "researchers" and "departments" as well:
+```
+sed -i 's/hash_array\(\)/#hash_array\(\)/g' fixes/update_researcher.fix
+sed -i 's/hash_array\(\)/#hash_array\(\)/g' fixes/update_department.fix
+sed -i 's/fix_too_many_departments\(\)/#fix_too_many_departments\(\)/g' fixes/update_researcher.fix
+sed -i 's/fix_too_many_departments\(\)/#fix_too_many_departments\(\)/g' fixes/update_department.fix
+sed -i 's/add_citation\(\)/#add_citation\(\)/g' fixes/update_researcher.fix
+sed -i 's/add_citation\(\)/#add_citation\(\)/g' fixes/update_department.fix
+```
 Do the same for other two files, **fixes/update_departments.yml** and **fixes/update_researchers.yml**.
 ### Run these commands
 There are some checks, that are probably not necessary specially if you want to import a large number of records! 
