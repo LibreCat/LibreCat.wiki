@@ -33,7 +33,7 @@ Do the same for other two files, **fixes/update_departments.yml** and **fixes/up
 There are some checks, that are probably not necessary specially if you want to import a large number of records! 
 ```
 bin/librecat publication add /tmp/publications.yml
-bin/librecat researcher add /tmp/researchers.yml
+bin/librecat user add /tmp/researchers.yml
 bin/librecat department add /tmp/departments.yml
 ```
 ### Edit docker-entrypoint - hide stuff
