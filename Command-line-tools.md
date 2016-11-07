@@ -271,7 +271,7 @@ Options:
 
 ## generate_forms.pl
 
-Generate forms is the command to build all the HTML forms from field templates. Using all definitions in the configuration file `conf/forms.yml` the templates in:
+Generate forms is the command to build all the HTML forms from field templates. Using all definitions in the configuration file `config/forms.yml` the templates in:
 
 * `views/backend/generator`
 * `views/admin/generator`
@@ -281,7 +281,7 @@ will be transformed into templates in:
 * `views/backend/forms`
 * `views/admin/forms`
 
-When there are changes in the `conf/forms.yml` or the `generator` templates, then the `bin/generate_forms.pl` command needs to be executed to regenerate all forms:
+When there are changes in the `config/forms.yml` or the `generator` templates, then the `bin/generate_forms.pl` command needs to be executed to regenerate all forms:
 
 ```
 $ bin/generate_forms.pl
