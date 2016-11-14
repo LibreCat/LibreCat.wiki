@@ -9,13 +9,16 @@ Or to view the JSON schema of one entity:
     $ bin/librecat schemas get publication
 
 
-{*Generated on Wed Oct 19 09:25:08 2016 by 'bin/librecat schemas markdown'*}
+{*Generated on Mon Nov 14 15:26:54 2016 by 'bin/librecat schemas markdown'*}
 
 ## department
 
 | machine name | data type | description | mandatory |
 | --- | --- | --- | --- |
 | _id | string or integer | Department identifier | Y |
+| _version | integer |  |  |
+| date_created | string | Department creation date |  |
+| date_updated | string | Department last update date |  |
 | display | string | Displayed name |  |
 | layer | string or integer | Depth in the organizational tree | Y |
 | name | string | Department name |  |
@@ -27,13 +30,14 @@ Or to view the JSON schema of one entity:
 | machine name | data type | description | mandatory |
 | --- | --- | --- | --- |
 | _id | string | Project identifier | Y |
+| _version | integer |  |  |
 | acronym | string | Project acronym |  |
 | affiliation | string | Project's affiliation |  |
 | alternative_name | string | Project's alternative name |  |
 | call_identifier | string or integer | Identifier of the call |  |
 | cooperator | array | Cooperating partner |  |
-| date_created | string | The record creation date |  |
-| date_updated | string | The record's last modification date |  |
+| date_created | string | The project creation date |  |
+| date_updated | string | The project last modification date |  |
 | description | string | Description of the project |  |
 | designated_editor | array | Designated editor |  |
 | -designated_editor.first_name | string | Designated editor first name |  |
@@ -62,6 +66,7 @@ Or to view the JSON schema of one entity:
 | machine name | data type | description | mandatory |
 | --- | --- | --- | --- |
 | _id | string or integer | Publication identifier | Y |
+| _version | integer |  |  |
 | abstract | array | Abstract |  |
 | -abstract.lang | string | Abstract used language |  |
 | -abstract.text | string | Abstract content |  |
@@ -72,7 +77,7 @@ Or to view the JSON schema of one entity:
 | application_date | string | Patent application date |  |
 | application_number | string or integer | Patent application number |  |
 | article_number | string | Article number |  |
-| article_type |  <ul type="square"><li>original</li><li>review</li><li>letter_note</li></ul> | Article type |  |
+| article_type | string | Article type |  |
 | author | array | Author |  |
 | -author.first_name | string | Person first name |  |
 | -author.full_name | string | Person full name |  |
@@ -98,7 +103,6 @@ Or to view the JSON schema of one entity:
 | -citation.pub | string | ??? |  |
 | -citation.sfb882 | string | ??? |  |
 | -citation.wels | string | ??? |  |
-| classification |  <ul type="square"><li>A1</li><li>A2</li><li>A3</li><li>A4</li><li>B1</li><li>B2</li><li>B3</li><li>P1</li><li>C1</li><li>C3</li><li>D1</li><li>V</li></ul> | UGent classification |  |
 | conference | object | Conference details |  |
 | -conference.end_date | string | Conference end date |  |
 | -conference.location | string | Conference location |  |
@@ -106,10 +110,10 @@ Or to view the JSON schema of one entity:
 | -conference.start_date | string | Conference start date |  |
 | corporate_editor | array | Corporate editors |  |
 | creator | object | Creator |  |
+| -creator.id | string or integer | Creator id |  |
 | -creator.login | string | Creator user name |  |
 | data_reuse_license | string | Data re-use license |  |
 | date_created | string | Record creation date |  |
-| date_submitted | string | ?not in use? |  |
 | date_updated | string | Record last update date |  |
 | ddc | array | Dewey Decimal Classification |  |
 | defense_date | string | Date of dissertation defense |  |
@@ -139,22 +143,21 @@ Or to view the JSON schema of one entity:
 | file | array | File uploads |  |
 | -file.access_level |  <ul type="square"><li>open_access</li><li>local</li><li>closed</li><li>request</li></ul> | Access level | Y |
 | -file.content_type | string | MIME Type | Y |
-| -file.creator | string | User name | Y |
+| -file.creator | string | User name |  |
 | -file.date_created | string | Upload date | Y |
 | -file.date_updated | string | Last modification date | Y |
 | -file.description | string | File description |  |
+| -file.embargo | string | Date when the embargo period ends and the file becomes open access |  |
 | -file.file_id | string or integer | Persistent File Id | Y |
 | -file.file_name | string or integer | File name |  |
 | -file.file_size | string or integer | File size |  |
-| -file.open_access | string or integer | Flag when file is open_access | Y |
-| -file.relation |  <ul type="square"><li>main_file</li><li>confirmation</li><li>table_of_contents</li><li>erratum</li><li>supplementary_material</li><li>other</li><li>hidden</li></ul> | Relation upload to main record | Y |
+| -file.relation | string | Relation upload to main record | Y |
 | -file.title | string | File title |  |
 | genbank | array | GenBank ID |  |
 | intvolume | string | ??? |  |
 | ipc | string or integer | International patent classification |  |
 | ipn | string or integer | Patent publication number |  |
 | issue | string or integer | Issue number |  |
-| issue_title | string | Special Issue Title |  |
 | jel | array | Journal of Economic Literature Classification |  |
 | keyword | array | Keywords |  |
 | language | array | Language of publication |  |
@@ -175,7 +178,6 @@ Or to view the JSON schema of one entity:
 | -project._id | string | Project identifier | Y |
 | -project.name | string | Project name |  |
 | publication | string | Title of host publication |  |
-| publication_abbreviation | string | Publication Title Abbreviation |  |
 | publication_date | string or integer | Date of publication (patent/newpaper) |  |
 | publication_identifier | object | Publication identifier |  |
 | -publication_identifier.eisbn | array | electronic ISBN number |  |
@@ -201,7 +203,6 @@ Or to view the JSON schema of one entity:
 | -research_group.name | string | Research group name |  |
 | series_title | string | Title of (book) series |  |
 | status |  <ul type="square"><li>new</li><li>submitted</li><li>public</li><li>returned</li><li>private</li></ul> | Record status | Y |
-| subject | array | Research Field |  |
 | supervisor | array | Supervisor |  |
 | -supervisor.first_name | string | Person first name |  |
 | -supervisor.full_name | string | Person full name |  |
@@ -225,9 +226,10 @@ Or to view the JSON schema of one entity:
 | machine name | data type | description | mandatory |
 | --- | --- | --- | --- |
 | _id | string | Research group identifier | Y |
+| _version | integer |  |  |
 | acronym | string | Acronym |  |
-| date_created | string | The research group's ending date |  |
-| date_updated | string | The record's last modification date |  |
+| date_created | string | The research group creation date |  |
+| date_updated | string | The research group last modification date |  |
 | department | array | Affiliation of the research group |  |
 | -department._id | string or integer | The department identifier |  |
 | end_date | string | The research group's ending date |  |
@@ -239,15 +241,16 @@ Or to view the JSON schema of one entity:
 | machine name | data type | description | mandatory |
 | --- | --- | --- | --- |
 | _id | string or integer | Researcher identifier | Y |
+| _version | integer |  |  |
 | account_status |  <ul type="square"><li>active</li><li>inactive</li></ul> | Account status | Y |
-| account_type |  <ul type="square"><li>external</li><li>unib</li></ul> | Account type | Y |
+| account_type |  <ul type="square"><li>external</li><li>unibi</li></ul> | Account type | Y |
 | alias | string | Researcher alias name |  |
 | arxiv | string or integer | Researcher arXiv identifier |  |
 | authorClaim | string or integer | Researcher authorClaim identifier |  |
 | data_manager | array | Data manager for departments |  |
 | -data_manager._id | string or integer | Department identifier |  |
-| date_created | string | The record creation date |  |
-| date_updated | string | The record's last modification date |  |
+| date_created | string | The user creation date |  |
+| date_updated | string | The user last modification date |  |
 | delegate | array | Delegate for researchers |  |
 | department | array | Department |  |
 | -department._id | string or integer | Department identifier |  |
