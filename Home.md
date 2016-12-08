@@ -31,5 +31,6 @@
   * [[20160921-Workshop-Bielefeld]]
   * [[20160704-Workshop-Ghent]]
   * [[20160704-Architecture-Layers]]
+  * [[20170124-Workshop-Göttinge]]
 * [[Misc]]
   * [[Development Göttingen]]
