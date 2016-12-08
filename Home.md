@@ -28,9 +28,10 @@
   * [[Testing]]
   * [[Workers]]
 * Events
+  * [[20170124-Workshop-Göttingen]]
   * [[20160921-Workshop-Bielefeld]]
   * [[20160704-Workshop-Ghent]]
   * [[20160704-Architecture-Layers]]
-  * [[20170124-Workshop-Göttingen]]
+
 * [[Misc]]
   * [[Development Göttingen]]
