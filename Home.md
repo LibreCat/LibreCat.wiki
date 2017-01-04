@@ -18,6 +18,7 @@
   * [[Add/Change Fields - Front-End]]
   * [[Add/Change OAI SRU | Add-Change--OAI--SRU]]
   * [[Add/Change Applications]]
+  * [[Audit messages]]
 * [[Deployment]]
 * [[Upgrade]]
 * Developer's Documentation
