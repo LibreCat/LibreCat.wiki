@@ -127,7 +127,7 @@ A basic setup of the ElasticSearch database can be created with the following co
 
 All web forms are generated from the configuration file catmandu.forms.yml using the 'generate_forms.pl' command:
 
-    $ carton exec bin/generate_forms.pl
+    $ carton exec bin/librecat generate forms
 
 ### Start LibreCat
 
