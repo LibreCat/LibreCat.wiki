@@ -3,7 +3,6 @@
 * **bin** - command line tools
  * *app.pl* - the start script for the LibreCat website
  * *authentication.pl* - a script to test the authentication mechanisms of LibreCat
- * *generate_forms.pl* - uses the *catmandu.forms.yml* configuration file to generate form in views/admin/forms and views/backend/forms
  * *librecat* - a command line tool to manage publications, users, file and more
 * **config** - LibreCat configuration files. All these files are read into memory and merged. The filenames are used to group related configuration options, but these option could be written in any [...].yml file.
 * **data** - default directory where uploads are stored (see: catmandu.files.yml for the configuration)
