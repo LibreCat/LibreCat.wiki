@@ -194,6 +194,6 @@ To create the HTML input for this field a generator template need to be created.
 
 These new field generators can be made active by generating all the forms and restarting the LibreCat application:
 
-    $ bin/generate_forms.pl
+    $ bin/librecat generate forms
 
 For a complete example, see the `devel/layers-example` directory in the LibreCat installation.
