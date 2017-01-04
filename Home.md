@@ -27,6 +27,9 @@
   * [[Roadmap]]
   * [[Testing]]
   * [[Workers]]
+* Editorial manual
+  * [[Manage user accounts]]
+  * [[Add publication]]
 * Events
   * [[20170124-Workshop-Göttingen]]
   * [[20160921-Workshop-Bielefeld]]
