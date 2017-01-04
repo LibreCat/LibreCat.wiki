@@ -11,6 +11,6 @@ To check if all the Perl dependencies are still up-to-date run the 'carton' comm
 
 There might be changes to the HTML forms. They can be recreated using the 'generate_forms.pl' command:
 
-    $ bin/generate_forms.pl
+    $ carton exec bin/librecat generate forms
 
 Check the 'catmandu.local.yml-example' file for any new configuration options that need to added your 'catmandu.local.yml' file.
