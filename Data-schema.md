@@ -9,7 +9,7 @@ Or to view the JSON schema of one entity:
     $ bin/librecat schemas get publication
 
 
-{*Generated on Mon Nov 14 15:26:54 2016 by 'bin/librecat schemas markdown'*}
+{*Generated on Thu Jan  5 09:43:52 2017 by 'bin/librecat schemas markdown'*}
 
 ## department
 
@@ -83,26 +83,9 @@ Or to view the JSON schema of one entity:
 | -author.full_name | string | Person full name |  |
 | -author.id | string or integer | Identifier of person |  |
 | -author.last_name | string | Person last name |  |
-| cc_license |  <ul type="square"><li>cc_0</li><li>cc_by</li><li>cc_by_sa</li></ul> | Files copyright |  |
+| cc_license | string | Files copyright |  |
 | ccs_class | array | Computing Classification System |  |
-| citation | object | Citation |  |
-| -citation.ama | string | Citation in AMA (American Medical Association) style |  |
-| -citation.apa | string | Citation in APA (American Psychological Association) style |  |
-| -citation.apa_indent | string | Citation in indented APA style |  |
-| -citation.aps | string | Citation in APA (American Psychological Society) style |  |
-| -citation.bio1 | string | ??? |  |
-| -citation.default | string | ??? |  |
-| -citation.dgps | string | Citation in DGPS (Deutsche Gesellschaft fur Psychologie) style |  |
-| -citation.ewi | string | ??? |  |
-| -citation.frontShortTitle | string | ??? |  |
-| -citation.frontiers | string | Citation in Frontiers journals style |  |
-| -citation.harvard1 | string | Citation in 'Harvard Reference format 1' style |  |
-| -citation.ieee | string | Citation in IEEE (Institute of Electrical and Electronics Engineers) style |  |
-| -citation.lncs | string | ??? |  |
-| -citation.mla | string | Citation in MLA (Modern Language Association) style |  |
-| -citation.pub | string | ??? |  |
-| -citation.sfb882 | string | ??? |  |
-| -citation.wels | string | ??? |  |
+| citation | object |  |  |
 | conference | object | Conference details |  |
 | -conference.end_date | string | Conference end date |  |
 | -conference.location | string | Conference location |  |
@@ -121,7 +104,6 @@ Or to view the JSON schema of one entity:
 | -department._id | string or integer | Department identifier | Y |
 | -department.tree | array | Hierarchical structure |  |
 | -tree._id | string or integer | Parent department |  |
-| document_type |  <ul type="square"><li>book</li><li>book_chapter</li><li>book_editor</li><li>conference</li><li>conference_abstract</li><li>conference_editor</li><li>dissertation</li><li>encyclopedia_article</li><li>journal_article</li><li>journal_editor</li><li>newspaper_article</li><li>patent</li><li>preprint</li><li>report</li><li>research_data</li><li>review</li><li>translation</li><li>translation_chapter</li><li>working_paper</li></ul> |  |  |
 | doi | string or integer | DOI |  |
 | edition | string or integer | Edition |  |
 | editor | array | Editor |  |
@@ -202,7 +184,7 @@ Or to view the JSON schema of one entity:
 | -research_group._id | string | Research group identifier | Y |
 | -research_group.name | string | Research group name |  |
 | series_title | string | Title of (book) series |  |
-| status |  <ul type="square"><li>new</li><li>submitted</li><li>public</li><li>returned</li><li>private</li></ul> | Record status | Y |
+| status |  <ul type="square"><li>new</li><li>submitted</li><li>public</li><li>returned</li><li>private</li><li>deleted</li></ul> | Record status | Y |
 | supervisor | array | Supervisor |  |
 | -supervisor.first_name | string | Person first name |  |
 | -supervisor.full_name | string | Person full name |  |
@@ -215,11 +197,12 @@ Or to view the JSON schema of one entity:
 | -translator.full_name | string | Person full name |  |
 | -translator.id | string or integer | Identifier of person |  |
 | -translator.last_name | string | Person last name |  |
-| type |  <ul type="square"><li>original</li><li>book</li><li>book_editor</li><li>book_chapter</li><li>review</li><li>conference_abstract</li><li>conference_editor</li><li>conference</li><li>dissertation</li><li>encyclopedia_article</li><li>journal_article</li><li>journal_editor</li><li>newspaper_article</li><li>patent</li><li>preprint</li><li>report</li><li>translation</li><li>translation_chapter</li><li>working_paper</li><li>research_data</li></ul> | Publication type | Y |
+| type |  <ul type="square"><li>book</li><li>book_editor</li><li>book_chapter</li><li>review</li><li>conference_abstract</li><li>conference_editor</li><li>conference</li><li>dissertation</li><li>encyclopedia_article</li><li>journal_article</li><li>journal_editor</li><li>newspaper_article</li><li>patent</li><li>preprint</li><li>report</li><li>translation</li><li>translation_chapter</li><li>working_paper</li><li>research_data</li></ul> | Publication type | Y |
 | ubi_funded | string or integer | Flag of APC co-financed by DFG |  |
 | urn | string or integer | Universal Resource Name |  |
+| user_id | string or integer | Id of the user that saved this version |  |
 | volume | string or integer | Volume |  |
-| year | string or integer | Publication year | Y |
+| year | string or integer | Publication year |  |
 
 ## research_group
 
