@@ -18,7 +18,7 @@ should be added to the `after_fixes`. In the example below the audit messages ar
 To have the generated audit messages stored an `audit` [[Worker | Workers]] should be up and running:
 
 ```(bash)
-$ bin/librecat worker audit start --workers 2 --supervise
+$ bin/librecat worker audit start --workers 1 --supervise
 ```
 
 The audit messages can be viewed with the `librecat audit` command:
