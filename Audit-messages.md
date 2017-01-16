@@ -21,26 +21,29 @@ To have the generated audit messages stored an `audit` [[Worker | Workers]] shou
 $ bin/librecat worker audit start --workers 2 --supervise
 ```
 
-The audit messages can be views with the `librecat audit` command:
+The audit messages can be viewed with the `librecat audit` command:
 
 ```(bash)
 $ bin/librecat audit list
-B2797B06-D288-11E6-86E0-BBC98EB987BC 2017-01-04T14:18:43Z 2737385  publishing a book_editor by 1234
-B46B601E-D288-11E6-86E0-BBC98EB987BC 2017-01-04T14:18:46Z 2737383  publishing a journal_article by 1234
-E049E97A-D289-11E6-86E0-BBC98EB987BC 2017-01-04T14:27:09Z 2737383  returning a journal_article by 1234
-E3957824-D289-11E6-86E0-BBC98EB987BC 2017-01-04T14:27:15Z 2737385  returning a book_editor by 1234
-E6260400-D284-11E6-86E0-BBC98EB987BC 2017-01-04T13:51:32Z <new>    creating a new report by 1234
-EA2EE94A-D284-11E6-86E0-BBC98EB987BC 2017-01-04T13:51:38Z <new>    creating a new research_data by 1234
-$ bin/librecat audit get E049E97A-D289-11E6-86E0-BBC98EB987BC
+047F96EA-DBFA-11E6-B2C2-A3D4590C0FAE 2017-01-16T14:42:34 2737400                              activated by einstein (1234)
+0ED1EBD4-DBFA-11E6-B2C2-A3D4590C0FAE 2017-01-16T14:42:51 2737400                              activated by einstein (1234)
+1BD4E534-DBFA-11E6-B2C2-A3D4590C0FAE 2017-01-16T14:43:13 2737398                              activated by einstein (1234)
+26FCB428-DBFA-11E6-B2C2-A3D4590C0FAE 2017-01-16T14:43:32 2737387                              activated by einstein (1234)
+$ bin/librecat audit get 1BD4E534-DBFA-11E6-B2C2-A3D4590C0FAE
 ---
-_id: E049E97A-D289-11E6-86E0-BBC98EB987BC
-action: get /return/2737383
+_id: 1BD4E534-DBFA-11E6-B2C2-A3D4590C0FAE
+action: after_fixes
 bag: publication
-date_created: 2017-01-04T14:27:09Z
-date_updated: 2017-01-04T14:27:09Z
-id: '2737383'
-message: returning a journal_article by 1234
-process: LibreCat::App::Catalogue::Route::publication
-time: 1483540029
+id: '2737398'
+message: activated by einstein (1234)
+process: hook(publication-return)
+time: '1484577793'
 ...
+```
+
+In the backend web interface the 'Audit' view can be activated by setting the `audit` parameter in the
+`catmandu.yml` configuration file:
+
+```(yaml)
+audit:1
 ```
