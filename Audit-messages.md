@@ -25,10 +25,10 @@ The audit messages can be viewed with the `librecat audit` command:
 
 ```(bash)
 $ bin/librecat audit list
-047F96EA-DBFA-11E6-B2C2-A3D4590C0FAE 2017-01-16T14:42:34 2737400                              activated by einstein (1234)
-0ED1EBD4-DBFA-11E6-B2C2-A3D4590C0FAE 2017-01-16T14:42:51 2737400                              activated by einstein (1234)
-1BD4E534-DBFA-11E6-B2C2-A3D4590C0FAE 2017-01-16T14:43:13 2737398                              activated by einstein (1234)
-26FCB428-DBFA-11E6-B2C2-A3D4590C0FAE 2017-01-16T14:43:32 2737387                              activated by einstein (1234)
+047F96EA-DBFA-11E6-B2C2-A3D4590C0FAE 2017-01-16T14:42:34 2737400 activated by einstein (1234)
+0ED1EBD4-DBFA-11E6-B2C2-A3D4590C0FAE 2017-01-16T14:42:51 2737400 activated by einstein (1234)
+1BD4E534-DBFA-11E6-B2C2-A3D4590C0FAE 2017-01-16T14:43:13 2737398 activated by einstein (1234)
+26FCB428-DBFA-11E6-B2C2-A3D4590C0FAE 2017-01-16T14:43:32 2737387 activated by einstein (1234)
 $ bin/librecat audit get 1BD4E534-DBFA-11E6-B2C2-A3D4590C0FAE
 ---
 _id: 1BD4E534-DBFA-11E6-B2C2-A3D4590C0FAE
