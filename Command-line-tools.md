@@ -252,7 +252,7 @@ librecat user valid <FILE>
 
 Starts worker(s).
 ```
-librecat worke <worker> start
+librecat worker <worker> start
 ```
 
 Stops worker(s).
