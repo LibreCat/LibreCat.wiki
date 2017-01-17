@@ -298,6 +298,12 @@ Options:
 * `--workers INT` sets the number of workers
 * `--supervise`
 
+### queue: view the job queue status
+
+Show the job queue status
+```
+librecat queue
+```
 ## generate: create HTML forms
 
 Generate forms is the command to build all the HTML forms from field templates. Using all definitions in the configuration file `config/forms.yml` the templates in:
