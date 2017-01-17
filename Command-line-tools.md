@@ -20,7 +20,7 @@ The `librecat` command take place in `bin/librecat` file. You can add this file 
 
 ### audit: manage audit messages
 
-See [[Audit]] for more information on activation of audit messages
+See [[Audit | Audit-messages]] for more information on activation of audit messages
 
 Lists all audit records. Optional provide a record id
 ```
