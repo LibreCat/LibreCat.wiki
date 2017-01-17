@@ -107,6 +107,21 @@ Retrieves a publication record in YAML format by its identifier.
 librecat publication get <id>
 ```
 
+Retrieves a historical publication record in YAML format by its identifier and version number 
+```
+librecat publication get --version <version> <id>
+```
+
+Retrieves a the previous version of publication record in YAML format by its identifier
+```
+librecat publication get --previous-version <id>
+```
+
+Retrieves all versions of publication record in YAML format by its identifier
+```
+librecat publication get --history <id>
+```
+
 Adds new publication record(s) from a YAML file. This command apply validation as well (while similar Catmandu command `export` does not).
 ```
 librecat publication add <FILE>
