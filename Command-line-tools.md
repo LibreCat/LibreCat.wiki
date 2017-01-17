@@ -1,7 +1,7 @@
 There are two command line toolset for LibreCat:
 
+* LibreCat own command line tools
 * Catmandu
-* LibreCat's own command line tool
 
 ## Catmandu
 You can find more information about Catmandu's commands in the following places:
@@ -10,6 +10,20 @@ You can find more information about Catmandu's commands in the following places:
 * [Command line client Cheat Sheet](http://librecat.org/Catmandu/#command-line-client-cheat-sheet)
 * [Introduction at Catmandu blog](https://librecatproject.wordpress.com/2014/12/01/day-1-getting-catmandu/)
 * [Data Munging Tools in Preparation for RDF: Catmandu and LODRefine](http://journal.code4lib.org/articles/11013) by Christina Harlow at The Code4Lib Journal Issue 30, 2015-10-15
+
+All Catmandu commands are available as LibreCat commands. E.g.
+
+``` 
+catmandu convert YAML to JSON < data.yml
+```
+
+Is the same as 
+
+```
+librecat convert YAML to JSON < data.yml
+```
+
+**It is adviced to use the `librecat` version of all commands**. LibreCat [[Configuration]] and [[Layers]] are automatically available using the `librecat` version of all Catmandu commands.
 
 ## LibreCat
 The `librecat` command take place in `bin/librecat` file. You can add this file to your path, or specify a path such as `bin/librecat ...`.  
