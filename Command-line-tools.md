@@ -18,6 +18,20 @@ The `librecat` command take place in `bin/librecat` file. You can add this file 
     $ bin/librecat
     $ bin/librecat help
 
+### audit: manage audit messages
+
+See [[Audit]] for more information on activation of audit messages
+
+Lists all audit records. Optional provide a record id
+```
+librecat audit list [<record-id>]
+```
+
+Get the details for one audit record.
+```
+librecat audit get <audit-id>
+```
+
 ### department: manage librecat departments
 
 Lists all department records. Optional provide a CQL query
