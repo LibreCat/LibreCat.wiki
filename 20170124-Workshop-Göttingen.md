@@ -24,7 +24,7 @@ Confirmations @ 20161208
 
 24.1. Tuesday: 
 * start at 9am with a coffee (we will pick up at the lobby of the library)
-* 9:30 working groups
+* 9.30am working groups
 * 1pm to 6pm "main meeting" (conference room 3.03)
 * 7pm Dinner at "Lokal Neun" (https://goo.gl/maps/Jsd1BGR8EDU2)
 
