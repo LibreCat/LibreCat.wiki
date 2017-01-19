@@ -1,6 +1,39 @@
+# Participants
+Confirmations @ 20161208
+* Uni Bielefeld
+ * Vitali Peil
+* Uni Gent
+ * Patrick Hochstenbach
+* Uni Göttingen
+ * Daniel Beucke
+ * Péter Kiraly
+ * Christian Mahnke
+ * Arash Samadi
+ * Nils Windisch
+
 # Preliminary agenda
 * current issues, problems, questions
 * adjust roadmap for next version 
 * “from layer to core” – local implementations for next core version
 * templating system
 * (more topics will be suggested by the participants)
+
+# Timetable:
+23.1. Monday:
+* 19:00 Dinner at "Apex" (https://goo.gl/maps/p1UtDrgr1WH2)
+
+24.1. Tuesday: 
+* start at 9 o'clock with a coffee (we will pick up at the lobby of the library)
+* 9:30 working groups
+* 13:00 to 18:00 "main meeting" (conference room 3.03)
+* 19:00 Dinner at "Lokal Neun" (https://goo.gl/maps/Jsd1BGR8EDU2)
+
+
+# Location:
+Göttingen State and University Library (central building) Platz der Göttinger Sieben 1
+
+37073 Göttingen
+
+Room: conference room 3.03
+
+
