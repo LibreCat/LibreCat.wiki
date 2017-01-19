@@ -20,13 +20,16 @@ Confirmations @ 20161208
 
 # Timetable:
 23.1. Monday:
-* 19:00 Dinner at "Apex" (https://goo.gl/maps/p1UtDrgr1WH2)
+* 7pm Dinner at "Apex" (https://goo.gl/maps/p1UtDrgr1WH2)
 
 24.1. Tuesday: 
-* start at 9 o'clock with a coffee (we will pick up at the lobby of the library)
+* start at 9am with a coffee (we will pick up at the lobby of the library)
 * 9:30 working groups
-* 13:00 to 18:00 "main meeting" (conference room 3.03)
-* 19:00 Dinner at "Lokal Neun" (https://goo.gl/maps/Jsd1BGR8EDU2)
+* 1pm to 6pm "main meeting" (conference room 3.03)
+* 7pm Dinner at "Lokal Neun" (https://goo.gl/maps/Jsd1BGR8EDU2)
+
+25.1. Wednesday:
+* 9am - 3pm (conference room 3.03)
 
 
 # Location:
