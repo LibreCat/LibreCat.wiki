@@ -11,7 +11,7 @@ Confirmations @ 20161208
  * Arash Samadi
  * Nils Windisch
 
-# Preliminary agenda
+# Preliminary topics for the meeting
 * current issues, problems, questions
 * adjust roadmap for next version 
 * “from layer to core” – local implementations for next core version
