@@ -19,6 +19,7 @@ Confirmations @ 20161208
 * policies for coding
 * documentation of API
 * tool for testing and validation
+* editorial manual
 * (more topics will be suggested by the participants)
 
 # Timetable:
