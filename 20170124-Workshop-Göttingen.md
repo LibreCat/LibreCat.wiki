@@ -16,6 +16,8 @@ Confirmations @ 20161208
 * adjust roadmap for next version 
 * “from layer to core” – local implementations for next core version
 * templating system
+* policies for coding
+* documentation of API
 * (more topics will be suggested by the participants)
 
 # Timetable:
