@@ -91,14 +91,14 @@ of the record thumbnail will be triggered by this command.
 
 To get a CSV file for all records with file uploads use the 'publication files' command without a file argument:
 
-    $ bin/librecat publication file
+    $ bin/librecat publication files
     id       	access_level        	relation            	embargo        	file_name
     000000002  	open_access         	main_file           	NA             	183589768.pdf
     000000002  	open_access         	main_file           	NA             	cpanfile
 
 To see the CSV listing for a single publication use the 'publication files' command with a record identifier:
 
-    $ bin/librecat publication file 000000002
+    $ bin/librecat publication files 000000002
     id       	access_level        	relation            	embargo        	file_name
     000000002  	open_access         	main_file           	NA             	183589768.pdf
     000000002  	open_access         	main_file           	NA             	cpanfile
