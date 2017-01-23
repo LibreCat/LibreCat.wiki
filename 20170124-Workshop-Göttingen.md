@@ -23,7 +23,7 @@ Confirmations @ 20161208
 
 # Timetable:
 23.1. Monday:
-* 7pm Dinner at "Apex" (https://goo.gl/maps/p1UtDrgr1WH2)
+* 6pm Dinner at "Apex" (https://goo.gl/maps/p1UtDrgr1WH2)
 
 24.1. Tuesday: 
 * start at 9am with a coffee (we will pick up at the lobby of the library)
