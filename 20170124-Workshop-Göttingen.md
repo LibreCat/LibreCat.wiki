@@ -19,7 +19,7 @@ Confirmations
 * “from layer to core” – local implementations for next core version
 * templating system
 * policies for coding
-* documentation of API
+* documentation of API (see a [Java example](https://vaadin.com/blog/-/blogs/host-your-javadoc-s-online-in-github))
 * tool for testing and validation
 * editorial manual
 * (more topics will be suggested by the participants)
