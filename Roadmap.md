@@ -9,7 +9,7 @@
 ## Metadata Store
 
 - [ ] abstraction layer needed?
-- [ ] separate storing and indexing
+- [x] separate storing and indexing
 
 ## FileStore
 
