@@ -24,6 +24,10 @@ Confirmations
 * editorial manual
 * (more topics will be suggested by the participants)
 
+# Demo
+
+* Patches https://github.com/subugoe/pubdev_docker/wiki/Development#patch-workflow-for-keeping-the-layer-thin-proposal
+
 # Timetable:
 23.1. Monday:
 * 6pm Dinner at "Apex" (https://goo.gl/maps/p1UtDrgr1WH2)
