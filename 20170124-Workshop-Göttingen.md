@@ -30,6 +30,7 @@ Confirmations
 * Configuration files validation. Demo of using YAML, JSON, Perl as configuration file option
 * Reevaluate Gearman to have less dependencies for the system?
 * Provide an example how to automatic upload user data from LDAP into LibreCat.
+* Need script to automatically translate POD in Perl pm to Wiki pages.
 
 # Timetable:
 23.1. Monday:
