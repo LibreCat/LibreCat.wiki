@@ -68,5 +68,6 @@ super_admin: 1
 For testing purposes you can also pass the parameters on the command line, for a test against a directory sever this would be:
 ```(bash)
 $ bin/authentication_admin.pl --package=LibreCat::Auth::LDAP --param host=ldaps://ldaps.ugent.be --param password='********'  --param search_filter='(uid=%s)' --param search_base='dc=ugent, dc=be' --param search_attr=dn --param base='********' --param auth_base=ugentID=%s,ou=people,dc=UGent,dc=be -p einstein
-
 ```
+=== Nested directories ===
+In a deeply nested tree (for example) the examples above won't work, since you can't use `auth_base` in a form like `ugentID=%s,ou=people,dc=UGent,dc=be`since you can't be sure at which level you have to put the user name into. To solve this problem you can search for the attribute which contains the `dn` by specifyngt the `search_attr` to be `entryDn`. Then it should be sufficient to set `auth_base` to `%s`.  Don't get fooled by the [http://search.cpan.org/~gbarr/perl-ldap/lib/Net/LDAP/FAQ.pod#Where_is_an_entry's_name_held? documentation] of the Perl LDAP module, you can get the DN of en entry by asking for the `entryDn` attribute.
