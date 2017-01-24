@@ -21,6 +21,7 @@
   * [[Audit messages]]
 * [[Deployment]]
 * [[Upgrade]]
+* [[Cookbook]]
 * Developer's Documentation
   * [[Communication]]
   * [[Contributing]]
