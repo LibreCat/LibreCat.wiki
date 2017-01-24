@@ -6,7 +6,7 @@ Confirmations @ 20161208
  * Patrick Hochstenbach
 * Uni Göttingen
  * Daniel Beucke
- * Péter Kiraly
+ * Péter Király
  * Christian Mahnke
  * Arash Samadi
  * Nils Windisch
