@@ -1,5 +1,5 @@
 # Participants
-Confirmations @ 20161208
+Confirmations
 * Uni Bielefeld
  * Vitali Peil
 * Uni Gent
@@ -10,6 +10,8 @@ Confirmations @ 20161208
  * Christian Mahnke
  * Arash Samadi
  * Nils Windisch
+* Verbundzentrale des GBV
+ * Jakob Voß
 
 # Preliminary topics for the meeting
 * current issues, problems, questions
