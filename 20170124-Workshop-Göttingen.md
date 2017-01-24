@@ -26,7 +26,7 @@ Confirmations
 
 # Demo
 
-* Patches https://github.com/subugoe/pubdev_docker/wiki/Development#patch-workflow-for-keeping-the-layer-thin-proposal
+* Patch development workflow https://github.com/subugoe/pubdev_docker/wiki/Development#patch-workflow-for-keeping-the-layer-thin-proposal
 
 # Timetable:
 23.1. Monday:
