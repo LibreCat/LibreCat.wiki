@@ -27,6 +27,7 @@ Confirmations
 # Demo
 
 * Patch development workflow https://github.com/subugoe/pubdev_docker/wiki/Development#patch-workflow-for-keeping-the-layer-thin-proposal
+* Configuration files validation. Demo of using YAML, JSON, Perl as configuration file option
 
 # Timetable:
 23.1. Monday:
