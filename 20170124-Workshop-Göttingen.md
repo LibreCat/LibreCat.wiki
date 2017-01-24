@@ -24,11 +24,12 @@ Confirmations
 * editorial manual
 * (more topics will be suggested by the participants)
 
-# Demo
+# Topic Details
 
 * Patch development workflow https://github.com/subugoe/pubdev_docker/wiki/Development#patch-workflow-for-keeping-the-layer-thin-proposal
 * Configuration files validation. Demo of using YAML, JSON, Perl as configuration file option
 * Reevaluate Gearman to have less dependencies for the system?
+* Provide an example how to automatic upload user data from LDAP into LibreCat.
 
 # Timetable:
 23.1. Monday:
