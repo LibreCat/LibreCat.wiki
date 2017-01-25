@@ -9,10 +9,14 @@
 ## Documentation
 - [ ] how to add icons (svg way)
 - [ ] cookbook
+  - [ ] How to use `xargs`with LibreCat
 - [ ] editorial manual (for admin and user)
 - [ ] automatically inline documentation from Perl scripts
 - [ ] how to lint Sass in Atom
 - [ ] example snippets for fields (checkbox, ...)
+- [ ] generation of IDs
+- [ ] Perl ENV (might be part of the cookbook)
+- [ ] Validation using JSON Schema
 
 ## Linting
 - [ ] linting (JS, CSS, HTML, tt, Perl)
