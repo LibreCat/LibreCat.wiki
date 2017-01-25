@@ -75,5 +75,5 @@ In a deeply nested tree (for example) the examples above won't work, since you c
 === Using Catmandu to export users from a directory server ===
 During the initial setup of LibreCat one might want to build up on top of a existing user base held in a directory server. One can either us a quite long and complicated call on the command line or use Catmandu with a configuration file. You might need to ajust your search filter, since this example will fetch only entries with a given ´objectClass`. One could also specify `--search_filter` to export only selected users.
 ```
-convert LDAP --host ldaps://ldap.gwdg.de --password ******** --search_filter \(objectClass=iNetOrgPerson\) --search_base dc=ugent, dc=be --base ********  to YAML > users.xml
+catmandu convert LDAP --host ldaps://ldap.gwdg.de --password ******** --search_filter \(objectClass=iNetOrgPerson\) --search_base dc=ugent, dc=be --base ********  to YAML > users.xml
 ```
