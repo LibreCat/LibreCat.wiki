@@ -37,6 +37,7 @@
 - [ ] using more gearman for heavy computing tasks like indexing or file handling
 - [ ] move record validation from browser to server
 - [ ] memento integration
+- [ ] check if ´gearman´ is needed for a development environment
 
-
-
+## Infrastructure
+- [ ] use ´gearman´more to decouple indexing etc. from the frontend processes
