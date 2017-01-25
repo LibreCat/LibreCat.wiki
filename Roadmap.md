@@ -46,3 +46,6 @@
 
 ## Blocker
 - [ ] make sure that tinkering with hidden `<input>`'s in the forms don't harm your data
+
+## Other
+- [ ] check if ´bin/authentication_admin.pl´ uses the layer or just integrate the functionality in ´bin/librecat´
