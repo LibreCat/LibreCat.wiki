@@ -17,6 +17,7 @@
 - [ ] generation of IDs
 - [ ] Perl ENV (might be part of the cookbook)
 - [ ] Validation using JSON Schema
+- [ ] Validation in the frontend
 
 ## Linting
 - [ ] linting (JS, CSS, HTML, tt, Perl)
@@ -41,3 +42,6 @@
 
 ## Infrastructure
 - [ ] use ´gearman´more to decouple indexing etc. from the frontend processes
+
+## Blocker
+- [ ] make sure that tinkering with hidden `<input>`'s in the forms don't harm your data
