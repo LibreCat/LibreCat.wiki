@@ -30,42 +30,7 @@
 - [ ] improvements on accessibility
 - [ ] improvements on usability
 - [ ] improvements on the multi language handling
+- [ ] 
 
 
 
-
-
-
-
-
-
-
-# OLD Delete
-
-## Feature layering
-- [x] abstraction where layout files are stored, how they can override/add-to existing templates
-- [ ] abstraction of optional features
-
-## Metadata Store
-
-- [ ] abstraction layer needed?
-- [x] separate storing and indexing
-
-## FileStore
-
-- [x] abstraction layer
-- [x] filestores
-  - [x] Simple
-  - [x] BagIt
-  - [x] FedoraCommons 
-- [ ] interaction with GUI
-
-## Job server & job queue
-
-- [x] using Gearman
-- [x] jobs
-  - [x] uploader
-  - [x] image resizer
-  - [x] indexer
-  - [ ] logger
-  - [x] mailer
