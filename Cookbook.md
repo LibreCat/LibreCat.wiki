@@ -9,4 +9,4 @@
 perl -MCatmandu::CLI -e "Catmandu::CLI->run()"
 ```
 
-After this you can pass arguments.
+After this you can pass arguments. If you use long arguments (like `--host`) make sure you have an space ` ` between the argument name ant it's contents, not a equal sign `=`.
