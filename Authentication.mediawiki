@@ -71,3 +71,9 @@ $ bin/authentication_admin.pl --package=LibreCat::Auth::LDAP --param host=ldaps:
 ```
 === Nested directories ===
 In a deeply nested tree (for example) the examples above won't work, since you can't use `auth_base` in a form like `ugentID=%s,ou=people,dc=UGent,dc=be`since you can't be sure at which level you have to put the user name into. To solve this problem you can search for the attribute which contains the `dn` by specifyngt the `search_attr` to be `entryDn`. Then it should be sufficient to set `auth_base` to `%s`.  Don't get fooled by the [http://search.cpan.org/~gbarr/perl-ldap/lib/Net/LDAP/FAQ.pod#Where_is_an_entry's_name_held? documentation] of the Perl LDAP module, you can get the DN of en entry by asking for the `entryDn` attribute.
+
+=== Using Catmandu to export users from a directory server ===
+During the initial setup of LibreCat one might want to build up on top of a existing user base held in a directory server. One can either us a quite long and complicated call on the command line or use Catmandu with a configuration file. You might need to ajust your search filter, since this example will fetch only entries with a given ´objectClass`. One could also specify `--search_filter` to export only selected users.
+```
+convert LDAP --host ldaps://ldap.gwdg.de --password ******** --search_filter \(objectClass=iNetOrgPerson\) --search_base dc=ugent, dc=be --base ********  to YAML > users.xml
+```
