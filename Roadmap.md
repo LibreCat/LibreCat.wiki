@@ -7,7 +7,7 @@
 - [ ] more frequently patch release
 
 ## Documentation
-- [ ] how to add icons
+- [ ] how to add icons (svg way)
 - [ ] cookbook
 - [ ] editorial manual (for admin and user)
 - [ ] automatically inline documentation from Perl scripts
