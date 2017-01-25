@@ -31,6 +31,7 @@ Confirmations
 * Reevaluate Gearman to have less dependencies for the system?
 * Provide an example how to automatic upload user data from LDAP into LibreCat.
 * Need script to automatically translate POD in Perl pm to Wiki pages.
+* Next meeting in May in Lund or Ghent?
 
 # Timetable:
 23.1. Monday:
