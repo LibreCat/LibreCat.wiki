@@ -30,7 +30,9 @@
 - [ ] improvements on accessibility
 - [ ] improvements on usability
 - [ ] improvements on the multi language handling
-- [ ] 
+- [ ] using more gearman for heavy computing tasks like indexing or file handling
+- [ ] move record validation from browser to server
+- [ ] memento integration
 
 
 
