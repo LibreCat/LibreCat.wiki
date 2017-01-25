@@ -44,7 +44,9 @@ Confirmations
 
 25.1. Wednesday:
 * 9am - 3pm (conference room 3.03)
-
+  * Roadmap
+  * LDAP
+  * Patch Workflow
 
 # Location:
 Göttingen State and University Library (central building) Platz der Göttinger Sieben 1
