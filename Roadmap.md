@@ -3,33 +3,33 @@
 (should be sorted by priority)
 
 ## Version
-- [ ] new major release 
-- [ ] more frequently patch release
+- [ ] new major release - Nora
+- [ ] more frequently patch release
 
 ## Documentation
-- [ ] how to add icons (svg way)
-- [ ] cookbook
-- [ ] editorial manual (for admin and user)
-- [ ] automatically inline documentation from Perl scripts
-- [ ] how to lint Sass in Atom
-- [ ] example snippets for fields (checkbox, ...)
+- [ ] how to add icons (svg way)
+- [ ] cookbook
+- [ ] editorial manual (for admin and user)
+- [ ] automatically inline documentation from Perl scripts
+- [ ] how to lint Sass in Atom
+- [ ] example snippets for fields (checkbox, ...)
 
 ## Linting
-- [ ] linting (JS, CSS, HTML, tt, Perl)
-  - [ ] integrate Code Climate
+- [ ] linting (JS, CSS, HTML, tt, Perl)
+  - [ ] integrate Code Climate
 
 ## Tests
-- [ ] testing (Perl, JS)
-- [ ] testing GUI (Selenium?)
+- [ ] testing (Perl, JS)
+- [ ] testing GUI (Selenium?)
 
 ## Nice-to-have
 - [ ] roles 
-- [ ] refactoring storage metadata
-- [ ] ORCID integration
-- [ ] clone a record
-- [ ] improvements on accessibility
-- [ ] improvements on usability
-- [ ] improvements on the multi language handling
+- [ ] refactoring storage metadata
+- [ ] ORCID integration
+- [ ] clone a record
+- [ ] improvements on accessibility
+- [ ] improvements on usability
+- [ ] improvements on the multi language handling
 
 
 
