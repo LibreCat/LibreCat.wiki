@@ -172,7 +172,7 @@ retain(r)
 move_field(r,'.')
 ```
 
-This Fix can be executed like:
+This Fix can be executed as:
 
 ```(bash)
 $ bin/librecat convert YAML to YAML --fix /tmp/ldap.fix < /tmp/ldap.yml > /tmp/ldap_users.yml
