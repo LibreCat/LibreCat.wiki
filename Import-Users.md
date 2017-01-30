@@ -92,16 +92,26 @@ It is very much advised to delete this account and create your own `super_admin`
 
 ### Initial import & updates
 
-To keep the LibreCat author database up to date, at regular intervals user accounts from the LDAP database need to be imported. The `librecat convert` command can be used to retrieve a list of all user accounts in your organisation. E.g
+To keep the LibreCat author database up to date, at regular intervals user accounts from the LDAP database need to be imported. The `librecat convert` command can be used to retrieve a YAML dump of all user accounts in your organisation. E.g
 
 ```(bash)
 $ bin/librecat convert LDAP \
            --host "ldaps://ldaps.ugent.be:636" 
            --search_base "ou=people,dc=ugent,dc=be"
            --search_filter "(objectclass=ugentEmployee)"
-           to YAML > users.yml
+           to YAML > /tmp/users.yml
 ```
 
-The command above will create a YAML output of all researchers in your organisation. Contact your local IT department to 
-get the correct parameters and authorization for downloading a complete user database. The `user.yml` file contains too much data and doesn't have the correct fields to be imported into the LibreCat database. Use tools such as Catmandu , Python or Perl to transform the LDAP output in the YAML format used in the author record examples above.
+Contact your local IT department to get the correct parameters and authorization for downloading a complete user database. The `user.yml` file contains too much data and doesn't have the correct fields to be imported into the LibreCat database. 
+Also, to update the user database, new users should be added and existing users need to be updated. For this you need to merge the existing data with the processed LDAP records. Use the 'bin/librecat user export' command to get a YAML file of all users registered in the LibreCat database:
+
+```(bash)
+$ bin/librecat user export > /tmp/all_users.yml
+```
+
+Use tools such as Catmandu , Python or Perl to transform the LDAP output in the YAML format used in the author record examples above and the merge the new records with the old `all_users.yml` database. An updated YAML file can be imported again with the `bin/librecat user add` command:
+
+```(bash)
+$ bin/librecat user add /tmp/all_users.yml
+```
 
