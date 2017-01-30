@@ -67,4 +67,25 @@ $ bin/librecat user add /tmp/users.yml
 ```
 
 When no `_id` field is present in the YAML file it will be generated and a new user record will be added. When a '_id'
-field is present, then the any existing records with that id in the database will be overwritten.
+field is present, then the existing records with that id will be overwritten.
+
+### Configuration file
+
+When installing LibreCat a hard coded superuser account `einstein` is available. The configuration for this account is 
+available in the `config/catmandu.local.yml` file. To add or change hardcoded users the `store` configuration for `builtin_users` needs to be edited:
+
+```(yaml)
+store:
+  builtin_users:
+    package: Hash
+    options:
+      init_data:
+        # stored password authentication
+        - _id: 1234
+          login: einstein
+          password: '$2a$08$p1zhJInkNqy9nvMFsEPde./hU4ERNQuX2UQUjZA/ddrp1uUXikn/6'
+          super_admin: 1
+          account_status: active
+```
+
+It is very much advised to delete this account and create your own `super_admin` (Library Admin) account via the LibreCat web admin menu.
