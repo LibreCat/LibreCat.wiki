@@ -125,7 +125,7 @@ bin/librecat convert -v LDAP \
      --base "ugentID=XXXXXXX,XXXXX,dc=ugent,dc=be" \
      --password "XXXXXXXXXXXXXXXXXXXXXXXXX" \
      --search_base "ou=people,dc=ugent,dc=be" \
-     --search_filter "(|(objectclass=ugentEmployee)(objectclass=uzEmployee)(objectclass=ugentFormerEmployee)(objectclass=ugentSenior)(objectclass=ugentStudent))" \
+     --search_filter "(|(objectclass=ugentEmployee)(objectclass=uzEmployee) ..... )" \
      to YAML > /tmp/ldap.yml
 ```
 
