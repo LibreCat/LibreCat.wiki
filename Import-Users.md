@@ -89,3 +89,15 @@ store:
 ```
 
 It is very much advised to delete this account and create your own `super_admin` (Library Admin) account via the LibreCat web admin menu.
+
+### Initial import & updates
+
+To keep the LibreCat author database up to date, at regular intervals user accounts from the LDAP database need to be imported. The `librecat convert` command can be used to retrieve a list of all user accounts in your organisation:
+
+```(bash)
+$ bin/librecat convert LDAP \
+           --host "ldaps://ldaps.ugent.be:636" 
+           --search_base "ou=people,dc=ugent,dc=be"
+           --search_filter "(objectclass=ugentEmployee)"
+           to YAML > users.yml
+```
