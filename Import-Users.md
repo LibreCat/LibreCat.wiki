@@ -48,7 +48,7 @@ style: apa
 ...
 ```
 
-The following fields need to be provided:
+At least following fields need to be provided (see [[Data schema]] for a complete list):
 
 * **account_status** : `active` | `inactive`
 * **account_type** : `local` | `external`
@@ -59,3 +59,12 @@ The following fields need to be provided:
 * **login** : the (LDAP) login name of this user
 * **password** : the bcrypt encoded password of the user (use the command line tool bmkpasswd to generate them) [only for external users]
 * **style**: the preferred citation style for this user (if available)
+
+A YAML file with one or more of the user records above can be imported into the LibreCat user database with the command:
+
+```(bash)
+$ bin/librecat user add /tmp/users.yml
+```
+
+When no `_id` field is present in the YAML file it will be generated and a new user record will be added. When a '_id'
+field is present, then the any existing records with that id in the database will be overwritten.
