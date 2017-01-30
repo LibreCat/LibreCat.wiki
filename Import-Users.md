@@ -109,7 +109,7 @@ Also, to update the user database, new users should be added and existing users 
 $ bin/librecat user export > /tmp/all_users.yml
 ```
 
-Use tools such as Catmandu , Python or Perl to transform the LDAP output in the YAML format used in the author record examples above and the merge the new records with the old `all_users.yml` database. An updated YAML file can be imported again with the `bin/librecat user add` command:
+Use tools such as Catmandu, Python or Perl to transform the LDAP output in the YAML format used in the author record examples above and the merge the new records with the old `all_users.yml` database. An updated YAML file can be imported again with the `bin/librecat user add` command:
 
 ```(bash)
 $ bin/librecat user add /tmp/all_users.yml
