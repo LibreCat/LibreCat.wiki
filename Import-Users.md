@@ -115,3 +115,93 @@ Use tools such as Catmandu, Python or Perl to transform the LDAP output in the Y
 $ bin/librecat user add /tmp/all_users.yml
 ```
 
+### Example user update workflow
+
+As an example an export from the UGent LDAP database can be created with the following command (some security information has been omitted):
+
+```(bash)
+bin/librecat convert -v LDAP \
+     --host "ldaps://ldaps.ugent.be:636" \
+     --base "ugentID=XXXXXXX,XXXXX,dc=ugent,dc=be" \
+     --password "XXXXXXXXXXXXXXXXXXXXXXXXX" \
+     --search_base "ou=people,dc=ugent,dc=be" \
+     --search_filter "(|(objectclass=ugentEmployee)(objectclass=uzEmployee)(objectclass=ugentFormerEmployee)(objectclass=ugentSenior)(objectclass=ugentStudent))" \
+     to YAML > /tmp/ldap.yml
+```
+
+The backslash (\) at the end of each line is used to increase the readability of this command. We authenticate against
+as special base with a password to get more LDAP permissions to download data. Then, against the 'ou=people,dc=ugent,dc=be' all records are requested that are about researchers. This 'search_filter' is a big Boolean OR statement saying: "give me 
+ugentEmployee OR uzEmployee OR ...etc". The output is written as YAML to the file `/tmp/ldap.yml`.
+
+This `/tmp/ldap.yml` isn't in the correct format to be uploaded to the LibreCat author database. To fix this a Catmandu Fix script `/tmp/ldap.fix' need to be created like:
+
+```
+# Account Status
+add_field(r.account_status,'active')
+
+# Account Type
+add_field(r.account_type,'local')
+
+# Edit Mode
+add_field(r.edit_mode,'normal')
+
+# Citation style
+add_field(r.style,'apa')
+
+# First Name
+move_field(givenName.0,r.first_name)
+
+# Last Name
+move_field(sn.0,r.last_name)
+
+# Full Name
+copy_field(r.last_name,r.full_name.$append)
+copy_field(r.first_name,r.full_name.$append)
+join_field(r.full_name,", ")
+
+# Login
+move_field(uid.0,r.login)
+
+# Id
+move_field(ugentBarcode.0,r._id)
+
+# Keep only the fields we processed
+retain(r)
+
+# Move everything to the root
+move_field(r,'.')
+```
+
+This Fix can be executed like:
+
+```(bash)
+$ bin/librecat convert YAML to YAML --fix /tmp/ldap.fix < /tmp/ldap.yml > /tmp/ldap_users.yml
+```
+
+The `/tmp/ldap_users.yml` could be immediately imported into LibreCat using the 'bin/librecat user add' command. But, 
+first we are going to inactivate all users not in the `/tmp/ldap_users.yml` file. To do this you need the
+following steps. 
+
+First, export all current users:
+
+```(bash)
+$ bin/librecat user export > /tmp/current.yml
+```
+
+Set the `account_status` field to inactive:
+
+```(bash)
+$ bin/librecat convert YAML to YAML --fix 'set_field(account_status,inactive)' < /tmp/current.yml > /tmp/current.yml.fixed
+```
+
+The upload the inactivated users:
+
+```(bash)
+$ bin/librecat add /tmp/current.yml.fixed
+```
+
+Not you can add the processed LDAP file with all active users:
+
+```(bash)
+$ bin/librecat add /tmp/ldap_users.yml
+```
