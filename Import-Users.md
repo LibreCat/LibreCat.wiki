@@ -92,7 +92,7 @@ It is very much advised to delete this account and create your own `super_admin`
 
 ### Initial import & updates
 
-To keep the LibreCat author database up to date, at regular intervals user accounts from the LDAP database need to be imported. The `librecat convert` command can be used to retrieve a list of all user accounts in your organisation:
+To keep the LibreCat author database up to date, at regular intervals user accounts from the LDAP database need to be imported. The `librecat convert` command can be used to retrieve a list of all user accounts in your organisation. E.g
 
 ```(bash)
 $ bin/librecat convert LDAP \
@@ -101,3 +101,7 @@ $ bin/librecat convert LDAP \
            --search_filter "(objectclass=ugentEmployee)"
            to YAML > users.yml
 ```
+
+The command above will create a YAML output of all researchers in your organisation. Contact your local IT department to 
+get the correct parameters and authorization for downloading a complete user database. The `user.yml` file contains too much data and doesn't have the correct fields to be imported into the LibreCat database. Use tools such as Catmandu , Python or Perl to transform the LDAP output in the YAML format used in the author record examples above.
+
