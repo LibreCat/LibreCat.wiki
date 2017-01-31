@@ -9,7 +9,7 @@ should be added to the `after_fixes`. In the example below the audit messages ar
       - audit_message
 
   # Code that runs when editing a new publication
-  publication-edit:
+  publication-update:
    before_fixes: []
    after_fixes: 
       - audit_message
