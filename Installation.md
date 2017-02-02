@@ -99,6 +99,8 @@ In the 'librecat' directory the 'carton' command can now be executed to download
     $ ls -ld cpanfile
     $ carton
 
+### Bash Profile
+
 Add your '.bash_profile' and add the following lines to be able to execute the LibreCat command line tools:
 
     $ vi ~/.bash_profile
