@@ -51,8 +51,8 @@ tree:
 
 A `tree` node defined a department tree with one ore more department identifiers. Each department identifier should have a `name` and `display` field and optionally an sub-`tree`.
 
-The YAML format above can be imported into the LibreCat database using this command:
+The YAML format above can be imported into the LibreCat database using the `tree` command:
 
 ```(bash)
-$ bin/librecat department add /tmp/tree.yml
+$ bin/librecat department tree /tmp/tree.yml
 ```
