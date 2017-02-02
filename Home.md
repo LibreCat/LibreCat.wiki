@@ -3,7 +3,7 @@
 * [[Installation]]
 * [[Architecture]]
 * [[Configuration]]
-* [[Import]]
+* Import
   * [[Import Data]]
     * [[Data schema]]
     * [[MathJax]]
