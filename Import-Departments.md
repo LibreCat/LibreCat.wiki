@@ -1,3 +1,4 @@
+## YAML Import
 Departments in LibreCat are organized as a tree in de database. To import departments via the command line one needs
 to create YAML records which contain the following fields:
 
@@ -27,7 +28,8 @@ can be imported into LibreCat with the command:
 $ bin/librecat department add /tmp/department.yml
 ```
 
-And alternative method is to to create the directory tree by hand using a special tree YAML file which looks like this:
+## Tree import
+An alternative method is to to create the directory tree by hand using a special tree YAML file which looks like this:
 
 ```(YAML)
 # Tree.yml
