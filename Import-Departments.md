@@ -1,0 +1,58 @@
+Departments in LibreCat are organized as a tree in de database. To import departments via the command line one needs
+to create YAML records which contain the following fields:
+
+* *_id* : the identifier of the department
+* *name* : a short name for the department
+* *display* : a long display name for the department
+* *layer* : the depth in the tree this department is situated (e.g. layer 1 = top level ; layer 2 = one level deeper)
+* *tree* : a list of parent departments
+
+An example of such a YAML file is:
+
+```(YAML)
+---
+_id: KR73
+name: Recruitment office
+display: Recruitment office (KR73)
+layer: 2
+tree:
+- _id: GUK
+...
+```
+
+The 'Recruitment office' is part of the 'GUK' entity in this institution. A YAML file with one or more department entries
+can be imported into LibreCat with the command:
+
+```(bash)
+$ bin/librecat department add /tmp/department.yml
+```
+
+And alternative method is to to create the directory tree by hand using a special tree YAML file which looks like this:
+
+```(YAML)
+# Tree.yml
+---
+tree:
+  GUK:
+    name: Global Campus Korea
+    display: Global Campus Korea (GUK)
+    tree:
+      KR01:
+        name: Department of Environmental Technology, Food Technology and Molecular Biotechnology
+        display: Department of Environmental Technology, Food Technology and Molecular Biotechnology (KR01)
+      KR71:
+        name: Admissions and enrollment office
+        display: Admissions and enrollment office (KR71)
+      KR73:
+        name: Recruitment office
+        display: Recruitment office (KR73)
+...
+```
+
+A `tree` node defined a department tree with one ore more department identifiers. Each department identifier should have a `name` and `display` field and optionally an sub-`tree`.
+
+The YAML format above can be imported into the LibreCat database using this command:
+
+```(bash)
+$ bin/librecat department add /tmp/tree.yml
+```
