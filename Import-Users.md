@@ -117,6 +117,10 @@ $ bin/librecat user add /tmp/all_users.yml
 
 ### Example user update workflow
 
+To use the feature to extract user informations from a existing LDAP directory server you will need the `Catmandu::Importer::LDAP` Perl module:
+```(bash)
+cpanm install Catmandu::Importer::LDAP
+```
 As an example an export from the UGent LDAP database can be created with the following command (some security information has been omitted):
 
 ```(bash)
