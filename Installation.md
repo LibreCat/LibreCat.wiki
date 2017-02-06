@@ -78,9 +78,9 @@ Checkout and install plenv:
     $ exec $SHELL -l
     $ git clone https://github.com/tokuhirom/Perl-Build.git ~/.plenv/plugins/perl-build/
 
-Now a recent version of Perl can be installed and compiled:
+Now a recent version of Perl can be installed and compiled (with thread support):
 
-    $ plenv install 5.20.2
+    $ plenv install -j 9 -D usethreads 5.20.2 
 
 LibreCat has many CPAN dependencies, they can be easiest installed using 'cpanm' and 'Carton' using the following commands:
 
