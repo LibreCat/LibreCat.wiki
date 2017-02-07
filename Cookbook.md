@@ -80,7 +80,7 @@ $ bin/librecat count search --bag publication
 18
 ```
 
-## Create a CSV list of all titles in the database
+## Create a CSV list with all titles in the database
 
 We can extract the titles from the `backup` or `search` store:
 
