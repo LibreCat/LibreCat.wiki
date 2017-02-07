@@ -2,6 +2,7 @@
 
   This is the LibreCat cookbook it includes some nifty tricks you can do with the command line interface of LibreCat (and sometimes Catmandu)
 
+
 ## Start Catmandu without having it's executable on the `PATH`
 
   Sometimes it is desired to use Catmandu on the command line, even if there is no executable on the `PATH` or the path to the executable isn't known. This might be the case if `cpanm` doesn't leads to an installation where wrapper scripts aren't copied to a directory that isn't searched for executables. [Mac Ports](https://www.macports.org/) based `cpanm` has this behaviour. Then you need to call perl, load the right module and pass a method call, like:
@@ -10,3 +11,29 @@ perl -MCatmandu::CLI -e "Catmandu::CLI->run()"
 ```
 
 After this you can pass arguments. If you use long arguments (like `--host`) make sure you have an space ` ` between the argument name ant it's contents, not a equal sign `=`.
+
+## Show the LibreCat configuration 
+
+```(bash)
+$ bin/librecat config
+```
+
+Use the `to YAML --fix <FIX>` option to select which parts of the configuration you want to see.
+
+Show only the configuration about the `backup` store:
+
+```(bash)
+$ bin/librecat config to YAML --fix 'retain(store.backup)'
+```
+
+Show only the configuration about the departement JSON schema:
+
+```(bash)
+$ bin/librecat config to YAML --fix 'retain(schemas.department)'
+```
+
+Show only the hooks that have a value (with help of the `vacuum` fix):
+
+```(bash)
+bin/librecat config to YAML --fix 'vacuum(); retain(hooks)'
+```
