@@ -52,7 +52,7 @@ $ bin/librecat count search --bag publication
 Delete, the `publication` index:
 
 ```(bash)
-$  bin/librecat delete search --bag publication
+$ bin/librecat delete search --bag publication
 ```
 
 Check again how many documents are indexed:
@@ -71,4 +71,11 @@ from the backend MySQL `backup` store to the `search` store.
 $ bin/librecat copy -v backup --bag publication to search --bag publication
 copied 18 objects
 done
+```
+
+Check that we have 18 objects:
+
+```(bash)
+$ bin/librecat count search --bag publication
+18
 ```
