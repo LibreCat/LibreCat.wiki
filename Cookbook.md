@@ -79,3 +79,29 @@ Check that we have 18 objects:
 $ bin/librecat count search --bag publication
 18
 ```
+
+## Create a CSV list of all titles in the database
+
+We can extract the titles from the `backup` or `search` store:
+
+```(bash)
+$ bin/librecat export backup --bag publication to CSV --fix 'retain(title)'
+title
+"Function of glutathione peroxidases in legume root nodules"
+"Regime change at a distance: Austria and the Southern Netherlands following the war of the Spanish succession, 1716-1725"
+"Bibliography of pragmatics online: 13th release, updated and expanded"
+"Empowering children through labelling in social networks: illusion or solution?"
+...
+```
+
+This will provide the same data:
+
+```(bash)
+$ bin/librecat export search --bag publication to CSV --fix 'retain(title)'
+title
+"Function of glutathione peroxidases in legume root nodules"
+"Regime change at a distance: Austria and the Southern Netherlands following the war of the Spanish succession, 1716-1725"
+"Bibliography of pragmatics online: 13th release, updated and expanded"
+"Empowering children through labelling in social networks: illusion or solution?"
+...
+```
