@@ -106,7 +106,7 @@ title
 ...
 ```
 
-## Importer one, more, many CrossRef records 
+## Import one, more, many CrossRef records 
 
 Fetch one CrossRef record by providing a DOI to the `librecat publication fetch` command:
 
@@ -143,3 +143,5 @@ added 380
 added 381
 added 382
 ```
+
+## Import one, more, many Web of Science records 
