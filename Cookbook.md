@@ -162,4 +162,7 @@ Add the converted records to LibreCat:
 
 ```(bash)
 $ bin/librecat publication add /tmp/data
+added 383
+added 384
+added 385
 ```
