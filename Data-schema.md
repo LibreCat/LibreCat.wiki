@@ -9,7 +9,7 @@ Or to view the JSON schema of one entity:
     $ bin/librecat schemas get publication
 
 
-{*Generated on Thu Jan  5 09:43:52 2017 by 'bin/librecat schemas markdown'*}
+{*Generated on Tue Feb  7 09:57:19 2017 by 'bin/librecat schemas markdown'*}
 
 ## department
 
@@ -226,7 +226,7 @@ Or to view the JSON schema of one entity:
 | _id | string or integer | Researcher identifier | Y |
 | _version | integer |  |  |
 | account_status |  <ul type="square"><li>active</li><li>inactive</li></ul> | Account status | Y |
-| account_type |  <ul type="square"><li>external</li><li>unibi</li></ul> | Account type | Y |
+| account_type |  <ul type="square"><li>external</li><li>local</li></ul> | Account type | Y |
 | alias | string | Researcher alias name |  |
 | arxiv | string or integer | Researcher arXiv identifier |  |
 | authorClaim | string or integer | Researcher authorClaim identifier |  |
