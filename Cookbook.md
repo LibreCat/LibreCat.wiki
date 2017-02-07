@@ -35,7 +35,7 @@ $ bin/librecat config to YAML --fix 'retain(schemas.department)'
 Show only the hooks that have a value (with help of the `vacuum` fix):
 
 ```(bash)
-bin/librecat config to YAML --fix 'vacuum(); retain(hooks)'
+$ bin/librecat config to YAML --fix 'vacuum(); retain(hooks)'
 ```
 
 ## Delete an ElasticSearch index
