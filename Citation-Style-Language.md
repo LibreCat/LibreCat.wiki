@@ -31,5 +31,11 @@ curl --header "Content-type: application/json" \
 ```
 After that you should see a result. Otherwise refer to the [documentation](https://github.com/citeac/citeproc-node/blob/master/README.md) of the citeproc-node docker image.
 # Using LibreCat to test 
+You can also use Librecat to test if it can communicate with the csl server. Given, that your local LibreCat installation listens to `http://127.0.0.1:5001` you can just use the live citation feature. This is also a good way to experiment with different styles. Just get a id of a publication from the web fontend or the command line and pass it to the `livecitation` endpoint. 
+Examples:
+* Style 'ama': `http://127.0.0.1:5001/livecitation?id=2737396&style=ama`
+* Style 'ama' with debugging information: `http://127.0.0.1:5001/livecitation?id=2737396&style=ama&debug=1`
+* Style 'american-fisheries-society': `http://127.0.0.1:5001/livecitation?id=2737396&style=american-fisheries-society`
 
+The available styles are in [this](https://github.com/citation-style-language/styles) repository (without the `.csl` file name ending). 
 # Invocation
