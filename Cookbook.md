@@ -37,3 +37,27 @@ Show only the hooks that have a value (with help of the `vacuum` fix):
 ```(bash)
 bin/librecat config to YAML --fix 'vacuum(); retain(hooks)'
 ```
+
+## Delete an ElasticSearch index
+
+In the example below, we will delete the `publication` index.
+
+First, check how many documents there are in the `publication` index:
+
+```(bash)
+$ bin/librecat count search --bag publication
+18
+```
+
+Delete, the `publication` index:
+
+```(bash)
+$  bin/librecat delete search --bag publication
+```
+
+Check again how many documents are indexed:
+
+```(bash)
+$ bin/librecat count search --bag publication
+0
+```
