@@ -145,3 +145,21 @@ added 382
 ```
 
 ## Import one, more, many Web of Science records 
+
+- Login to Web of Science
+- Select the records you want to import
+- Select 'Save to Other File Formats' from the 'Save to' menu
+- Select Record Content: 'Full Record Content' and File Format: 'Plain Text'
+- Save the records on to your LibreCat server
+
+Convert the records with the 'librecat publication fetch' command:
+
+```(bash)
+$ bin/librecat publication fetch wos /tmp/savedrecs.txt > /tmp/data
+```
+
+Add the converted records to LibreCat:
+
+```(bash)
+$ bin/librecat publication add /tmp/data
+```
