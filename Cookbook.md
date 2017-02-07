@@ -133,3 +133,13 @@ $ xargs -n 1 -a /tmp/doi.txt | pv -qL 10 | xargs -n 1 bin/librecat publication f
 ```
 
 Increase 10 to something bigger to have a faster interaction with CrossRef.
+
+Add these publications to LibreCat with the 'librecat publication add' command:
+
+```(bash)
+$ bin/librecat publication add /tmp/data
+added 379
+added 380
+added 381
+added 382
+```
