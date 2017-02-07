@@ -61,3 +61,14 @@ Check again how many documents are indexed:
 $ bin/librecat count search --bag publication
 0
 ```
+
+## Reindex an ElasticSearch index
+
+In the example below, we will reindex the `publication` ElasticSearch index by copying all documents
+from the backend MySQL `backup` store to the `search` store.
+
+```(bash)
+$ bin/librecat copy -v backup --bag publication to search --bag publication
+copied 18 objects
+done
+```
