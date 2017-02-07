@@ -105,3 +105,31 @@ title
 "Empowering children through labelling in social networks: illusion or solution?"
 ...
 ```
+
+## Importer one, more, many CrossRef records 
+
+Fetch one CrossRef record by providing a DOI to the `librecat publication fetch` command:
+
+```(bash)
+$ bin/librecat publication fetch 10.1371/journal.pone.0169754 > /tmp/data
+```
+
+Fetch more CrossRef records by creating a file with DOI-s and feeding it via `xargs` to `librecat publication fetch` command:
+
+```(bash)
+$ cat /tmp/doi.txt
+10.1039/9781782623762-00349
+10.1080/09553002.2016.1227107
+10.1016/j.dsr.2016.12.007
+10.1371/journal.pone.0169754
+$ xargs -n 1 -a /tmp/doi.txt bin/librecat publication fetch crossref > /tmp/data
+```
+
+Fetch many CrossRef record and keeping the CrossRef interactions nice (not many per second) by using the `pv` command.
+
+```(bash)
+$ sudo yum install pv
+$ xargs -n 1 -a /tmp/doi.txt | pv -qL 10 | xargs -n 1 bin/librecat publication fetch crossref > /tmp/data
+```
+
+Increase 10 to something bigger to have a faster interaction with CrossRef.
