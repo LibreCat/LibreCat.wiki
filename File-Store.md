@@ -74,12 +74,18 @@ to the metadata record. All the field that can be set are:
 
 * **id** - record identifier
 * **file_name** - file name
+* **file_size** - number of bytes
+* **checksum** - MD5 checksum
 * **access_level** - file access (open_access,local,closed,request)
+* **content_type** - MIME type of the file
 * **creator** - creator of the file
 * **relation** - relation of the file to the record (see [[Data-schema#publication]])
 * **embargo** - embargo period (or NA to delete the embargo)
 * **title** - title of the file (or NA to delete the title)
 * **description**  - short description of the file (or NA to delete the description)
+* **request_a_copy** - allow request a copy for this file
+* **date_created** - creation date of the file
+* **date_updated** - update date of the file
 
 Given this file the metadata record will be updated with the <tt>publication files</tt> command:
 
