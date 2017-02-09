@@ -8,7 +8,7 @@ LibreCat ships with two approaches for displaying citation information. A simple
 prefix:
   _citation:
 
-engine: {template|csl}
+engine: {none|template|csl}
 template:
   template_path: views/citation.tt
 csl:
