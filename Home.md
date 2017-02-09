@@ -13,6 +13,7 @@
 * [[File Store]]
 * [[User Roles]]
 * [[Authentication]]
+* [[Citation Style Language]]
 * [[Command Line Tools]]
 * Customization
   * [[Layers]]
