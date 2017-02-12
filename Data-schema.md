@@ -85,7 +85,12 @@ Or to view the JSON schema of one entity:
 | -author.last_name | string | Person last name |  |
 | cc_license | string | Files copyright |  |
 | ccs_class | array | Computing Classification System |  |
-| citation | object |  |  |
+| citation | object | The formatted citation according to different citation guides  |  |
+| -citation.american-medical-association | string | Citation in AMA style |  |
+| -citation.apa | string | Citation in APA style |  |
+| -citation.chicago-fullnote-bibliography | string | Citation in Chicago style |  |
+| -citation.ieee | string | Citation in IEEE style |  |
+| -citation.modern-language-association | string | Citation in MLA style |  |
 | conference | object | Conference details |  |
 | -conference.end_date | string | Conference end date |  |
 | -conference.location | string | Conference location |  |
