@@ -9,7 +9,7 @@ Or to view the JSON schema of one entity:
     $ bin/librecat schemas get publication
 
 
-{*Generated on Tue Feb  7 09:57:19 2017 by 'bin/librecat schemas markdown'*}
+{*Generated on Wed Feb 15 08:43:03 2017 by 'bin/librecat schemas markdown'*}
 
 ## department
 
@@ -85,12 +85,7 @@ Or to view the JSON schema of one entity:
 | -author.last_name | string | Person last name |  |
 | cc_license | string | Files copyright |  |
 | ccs_class | array | Computing Classification System |  |
-| citation | object | The formatted citation according to different citation guides  |  |
-| -citation.american-medical-association | string | Citation in AMA style |  |
-| -citation.apa | string | Citation in APA style |  |
-| -citation.chicago-fullnote-bibliography | string | Citation in Chicago style |  |
-| -citation.ieee | string | Citation in IEEE style |  |
-| -citation.modern-language-association | string | Citation in MLA style |  |
+| citation | object |  |  |
 | conference | object | Conference details |  |
 | -conference.end_date | string | Conference end date |  |
 | -conference.location | string | Conference location |  |
@@ -195,7 +190,7 @@ Or to view the JSON schema of one entity:
 | -supervisor.full_name | string | Person full name |  |
 | -supervisor.id | string or integer | Identifier of person |  |
 | -supervisor.last_name | string | Person last name |  |
-| thematic_area | array | Thematic publication area |  |
+| thematic_area | string | Thematic publication area |  |
 | title | string | Publication title | Y |
 | translator | array | Translator |  |
 | -translator.first_name | string | Person first name |  |
@@ -231,7 +226,6 @@ Or to view the JSON schema of one entity:
 | _id | string or integer | Researcher identifier | Y |
 | _version | integer |  |  |
 | account_status |  <ul type="square"><li>active</li><li>inactive</li></ul> | Account status | Y |
-| account_type |  <ul type="square"><li>external</li><li>local</li></ul> | Account type | Y |
 | alias | string | Researcher alias name |  |
 | arxiv | string or integer | Researcher arXiv identifier |  |
 | authorClaim | string or integer | Researcher authorClaim identifier |  |
