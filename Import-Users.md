@@ -143,9 +143,6 @@ This `/tmp/ldap.yml` isn't in the correct format to be uploaded to the LibreCat 
 # Account Status
 add_field(r.account_status,'active')
 
-# Account Type
-add_field(r.account_type,'local')
-
 # Edit Mode
 add_field(r.edit_mode,'normal')
 
