@@ -127,9 +127,13 @@ A basic setup of the ElasticSearch database can be created with the following co
     $ ./index.sh drop
     $ ./index.sh create
 
-All web forms are generated from the configuration file catmandu.forms.yml using the 'generate_forms.pl' command:
+All web forms are generated from the configuration file catmandu.forms.yml using the `generate forms` command:
 
-    $ carton exec bin/librecat generate forms
+    $ bin/librecat generate forms
+
+The department tree on the homepage is generated from the departments database (if available) using the `generate departments` command:
+
+    $ bin/librecat generate departments
 
 ### Start LibreCat
 
