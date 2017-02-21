@@ -8,17 +8,20 @@ LibreCat ships with two approaches for displaying citation information. A simple
 prefix:
   _citation:
 
-engine: {none|template|csl}
+engine: {none|csl}
 template:
   template_path: views/citation.tt
 csl:
   url: 'http://localhost:8085'
   default_style: chicago
-  styles:
-    - modern-language-association
-    - chicago
-    - ...
+    styles:
+    apa: apa
+    ama: american-medical-association
+    chicago: chicago-fullnote-bibliography
+    ieee: ieee
+    mla: modern-language-association
 ```
+
 # Using Citeproc as Docker image
 You can integrate the CSL server as [Docker Image](https://hub.docker.com/r/citeac/citeproc-node/), **please note that this image will listen on port 8080 instead of the one that is stated in the documentation.** The sources of this image can be found on [GitHub](https://github.com/citeac/citeproc-node). There is also a test file provided.
 ## Testing
@@ -38,5 +41,35 @@ Examples:
 * Style 'american-fisheries-society': `http://127.0.0.1:5001/livecitation?id=2737396&style=american-fisheries-society`
 
 The available styles are in [this](https://github.com/citation-style-language/styles) repository (without the `.csl` file name ending). 
+
 # Invocation
 Currently (at the time of this writing) the citations are generated in [LibreCat::App::Helper](https://github.com/LibreCat/LibreCat/blob/master/lib/LibreCat/App/Helper.pm#L426), during the import and by updates to a record. 
+
+
+# Add a new style
+
+Say you want to add a new style (in this example: Annals of Physics) to your application. This as easy as adding **one line** to your configuration file. Just add `{your-shortcut}: {zotero-name-of-the-style}` to your list of style at `config/citation.yml`. It then looks like this
+```yaml
+# config/citation.yml
+
+prefix:
+  _citation:
+
+engine: {none|csl}
+template:
+  template_path: views/citation.tt
+csl:
+  url: 'http://localhost:8085'
+  default_style: chicago
+    styles:
+    apa: apa
+    ama: american-medical-association
+    chicago: chicago-fullnote-bibliography
+    ieee: ieee
+    mla: modern-language-association
+    aop: annals-of-physics
+```
+
+In the second step add your translation strings for `oap` in your `locale.xx.yml` (styles.aop).
+
+Restart your webserver. That's it.
