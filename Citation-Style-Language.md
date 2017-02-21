@@ -61,7 +61,7 @@ template:
 csl:
   url: 'http://localhost:8085'
   default_style: chicago
-    styles:
+  styles:
     apa: apa
     ama: american-medical-association
     chicago: chicago-fullnote-bibliography
