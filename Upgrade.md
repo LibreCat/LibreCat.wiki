@@ -9,8 +9,12 @@ To check if all the Perl dependencies are still up-to-date run the 'carton' comm
 
     $ carton
 
-There might be changes to the HTML forms. They can be recreated using the 'generate_forms.pl' command:
+There might be changes to the HTML forms. They can be recreated using the `generate forms` command:
 
-    $ carton exec bin/librecat generate forms
+    $ bin/librecat generate forms
+
+The department display on the public website can be recreated with the `generate departments` command:
+
+    $ bin/librecat generate departments
 
 Check the 'catmandu.local.yml-example' file for any new configuration options that need to added your 'catmandu.local.yml' file.
