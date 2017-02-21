@@ -1,4 +1,4 @@
-## YAML Import
+# YAML Import
 Departments in LibreCat are organized as a tree in de database. To import departments via the command line one needs
 to create YAML records which contain the following fields:
 
@@ -28,7 +28,7 @@ can be imported into LibreCat with the command:
 $ bin/librecat department add /tmp/department.yml
 ```
 
-## Tree import
+# Tree import
 An alternative method is to to create the directory tree by hand using a special tree YAML file which looks like this:
 
 ```(YAML)
@@ -58,3 +58,15 @@ The YAML format above can be imported into the LibreCat database using the `tree
 ```(bash)
 $ bin/librecat department tree /tmp/tree.yml
 ```
+
+# Tree display
+
+To display the department tree in the public web interface the `bin/librecat generate` command needs to be executed:
+
+```(bash)
+$ bin/librecat generate departments
+```
+
+This will calculate for all the departments the number of attached publications and generate a status `views/departments/nodes.tt` pages. This is a script you might want to run several times a day using a crontab script.
+
+See, `etc/librecat.crond` for an example crontab script.
