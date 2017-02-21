@@ -70,6 +70,6 @@ csl:
     aop: annals-of-physics
 ```
 
-In the second step add your translation strings for `oap` in your `locale.xx.yml` (styles.aop).
+In the second step add your translation strings for `aop` in your `locale.xx.yml` (styles.aop).
 
 Restart your webserver. That's it.
