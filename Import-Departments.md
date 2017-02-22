@@ -73,7 +73,7 @@ See, `etc/librecat.crond` for an example crontab script.
 
 # Tree display sorting
 
-The sorting of the departments in the tree display is by field field `name`. What is displayed in the LibreCat application is the field `display`. To change the ordering of departments, the `name` field can be changed to give it a higher sorting ranking. E.g, in the example below `Department B` will end up higher in the department tree than `Department A` (because `AAA` is before `ZZZ`):
+The sorting of the departments in the tree display is by the field `name`. What is displayed in the LibreCat application is the field `display`. To change the ordering of departments, the `name` field can be changed to give it a higher sorting ranking. E.g, in the example below `Department B` will end up higher in the department tree than `Department A` (because `AAA` is before `ZZZ`):
 
 ```(yaml)
 ---
