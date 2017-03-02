@@ -1,5 +1,5 @@
 # YAML Import
-Departments in LibreCat are organized as a tree in de database. To import departments via the command line one needs
+Departments in LibreCat are organized as a tree in the database. To import departments via the command line one needs
 to create YAML records which contain the following fields:
 
 * *_id* : the identifier of the department
