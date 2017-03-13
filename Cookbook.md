@@ -111,7 +111,7 @@ title
 Fetch one CrossRef record by providing a DOI to the `librecat publication fetch` command:
 
 ```(bash)
-$ bin/librecat publication fetch 10.1371/journal.pone.0169754 > /tmp/data
+$ bin/librecat publication fetch crossref 10.1371/journal.pone.0169754 > /tmp/data
 ```
 
 Fetch more CrossRef records by creating a file with DOI-s and feeding it via `xargs` to `librecat publication fetch` command:
