@@ -311,7 +311,17 @@ Options:
 
 Show the job queue status
 ```
-bin/librecatt queue
+bin/librecat queue status
+```
+
+Start all background workers
+```
+bin/librecat queue start
+```
+
+Stop all background workers
+```
+bin/librecat queue stop
 ```
 
 ## generate: create HTML forms
