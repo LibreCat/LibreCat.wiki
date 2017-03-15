@@ -356,3 +356,15 @@ Generating /opt/librecat-ugent/views/admin/forms/edit_research_group page
 Generating /opt/librecat-ugent/views/admin/forms/edit_account page
 Generating /opt/librecat-ugent/views/admin/forms/edit_award page
 ```
+
+### id: view and set the LibreCat publication identifier generator
+
+Show the identifier for the next added publication
+```
+bin/librecat id get
+```
+
+Set the identifier for the next added publication
+```
+bin/librecat id set <...>
+```
