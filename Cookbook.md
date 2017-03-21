@@ -62,7 +62,7 @@ $ bin/librecat count search --bag publication
 0
 ```
 
-## Reindex an ElasticSearch index
+## Reindex one ElasticSearch index
 
 In the example below, we will reindex the `publication` ElasticSearch index by copying all documents
 from the backend MySQL `backup` store to the `search` store.
@@ -78,6 +78,14 @@ Check that we have 18 objects:
 ```(bash)
 $ bin/librecat count search --bag publication
 18
+```
+
+## Drop and reindex all ElasticSearch indexes
+
+When changing the ElasticSearch schema it might me necessary to recreate the complex index. The script `index.sh` can drop all data and the schema in ElasticSearch and recreate the index:
+
+```(bash)
+$ ./index.sh reindex
 ```
 
 ## Create a CSV list with all titles in the database
@@ -195,4 +203,4 @@ tag:
   filter: [lowercase, my_language]
 ```
 
-All the data needs to be reimported into the ElasticSearch index to put this into effect.
+All the data needs to be reimported into the ElasticSearch index to put this into effect. See also "**Drop and reindex all ElasticSearch indexes**"
