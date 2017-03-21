@@ -195,4 +195,4 @@ tag:
   filter: [lowercase, my_language]
 ```
 
-All the data needs to be reimported into the ElasticSearch index to put this into effect (see the **Drop and Reindex** recipe below)
+All the data needs to be reimported into the ElasticSearch index to put this into effect.
