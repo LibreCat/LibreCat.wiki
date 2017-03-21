@@ -40,6 +40,10 @@ And install the package:
 
     # yum -y install elasticsearch
 
+Add the ICU sorting and collations plugin:
+
+    # /usr/share/elasticsearch/bin/plugin install elasticsearch/elasticsearch-analysis-icu/2.7.0
+
 Make sure the ElasticSearch service starts at boot time and is up and running:
 
     # chkconfig --add elasticsearch
