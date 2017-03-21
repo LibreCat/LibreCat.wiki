@@ -166,3 +166,33 @@ added 383
 added 384
 added 385
 ```
+
+## Add German, French, Swedish, ... sorting options to the ElasticSearch database
+
+**warning** to do these steps **all** the data in the ElasticSearch index needs to be reindexed
+
+German sorting is different than Swedish sorting or French sorting for that matter. ElasticSearch schemas can be configured for language specific sorting rules by installing the ICU plugin.
+
+```(bash)
+sudo /usr/share/elasticsearch/bin/plugin install elasticsearch/elasticsearch-analysis-icu/2.7.0
+```
+
+With the ICU plugin in place and the ElasticSearch server restarted, new schema settings can be created using the file `config/store.yml`. Around line 880, the language settings for sorting and collation can be configured:
+
+```(yaml)
+my_language:
+  type: icu_collation
+  language: de
+  country: DE
+```
+
+This filter needs to be added to the custom filter section above. For instance:
+
+```(yaml)
+tag:
+  type: custom
+  tokenizer: keyword
+  filter: [lowercase, my_language]
+```
+
+All the data needs to be reimported into the ElasticSearch index to put this into effect (see the **Drop and Reindex** recipe below)
