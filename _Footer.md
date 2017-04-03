@@ -1,0 +1,1 @@
+![LibreCat](http://librecat.org/assets/img/librecat.png)
