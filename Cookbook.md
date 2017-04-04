@@ -177,7 +177,7 @@ added 385
 
 ## Import BibTeX records
 
-Some digital libraries including [](http://www.ams.org/mathscinet/index.html) have download options for BibTeX records. To import these records into LibreCat, convert to YAML first
+Some digital libraries including [MathSciNet](http://www.ams.org/mathscinet/index.html) have download options for BibTeX records. To import these records into LibreCat, convert to YAML first
 
 ```
 $ bin/librecat convert BibTeX to YAML --fix fixes/bibtex_mapping.fix < my_bib.bib > my_bib.yaml
@@ -186,10 +186,10 @@ $ bin/librecat convert BibTeX to YAML --fix fixes/bibtex_mapping.fix < my_bib.bi
 and then add it to LibreCat
 
 ```
-$ bin/librecat publication add bartholdi.yaml 
+$ bin/librecat publication add my_bib.yaml 
 ```
 
-Unfortunately, the underlying [Catmandu modulde](https://github.com/LibreCat/Catmandu-BibTeX) [does not support encoding or decoding of special characters](https://github.com/LibreCat/Catmandu-BibTeX/issues/3). Instead, use reference managers such as Zotero. Import and export your `bib` file to cope with this problem.
+Unfortunately, the underlying [Catmandu module](https://github.com/LibreCat/Catmandu-BibTeX) [does not support encoding or decoding of special characters](https://github.com/LibreCat/Catmandu-BibTeX/issues/3). Instead, use reference managers such as Zotero. Import and export your `bib` file to cope with this problem.
 
 ## Add German, French, Swedish, ... sorting options to the ElasticSearch database
 
