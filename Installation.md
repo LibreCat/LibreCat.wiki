@@ -173,6 +173,32 @@ To support Markdown in the LibreCat record input a [Commonmark](http://commonmar
 
 See and read [[Markdown]] first before installing this library.
 
+#### Integration of Markdown and MathJax
+Just downloading Markdown and MathJax dependencies doesn't work. You will also need to reference the libraries in the front end code. The prefered way is to reference both in the file `views/footer.tt` (before the closing `</body> tag) like this:
+```
+<script src="/javascripts/commonmarkjs/dist/commonmark.min.js"></script>
+<script>
+var reader = new commonmark.Parser();
+var writer = new commonmark.HtmlRenderer();
+$(document).ready(function () {
+    $('.cmark').each(function () {
+    var text = $(this).html();
+    parsed = reader.parse(text);
+    var result = writer.render(parsed); // result is a String
+    var r = result.replace(/<p>(.*?)<\/p>/g,"$1");
+    $(this).html("");
+    $(this).html(r);
+  });
+});
+</script>
+<script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    tex2jax: {inlineMath: [['$','$'], ['\\(','\\)']]}
+  });
+</script>
+<script async src="/javascripts/MathJax/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
+```
+
 #### CSL
 To support the CSL citation style processing a Docker image with the CSL software needs to be installed.
 
