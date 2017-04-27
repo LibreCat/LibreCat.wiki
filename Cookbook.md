@@ -220,3 +220,21 @@ tag:
 ```
 
 All the data needs to be reimported into the ElasticSearch index to put this into effect. See also "**Drop and reindex all ElasticSearch indexes**"
+
+## Add extra CPAN modules to the installation
+
+First you need to create an extra `cpan` file next to the one provided with the installation and include the modules you 
+need:
+
+```
+$ cat cpanfile.local
+requires 'DBD::Pg', '3.6.0';
+```
+
+Now you can run `carton` installing the extra modules:
+
+```
+$ carton install -cpanfile=cpanfile.local
+```
+
+All these commands need to be executed in the directory containing the LibreCat installation!
