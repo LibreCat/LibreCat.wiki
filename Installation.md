@@ -61,6 +61,16 @@ Install the MySQL database and set an administrative password:
 
 Where 'NEWPASSWORD' is a password you want to use for the database .
 
+It is important to tune the MySQL database for librecat applications. Here are some recommended settings for MySQL that need to be added to the `[mysqld]` section of the `/etc/my.cnf` file:
+
+    key_buffer_size=1024M
+    query_cache_size=50M
+    query_cache_type=1
+    wait_timeout = 28800
+    max_allowed_packet=100M
+
+Restart the `mysql` service to make these configuration changes effective.
+
 ### Gearman
 
 Start the Gearman daemon and make sure it is running at boot time:
