@@ -31,7 +31,7 @@
 - [ ] roles 
 - [ ] refactoring storage metadata
 - [ ] ORCID integration
-- [ ] clone a record
+- [x] clone a record
 - [ ] improvements on accessibility
 - [ ] improvements on usability
 - [ ] improvements on the multi language handling
