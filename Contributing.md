@@ -39,7 +39,7 @@ Here is the workflow for submitting a patch:
         # you should be in dev branch here
         git checkout -b feature_$name
 
-   Now you have created a local branch named `feature_$name` where I<$name> is the
+   Now you have created a local branch named `feature_$name` where <$name> is the
    name you want (it should describe the purpose of the pull request you're
    preparing).
 
