@@ -7,11 +7,11 @@ File Stores are used in LibreCat to store uploaded files. The location of the st
               root: data/file_uploads
 
 By default LibreCat will use the <tt>LibreCat::FileStore::Simple</tt> implementation of a file store. This implementation
-provides an easy file based storage of uploads in the directory 'date/file_uploads'. The directory tree is 
-created based on the record identifier of the associated publication. For instance, all files for publication 
+provides an easy file based storage of uploads in the directory 'date/file_uploads'. The directory tree is
+created based on the record identifier of the associated publication. For instance, all files for publication
 12345 are stored in the directory <tt>data/file_uploads/000/012/345</tt>.
 
-It is possible to upload files using other filestore implementations. As a demonstration LibreCat provides an 
+It is possible to upload files using other filestore implementations. As a demonstration LibreCat provides an
 implementation in the [BagIt](https://en.wikipedia.org/wiki/BagIt) format or into a [FedoraCommons 3](http://fedorarepository.org/) database. The 'catmandu.files.yml' contains an example of such a configuration.
 To use for instance the 'BagIt' implementation, overwrite the <tt>filestore.default</tt> settings:
 
@@ -21,7 +21,7 @@ To use for instance the 'BagIt' implementation, overwrite the <tt>filestore.defa
             options:
               root: data/bag_uploads
 
-LibreCat provides command line tools to access the file store. To see all records that contain file uploads 
+LibreCat provides command line tools to access the file store. To see all records that contain file uploads
 use the <tt>file_store list</tt> command:
 
     $ bin/librecat file_store list
@@ -58,18 +58,28 @@ To view the content of a file use the <tt>file_store get</tt> command with the n
 File can be deleted with the <tt>file_store delete</tt> command and the entire container can be deleted with the <tt>file_store purge</tt> command.
 
 When changing the content of a FileStore container, the metadata records aren't updated. Adding or deleting
-files to the container will not change the database, nor will they be visible in the web interface. 
+files to the container will not change the database, nor will they be visible in the web interface.
 
-To keep the container in sync with the web interface a listing of files need to be uploaded into the database. 
-This can be done with the 'publication files' command and a CSV file containing the files and metadata that need
+To keep the container in sync with the web interface a listing of files need to be uploaded into the database.
+This can be done with the 'publication files' command and a YAML file containing the files and metadata that need
 to be added to the metadata record:
 
-    $ cat files.csv
-    id       	access_level        	relation            	embargo        	file_name
-    000000002  	open_access         	main_file           	NA             	183589768.pdf
-    000000002  	open_access         	main_file           	NA             	cpanfile
+    $ cat files.yml
+    ---
+    id: 000000002
+    access_level: open_access
+    relation: main_file
+    embargo: NA
+    file_name: 183589768.pdf
+    ...
+    ---
+    id: 000000002
+    access_level: open_access
+    relation: main_file
+    embargo: NA
+    file_name: cpanfile
 
-At a minimum the CSV need to contain the <tt>id</tt> and <tt>file_name</tt> of the files that need to be added
+At a minimum the YAML file needs to contain the <tt>id</tt> and <tt>file_name</tt> of the files that need to be added
 to the metadata record. All the field that can be set are:
 
 * **id** - record identifier
@@ -81,6 +91,7 @@ to the metadata record. All the field that can be set are:
 * **creator** - creator of the file
 * **relation** - relation of the file to the record (see [[Data-schema#publication]])
 * **embargo** - embargo period (or NA to delete the embargo)
+* **embargo_to** - access_level to set after embargo period (or NA to delete embargo_to field)
 * **title** - title of the file (or NA to delete the title)
 * **description**  - short description of the file (or NA to delete the description)
 * **request_a_copy** - allow request a copy for this file
@@ -89,26 +100,45 @@ to the metadata record. All the field that can be set are:
 
 Given this file the metadata record will be updated with the <tt>publication files</tt> command:
 
-    $ bin/librecat publication files files.csv
+    $ bin/librecat publication files files.yml
 
 When updating the record all previous stored values will be overwritten if they are different from the provided
-CSV file. If files weren't previously available in the record, they will be added. Also an automatic regeneration
+YAML file. If files weren't previously available in the record, they will be added. Also an automatic regeneration
 of the record thumbnail will be triggered by this command.
 
-To get a CSV file for all records with file uploads use the 'publication files' command without a file argument:
+To get a YAML file for all records with file uploads use the 'publication files' command without a file argument:
 
     $ bin/librecat publication files
-    id       	access_level        	relation            	embargo        	file_name
-    000000002  	open_access         	main_file           	NA             	183589768.pdf
-    000000002  	open_access         	main_file           	NA             	cpanfile
+    ---
+    id: 000000002
+    access_level: open_access
+    relation: main_file
+    embargo: NA
+    file_name: 183589768.pdf
+    ...
+    ---
+    id: 000000002
+    access_level: open_access
+    relation: main_file
+    embargo: NA
+    file_name: cpanfile
 
 To see the CSV listing for a single publication use the 'publication files' command with a record identifier:
 
     $ bin/librecat publication files 000000002
-    id       	access_level        	relation            	embargo        	file_name
-    000000002  	open_access         	main_file           	NA             	183589768.pdf
-    000000002  	open_access         	main_file           	NA             	cpanfile
-
+    ---
+    id: 000000002
+    access_level: open_access
+    relation: main_file
+    embargo: NA
+    file_name: 183589768.pdf
+    ...
+    ---
+    id: 000000002
+    access_level: open_access
+    relation: main_file
+    embargo: NA
+    file_name: cpanfile
 
 To create a CSV file for a FileStore container use the 'store --csv get' command:
 

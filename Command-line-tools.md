@@ -13,11 +13,11 @@ You can find more information about Catmandu's commands in the following places:
 
 All Catmandu commands are available as LibreCat commands. E.g.
 
-``` 
+```
 catmandu convert YAML to JSON < data.yml
 ```
 
-Is the same as 
+Is the same as
 
 ```
 bin/librecat convert YAML to JSON < data.yml
@@ -58,7 +58,7 @@ Export all department records as YAML. Optional provide a CQL query
 bin/librecat department export [<cql-query>]
 ```
 
-Add new department record(s) from a YAML file. This command apply validation as well (while similar Catmandu command `export` does not). 
+Add new department record(s) from a YAML file. This command apply validation as well (while similar Catmandu command `export` does not).
 ```
 bin/librecat department add <FILE>
 ```
@@ -116,12 +116,12 @@ Export all publication records as YAML. Optional provide a CQL query
 bin/librecat publication export [<cql-query>]
 ```
 
-Retrieves a publication record in YAML format by its identifier. 
+Retrieves a publication record in YAML format by its identifier.
 ```
 bin/librecat publication get <id>
 ```
 
-Retrieves a historical publication record in YAML format by its identifier and version number 
+Retrieves a historical publication record in YAML format by its identifier and version number
 ```
 bin/librecat publication get --version <version> <id>
 ```
@@ -156,7 +156,7 @@ List all files for a record <id> or CQL query.
 bin/librecat publication files <id> | <cql-query>
 ```
 
-Update the file metadata by providing a TSV (tab delimited file) with changes.
+Update the file metadata by providing a YAML with changes.
 ```
 bin/librecat publication files <FILE>
 ```
@@ -166,10 +166,14 @@ List all files that have an expired embargo date.
 bin/librecat publication embargo
 ```
 
-Create a TSV file with file changes that will update the embargo date for expired files.
+Create a YAML file with file changes that will update the embargo date for expired files.
+```
+bin/librecat publication embargo > embargo_update.yml
+```
+
 This file needs to be uploaded using the `librecat publication files` command.
 ```
-bin/librecat publication embargo update
+bin/librecat publication embargo update embargo_update.yml
 ```
 
 ### file_store: manage librecat file stores
