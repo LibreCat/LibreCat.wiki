@@ -9,7 +9,7 @@ Or to view the JSON schema of one entity:
     $ bin/librecat schemas get publication
 
 
-{*Generated on Wed Feb 15 08:43:03 2017 by 'bin/librecat schemas markdown'*}
+{*Generated on Mon Jul  3 13:20:53 2017 by 'bin/librecat schemas markdown'*}
 
 ## department
 
@@ -83,6 +83,7 @@ Or to view the JSON schema of one entity:
 | -author.full_name | string | Person full name |  |
 | -author.id | string or integer | Identifier of person |  |
 | -author.last_name | string | Person last name |  |
+| -author.orcid | string | Person's ORCID iD |  |
 | cc_license | string | Files copyright |  |
 | ccs_class | array | Computing Classification System |  |
 | citation | object |  |  |
@@ -111,17 +112,18 @@ Or to view the JSON schema of one entity:
 | -editor.full_name | string | Person full name |  |
 | -editor.id | string or integer | Identifier of person |  |
 | -editor.last_name | string | Person last name |  |
+| -editor.orcid | string | Person's ORCID iD |  |
 | email | string | Email address (of dissertation student) |  |
 | extern | string or integer | Published while at external organization |  |
 | external_id | object | External identifier |  |
-| -external_id.ahf | string or integer | ??? |  |
-| -external_id.arxiv | string or integer | Arxiv identifier |  |
-| -external_id.inspire | string or integer | Inspire identifier |  |
-| -external_id.isi | string or integer | Web of Science identifier |  |
-| -external_id.opac | string or integer | Opac identifier |  |
-| -external_id.pmid | string or integer | PubMed identifier |  |
-| -external_id.scoap3 | string or integer | ??? |  |
-| -external_id.unknown | string or integer | Unknown source identifier |  |
+| -external_id.ahf | array | ??? |  |
+| -external_id.arxiv | array | Arxiv identifier |  |
+| -external_id.inspire | array | Inspire identifier |  |
+| -external_id.isi | array | Web of Science identifier |  |
+| -external_id.opac | array | Opac identifier |  |
+| -external_id.pmid | array | PubMed identifier |  |
+| -external_id.scoap3 | array | ??? |  |
+| -external_id.unknown | array | Unknown source identifier |  |
 | file | array | File uploads |  |
 | -file.access_level |  <ul type="square"><li>open_access</li><li>local</li><li>closed</li><li>request</li></ul> | Access level | Y |
 | -file.content_type | string | MIME Type | Y |
@@ -130,6 +132,7 @@ Or to view the JSON schema of one entity:
 | -file.date_updated | string | Last modification date | Y |
 | -file.description | string | File description |  |
 | -file.embargo | string | Date when the embargo period ends and the file becomes open access |  |
+| -file.embargo_to | string | The new access level after the end of the embargo date |  |
 | -file.file_id | string or integer | Persistent File Id | Y |
 | -file.file_name | string or integer | File name |  |
 | -file.file_size | string or integer | File size |  |
@@ -190,6 +193,7 @@ Or to view the JSON schema of one entity:
 | -supervisor.full_name | string | Person full name |  |
 | -supervisor.id | string or integer | Identifier of person |  |
 | -supervisor.last_name | string | Person last name |  |
+| -supervisor.orcid | string | Person's ORCID iD |  |
 | thematic_area | string | Thematic publication area |  |
 | title | string | Publication title | Y |
 | translator | array | Translator |  |
@@ -197,6 +201,7 @@ Or to view the JSON schema of one entity:
 | -translator.full_name | string | Person full name |  |
 | -translator.id | string or integer | Identifier of person |  |
 | -translator.last_name | string | Person last name |  |
+| -translator.orcid | string | Person's ORCID iD |  |
 | type |  <ul type="square"><li>book</li><li>book_editor</li><li>book_chapter</li><li>review</li><li>conference_abstract</li><li>conference_editor</li><li>conference</li><li>dissertation</li><li>encyclopedia_article</li><li>journal_article</li><li>journal_editor</li><li>newspaper_article</li><li>patent</li><li>preprint</li><li>report</li><li>translation</li><li>translation_chapter</li><li>working_paper</li><li>research_data</li></ul> | Publication type | Y |
 | ubi_funded | string or integer | Flag of APC co-financed by DFG |  |
 | urn | string or integer | Universal Resource Name |  |
@@ -236,7 +241,6 @@ Or to view the JSON schema of one entity:
 | delegate | array | Delegate for researchers |  |
 | department | array | Department |  |
 | -department._id | string or integer | Department identifier |  |
-| edit_mode |  <ul type="square"><li>normal</li><li>expert</li></ul> | Preferred web form edit mode |  |
 | email | string | Email address |  |
 | first_name | string | First name | Y |
 | full_name | string | Full name | Y |
@@ -256,5 +260,6 @@ Or to view the JSON schema of one entity:
 | reviewer | array | Reviewer for departments |  |
 | -reviewer._id | string or integer | Department identifier |  |
 | scopusId | string or integer | Researcher Scopus identifier |  |
-| style |  <ul type="square"><li>ama</li><li>angewandte-chemie</li><li>apa</li><li>apa_indent</li><li>aps</li><li>bio1</li><li>chicago</li><li>default</li><li>dgps</li><li>frontiers</li><li>harvard1</li><li>ieee</li><li>lncs</li><li>mla</li><li>wels</li></ul> | Preferred citation style |  |
+| style | string | Preferred citation style |  |
 | super_admin | string or integer | Is this user a super admin? |  |
+
