@@ -22,8 +22,6 @@ Example import file for a 'local' account:
 ```(yaml)
 ---
 account_status: active
-account_type: local
-edit_mode: normal
 first_name: James
 last_name: Brown
 full_name: James, Brown
@@ -37,8 +35,6 @@ Example import file for an 'external' account:
 ```(yaml)
 ---
 account_status: active
-account_type: local
-edit_mode: normal
 first_name: James
 last_name: Brown
 full_name: James, Brown
@@ -51,8 +47,6 @@ style: apa
 At least following fields need to be provided (see [[Data schema]] for a complete list):
 
 * **account_status** : `active` | `inactive`
-* **account_type** : `local` | `external`
-* **edit_mode** : `normal` | `expert`
 * **first_name** : First name of the user
 * **last_name** : Last name of the user
 * **full_name** : Full name of the user (syntax: last_name, first_name)
@@ -71,7 +65,7 @@ field is present, then the existing records with that id will be overwritten.
 
 ### Configuration file
 
-When installing LibreCat a hard coded superuser account `einstein` is available. The configuration for this account is 
+When installing LibreCat a hard coded superuser account `einstein` is available. The configuration for this account is
 available in the `config/catmandu.local.yml` file. To add or change hardcoded users the `store` configuration for `builtin_users` needs to be edited:
 
 ```(yaml)
@@ -96,13 +90,13 @@ To keep the LibreCat author database up to date, at regular intervals user accou
 
 ```(bash)
 $ bin/librecat convert LDAP \
-           --host "ldaps://ldaps.ugent.be:636" 
+           --host "ldaps://ldaps.ugent.be:636"
            --search_base "ou=people,dc=ugent,dc=be"
            --search_filter "(objectclass=ugentEmployee)"
            to YAML > /tmp/users.yml
 ```
 
-Contact your local IT department to get the correct parameters and authorization for downloading a complete user database. The `user.yml` file contains too much data and doesn't have the correct fields to be imported into the LibreCat database. 
+Contact your local IT department to get the correct parameters and authorization for downloading a complete user database. The `user.yml` file contains too much data and doesn't have the correct fields to be imported into the LibreCat database.
 Also, to update the user database, new users should be added and existing users need to be updated. For this you need to merge the existing data with the processed LDAP records. Use the 'bin/librecat user export' command to get a YAML file of all users registered in the LibreCat database:
 
 ```(bash)
@@ -134,7 +128,7 @@ bin/librecat convert -v LDAP \
 ```
 
 The backslash (\) at the end of each line is used to increase the readability of this command. We authenticate against
-as special base with a password to get more LDAP permissions to download data. Then, against the 'ou=people,dc=ugent,dc=be' all records are requested that are about researchers. This 'search_filter' is a big Boolean OR statement saying: "give me 
+as special base with a password to get more LDAP permissions to download data. Then, against the 'ou=people,dc=ugent,dc=be' all records are requested that are about researchers. This 'search_filter' is a big Boolean OR statement saying: "give me
 ugentEmployee OR uzEmployee OR ...etc". The output is written as YAML to the file `/tmp/ldap.yml`.
 
 This `/tmp/ldap.yml` isn't in the correct format to be uploaded to the LibreCat author database. To fix this a Catmandu Fix script `/tmp/ldap.fix' need to be created like:
@@ -142,9 +136,6 @@ This `/tmp/ldap.yml` isn't in the correct format to be uploaded to the LibreCat 
 ```
 # Account Status
 add_field(r.account_status,'active')
-
-# Edit Mode
-add_field(r.edit_mode,'normal')
 
 # Citation style
 add_field(r.style,'apa')
@@ -179,9 +170,9 @@ This Fix can be executed as:
 $ bin/librecat convert YAML to YAML --fix /tmp/ldap.fix < /tmp/ldap.yml > /tmp/ldap_users.yml
 ```
 
-The `/tmp/ldap_users.yml` could be immediately imported into LibreCat using the 'bin/librecat user add' command. But, 
+The `/tmp/ldap_users.yml` could be immediately imported into LibreCat using the 'bin/librecat user add' command. But,
 first we are going to inactivate all users not in the `/tmp/ldap_users.yml` file. To do this you need the
-following steps. 
+following steps.
 
 First, export all current users:
 
