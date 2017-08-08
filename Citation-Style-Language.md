@@ -5,8 +5,8 @@ LibreCat ships with two approaches for displaying citation information. A simple
 ```yaml
 # config/citation.yml
 
-prefix:
-  _citation:
+_prefix:
+  citation:
 
 engine: {none|csl}
 template:
@@ -52,8 +52,8 @@ Say you want to add a new style (in this example: Annals of Physics) to your app
 ```yaml
 # config/citation.yml
 
-prefix:
-  _citation:
+_prefix:
+  citation:
 
 engine: {none|csl}
 template:
