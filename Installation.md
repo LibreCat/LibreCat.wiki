@@ -11,6 +11,7 @@ below assume a [CentOS](https://www.centos.org/) based installation.
 To be able to compile LibreCat and run the system some RPM packages are require, which can be installed
 with the 'yum' command:
 
+    # yum groupinstall "Development Tools"
     # yum install -y epel-release expat-devel expat openssl-devel openssl libxml2 libxml2-devel \
                      automake libxslt libxslt-devel gdbm gdbm-devel ImageMagick \
                      libgearman libgearman-devel gearmand java-1.7.0-openjdk
@@ -84,7 +85,7 @@ The LibreCat systems assumes a recent version of Perl installed on the system (v
 team in Bielefeld and Ghent use the [plenv](https://github.com/tokuhirom/plenv) Perl binary manager to install a very
 recent versions of Perl (version 5.20 or better). Follow the steps below to install plenv:
 
-Checkout and install plenv:
+Checkout and install plenv **not as root** but with a normal Unix account that will run the Librecat server:
 
     $ git clone https://github.com/tokuhirom/plenv.git ~/.plenv
     $ echo 'export PATH="$HOME/.plenv/bin:$PATH"' >> ~/.bash_profile
