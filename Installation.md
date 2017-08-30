@@ -101,7 +101,7 @@ LibreCat has many CPAN dependencies, they can be easiest installed using 'cpanm'
 
     $ plenv global 5.20.2
     $ plenv install-cpanm
-    $ cpanm Carton
+    $ cpanm Carton LWP::Protocol::https 
     $ plenv rehash
 
 ### Download and Compile
