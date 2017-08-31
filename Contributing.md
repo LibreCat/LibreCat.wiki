@@ -47,7 +47,7 @@ Here is the workflow for submitting a patch:
    done, push the branch to your fork:
 
        # ... commits ...
-       git push origin featuer_$name
+       git push origin feature_$name
 
    You are now ready to send a pull request.
 
