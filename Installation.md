@@ -70,6 +70,15 @@ It is important to tune the MySQL database for librecat applications. Here are s
     wait_timeout = 28800
     max_allowed_packet=100M
 
+It is very much recommended to create a large partition for the /tmp direcory (used for sorting and writing temporary files). To point the temporary directory to a new location use the `tmpdir` option in the `/etc/my.cnf` file:
+
+    tmpdir=/mnt/scratch/tmp
+
+Make sure this directory is writable by the mysql user. E.g.:
+
+    # chown root:root /mnt/scratch/tmp
+    # chmod 7777 /mnt/scratch/tmp 
+
 Restart the `mysql` service to make these configuration changes effective.
 
 ### Gearman
