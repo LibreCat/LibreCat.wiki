@@ -12,6 +12,10 @@ Confirmations
 
 # Preliminary topics for the meeting
 
+## Introduction
+- State of the project
+- Demos
+
 ## Organisational
 
 - Release manager: any volunteers for this job?
@@ -35,7 +39,9 @@ Confirmations
 
 # Location
 
+```
 Ghent University Library
 Van de Velde zaal
 Sint-Hubertusstraat 8
 9000 Gent
+```
