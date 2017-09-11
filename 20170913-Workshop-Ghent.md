@@ -34,10 +34,16 @@ Confirmations
   - I think we really need a frontend expertise (Koen)
   - we need a roadmap here: what to do first? (change icons to svg, or
   js refactoring, or new version of bootstrap or other framework, etc.)
-  
-- backend
+ 
+- Backend
   - gearman (how to check, if it's setup correctly)
   - storing records (see PR #301)
+
+- Named marked lists
+
+- Plugin functionality (add menu items,....)
+
+- Move all validation of records back to the server (no JS)
 
 # Location
 
