@@ -1,9 +1,13 @@
 # Introduction
 
-- In production: UniBielefeld, UGent, Lund
+- In production: 
+  - UniBielefeld (pre-github version)
+  - UGent (version of end 2016)
+  - Lund
 - Testing: 
-  - UGent: GREP
-  - Bielefeld: Paderborn, fachhochschule
+  - UGent: GREP (latest github code)
+  - Paderborn
+  - Fachhochschule ? Bielefeld
 
 
 # Agenda
