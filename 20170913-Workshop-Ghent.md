@@ -51,6 +51,8 @@ Confirmations
 
 - Faceted Search probs
 
+- New elastic search version ?
+
 # Location
 
 ```
