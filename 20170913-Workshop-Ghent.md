@@ -49,6 +49,8 @@ Confirmations
 
 - Shibboleth authentication 
 
+- Faceted Search probs
+
 # Location
 
 ```
