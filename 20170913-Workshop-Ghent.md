@@ -53,3 +53,7 @@ Van de Velde zaal
 Sint-Hubertusstraat 8
 9000 Gent
 ```
+
+# Notes
+
+<https://github.com/LibreCat/LibreCat/wiki/Notes-for-2017-09-13-meeting>
