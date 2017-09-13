@@ -47,6 +47,8 @@ Confirmations
 
 - ORCID development
 
+- Shibboleth authentication 
+
 # Location
 
 ```
