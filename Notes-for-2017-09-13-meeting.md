@@ -17,8 +17,8 @@
   - more tests
   - single sign-on / auth services
   - id management
-  - roles
-  - file store
+  - roles/permissions
+  - use new catmandu file store
 
 # Agenda
 
