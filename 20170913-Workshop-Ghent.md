@@ -1,6 +1,6 @@
 2019-09-13 13:00 -> 2019-09-14 17:00
  
-# Participans
+# Participants
 
 Confirmations
 
