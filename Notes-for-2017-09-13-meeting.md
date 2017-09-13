@@ -6,7 +6,7 @@
   - Lund
 - Testing: 
   - UGent: GREP (latest github code)
-  - Paderborn
+  - Paderborn (latest github code)
   - Fachhochschule ? Bielefeld
 
 
