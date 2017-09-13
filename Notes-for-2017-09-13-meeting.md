@@ -1,14 +1,24 @@
-# Introduction
+## State of affairs
 
 - In production: 
   - UniBielefeld (pre-github version)
   - UGent (version of end 2016)
   - Lund
+
 - Testing: 
   - UGent: GREP (latest github code)
   - Paderborn (latest github code)
   - Fachhochschule ? Bielefeld
+  - Göttingen project cancelled
 
+- Work in progress:
+  - index.sh (missing dummy data)
+  - refactor store logic
+  - more tests
+  - single sign-on / auth services
+  - id management
+  - roles
+  - file store
 
 # Agenda
 
