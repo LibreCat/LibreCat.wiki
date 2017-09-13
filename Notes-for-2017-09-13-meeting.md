@@ -20,7 +20,17 @@
   - roles/permissions
   - use new catmandu file store
 
-# Agenda
+
+## Testing
+
+Koen has been looking for a testing framework that can actually test user behaviour in a browser. Cypres.io <https://www.cypress.io/> has a clean way to express expected behaviour and automate the tests.
+
+
+
+
+
+
+# more Agenda
 
 ## Organisational
 
