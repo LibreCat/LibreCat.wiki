@@ -25,6 +25,7 @@ Confirmations
 ## Organisational
 
 - Release manager: any volunteers for this job?
+  - Patrick from October 2017 - October 2018
 
 - Are changes required concerning
   - bug tracking
