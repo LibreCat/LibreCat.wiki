@@ -49,6 +49,10 @@ $ prove -rl t/LibreCat/FileStore
 
 If you are using **Carton** then use `carton exec prove` instead of `prove`.
 
+# Fontend Testing
+
+See: https://github.com/LibreCat/LibreCat-Frontend-Tests
+
 ### Links on Perl testing
 - http://ovid.github.io/zen-of-test-suites/
 - http://kablamo.org/slides-perl-testing/#/
