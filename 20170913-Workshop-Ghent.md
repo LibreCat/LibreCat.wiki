@@ -32,6 +32,8 @@ Confirmations
   - feature requests
   - core functionalities
   - release cycle
+  - user group
+      * create a librecat-user@.... mail list
 
 ## Development
 
