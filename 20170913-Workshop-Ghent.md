@@ -17,6 +17,10 @@ Confirmations
 ## Introduction
 - State of the project
 - Demos
+   - GREP - Gent Repository : long term preservation repository for UGent scanned content (30TB)
+   - Cypress integration tests
+   - ORCID menus in Bielfeld
+   - Single Sign On
 
 ## Organisational
 
