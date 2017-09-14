@@ -61,6 +61,7 @@ Confirmations
 - Faceted Search probs
 
 - New elastic search version ?
+   * query language has changed: every part in LibreCat which use it (e.g. facets) need to be checked
 
 # Location
 
