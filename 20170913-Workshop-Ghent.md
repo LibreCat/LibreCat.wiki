@@ -45,7 +45,7 @@ Confirmations
 
 - Named marked lists
 
-- Plugin functionality (add menu items,....)
+- Plugin functionality (add menu items,....) { A special layer that can be made available as a GitHub repo }
     - ORCID plugin
     - ResearchData plugin
     - Awards plugin
