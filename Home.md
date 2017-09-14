@@ -32,6 +32,7 @@
   * [[Development Environment]]
   * [[Roadmap]]
   * [[Testing]]
+    * [[Frontend Testing]]
   * [[Workers]]
 * Events
   * [[20170913-Workshop-Ghent]]
