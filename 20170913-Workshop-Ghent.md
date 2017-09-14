@@ -46,6 +46,9 @@ Confirmations
 - Named marked lists
 
 - Plugin functionality (add menu items,....)
+    - ORCID plugin
+    - ResearchData plugin
+    - Awards plugin
 
 - Move all validation of records back to the server (no JS)
 
