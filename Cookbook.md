@@ -88,6 +88,14 @@ When changing the ElasticSearch schema it might me necessary to recreate the com
 $ ./index.sh reindex
 ```
 
+## Check ElasticSearch Index
+
+Display how ElasticSearch indexes are configured:
+
+```(bash)
+$ curl "http://localhost:9200/librecat" | catmandu convert JSON to YAML | less
+```
+
 ## Create a CSV list with all titles in the database
 
 We can extract the titles from the `backup` or `search` store:
