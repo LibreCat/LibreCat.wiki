@@ -52,6 +52,8 @@ Confirmations
 
 - Move all validation of records back to the server (no JS)
 
+- FileStore
+
 - ORCID development
 
 - Shibboleth authentication 
