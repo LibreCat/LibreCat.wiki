@@ -18,7 +18,7 @@ Confirmations
 - State of the project
 - Demos
    - GREP - Gent Repository : long term preservation repository for UGent scanned content (30TB)
-   - Cypress integration tests
+   - Cypress integration tests https://github.com/LibreCat/LibreCat-Frontend-Tests
    - ORCID menus in Bielfeld
    - Single Sign On
 
