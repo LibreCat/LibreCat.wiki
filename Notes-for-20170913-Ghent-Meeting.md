@@ -23,9 +23,9 @@
 
 ## Testing
 
-Koen has been looking for a testing framework that can actually test user behaviour in a browser. Cypres.io <https://www.cypress.io/> has a clean way to express expected behaviour and automate the tests.
+Koen has been looking for a testing framework that can actually test user behaviour in a browser efficiently. Cypres.io <https://www.cypress.io/> has a clean way to express expected behaviour and automate the tests.
 
-
+These tests will be available in a separate github repository.
 
 
 
