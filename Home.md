@@ -30,6 +30,7 @@
   * [[Communication]]
   * [[Contributing]]
   * [[Development Environment]]
+  * [[Release Management]]
   * [[Roadmap]]
   * [[Testing]]
   * [[Workers]]
