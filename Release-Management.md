@@ -1,12 +1,12 @@
 # Release Management
 
-Here are some notes for the release manager in charge.
+This document describes the necessary steps for releasing a new version of the LibreCat software.
 
 As described in [[Contributing]] all development happens in separate branches which get merged into the `dev` branch as soon as a feature has been completed or a bug has been fixed.
 
-In a certain point of time the release manager decides, by means of his own wisdom, to release a new version.
+At a certain point of time the release manager decides, by means of his own wisdom, to release a new version.
 
-The steps
+## Required steps
 
 1. Make sure that all tests pass on the `dev` branch: [![Build Status](https://travis-ci.org/LibreCat/LibreCat.svg?branch=dev)](https://travis-ci.org/LibreCat/LibreCat)
 
@@ -34,10 +34,10 @@ $ git tag -m"version 0.x.x" 0.x.x
 $ git push --tags origin master
 ```
 
-Go the the [repository's release page](https://github.com/LibreCat/LibreCat/releases) and create a new release. Just insert the notes form the Changes file here.
+7. Go the the [repository's release page](https://github.com/LibreCat/LibreCat/releases) and create a new release. Just insert the notes form the Changes file here.
 At this point the release is done.
 
-Finally, merge the master into dev:
+8. Finally, merge the master into dev:
 
 ```
 $ git checkout dev
