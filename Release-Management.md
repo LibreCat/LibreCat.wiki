@@ -2,7 +2,7 @@
 
 Here are some notes for the release manager in charge.
 
-As described [here](...) all development happens in separate branches which get merged into the `dev` branch as soon as a feature has been completed or a bug has been fixed.
+As described in [[Contributing]] all development happens in separate branches which get merged into the `dev` branch as soon as a feature has been completed or a bug has been fixed.
 
 In a certain point of time the release manager decides, by means of his own wisdom, to release a new version.
 
@@ -34,7 +34,7 @@ $ git tag -m"version 0.x.x" 0.x.x
 $ git push --tags origin master
 ```
 
-Go the the github release page (...) and create a new release. Just insert the notes form the Changes file here.
+Go the the [repository's release page](https://github.com/LibreCat/LibreCat/releases) and create a new release. Just insert the notes form the Changes file here.
 At this point the release is done.
 
 Finally, merge the master into dev:
