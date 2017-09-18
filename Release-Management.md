@@ -4,7 +4,7 @@
 
 @phochste
 
-## Steps
+## Introduction
 
 This document describes the necessary steps for releasing a new version of the LibreCat software.
 
