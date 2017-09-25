@@ -146,10 +146,11 @@ LibreCat needs some MySQL tables to store the publications. Create these tables 
     $ mysql -u root -p librecat_backup < devel/librecat_backup.sql
     $ mysql -u root -p librecat_metrics < devel/librecat_metrics.sql
 
-A basic setup of the ElasticSearch database can be created with the following commands:
+A basic setup of the database and ElasticSearch index with the provided sample data can be created with the following command:
 
-    $ ./index.sh drop
     $ ./index.sh create
+
+Note that this command will first delete all existing indices and then create an index named "librecat1" and an alias named "librecat" pointing to this index.
 
 All web forms are generated from the configuration file catmandu.forms.yml using the `generate forms` command:
 
