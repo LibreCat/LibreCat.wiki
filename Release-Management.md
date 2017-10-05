@@ -27,9 +27,9 @@ $ git merge dev
 
 There should not be any merge conflicts. If this happens anyway, resolve them and doublecheck this again by running the tests.
 
-4. Add notes to the Changes file. (The to see the changes run `git diff master` from the dev branch.)
+4. Add notes to the Changes file. (To see the changes run `git diff master` from the `dev` branch.)
 
-5. Add version number to the file `public/version.txt`
+5. Add the next version number to the file `public/version.txt`
 
 6. Run the git commands:
 
@@ -37,13 +37,20 @@ There should not be any merge conflicts. If this happens anyway, resolve them an
 $ git add Changes public/version.txt
 $ git commit -m"bump version"
 $ git tag -m"version 0.x.x" 0.x.x
+
+(
+# In case of an major release choose a cute cat {name} and run
+$ git tag -m"major release {name}" {name}
+)
+
 $ git push --tags origin master
 ```
+**Remark:** Probably, steps `5` and `6` can be automated (e.g. `make release`) 
 
 7. Go the the [repository's release page](https://github.com/LibreCat/LibreCat/releases) and create a new release. Just insert the notes form the Changes file here.
 At this point the release is done.
 
-8. Finally, merge the master into dev:
+8. Finally, merge the `master` branch back into `dev`:
 
 ```
 $ git checkout dev
