@@ -39,7 +39,7 @@ $ cd /opt/librecat-nora
 $ bash IMPORT-FELIX
 ```
 
-Move all your **file_store* directory to the new location. Or, change the `config/files.yml` directory pointing to the files data.
+Move all your **file_store** directories to the new location. Or, change the `config/files.yml` directory pointing to the files data.
 
 Don't forget to edit the `/etc/init.d/librecat` and `/etc/init.d/librecat-workers` paths to point to the new **Nora** installation and restart the website, workers and crontab scripts (need *root* privileges):
 
