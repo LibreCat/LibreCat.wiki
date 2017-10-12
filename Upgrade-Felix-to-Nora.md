@@ -32,6 +32,15 @@ $ cd /opt/librecat-nora
 $ ./index.sh drop_all
 ```
 
+With root privileges stop the ElasticSearch index and remove the complete index:
+
+```
+# /etc/init.d/elasticsearch stop
+# cd /var/lib/elasticsearch/elasticsearch
+# rm -rf nodes
+# /etc/init.d/elasticsearch start
+```
+
 And then import the data from the **Felix** installation
 
 ```
