@@ -1,6 +1,6 @@
 
-LibreCat is still under heavy development. In the next months, until September 1st 2016, the development teams
-will work towards a first release of the software. Until that date it is advised to install the 
+LibreCat is still under heavy development. The development teams
+are working towards a first release of the software. Until that date it is advised to install the 
 'dev' branch of LibreCat available at: https://github.com/LibreCat/LibreCat/tree/dev
 
 Follow the installation steps below to install the first pre-release of LibreCat. The installation steps
