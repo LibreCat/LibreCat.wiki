@@ -25,6 +25,7 @@
   * [[Audit messages]]
 * [[Deployment]]
 * [[Upgrade]]
+  * [[Upgrade-Felix-to-Nora]]
 * [[Cookbook]]
 * Developer's Documentation
   * [[Communication]]
