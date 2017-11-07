@@ -39,7 +39,7 @@ $ git commit -m"bump version"
 $ git tag -m"version 0.x.x" 0.x.x
 
 (
-# In case of an major release choose a cute cat {name} and run
+# Additionally, in case of an major release choose a cute cat {name} and run
 $ git tag -m"major release {name}" {name}
 )
 
