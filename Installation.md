@@ -14,7 +14,7 @@ with the 'yum' command:
 ### ElasticSearch
 
 An ElasticSearch 1.X version needs to be available on the system. At this time of writing ElasticSearch 2.X
-isn't yet supporter (due to changes in the REST API and handling of facets). Follow the steps below to add
+isn't yet supported (due to changes in the REST API and handling of facets). Follow the steps below to add
 ElasticSearch 1.7 on your server:
 
 Run the following command to import the Elasticsearch public GPG key into rpm:
