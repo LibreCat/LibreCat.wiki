@@ -14,27 +14,32 @@ with the 'yum' command:
 
 ### ElasticSearch
 
+An ElasticSearch 1.X version needs to be available on the system. At this time of writing ElasticSearch 2.X, 5.X, 6.X
+isn't yet supported (due to changes in the REST API and handling of facets). Follow the steps below to add
+ElasticSearch 1.7 on your server:
+
 Run the following command to import the Elasticsearch public GPG key into rpm:
 
-    # rpm --import https://artifacts.elastic.co/GPG-KEY-elasticsearch
+    # rpm --import http://packages.elastic.co/GPG-KEY-elasticsearch
 
 Create a new yum repository for ElasticSearch:
 
-    # cat > /etc/yum.repos.d/elasticsearch.repo <<EOF
-    name=Elasticsearch repository for 5.x packages
-    baseurl=https://artifacts.elastic.co/packages/5.x/yum
+    # cat > /etc/yum.repos.d/elasticsearch-1.7.repo <<EOF
+    [elasticsearch-1.7]
+    name=Elasticsearch repository for 1.7.x packages
+    baseurl=http://packages.elastic.co/elasticsearch/1.7/centos
     gpgcheck=1
-    gpgkey=https://artifacts.elastic.co/GPG-KEY-elasticsearch
+    gpgkey=http://packages.elastic.co/GPG-KEY-elasticsearch
     enabled=1
-    autorefresh=1
-    type=rpm-md
     EOF
 
 And install the package:
 
     # yum -y install elasticsearch
 
-Edit `/etc/elasticsearch/elasticsearch.yml` set `network.host` to `localhost`.
+Add the ICU sorting and collations plugin:
+
+    # /usr/share/elasticsearch/bin/plugin install elasticsearch/elasticsearch-analysis-icu/2.7.0
 
 Make sure the ElasticSearch service starts at boot time and is up and running:
 
