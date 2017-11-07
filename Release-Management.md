@@ -35,7 +35,7 @@ There should not be any merge conflicts. If this happens anyway, resolve them an
 
 ```
 $ git add Changes public/version.txt
-$ git commit -m"bump version"
+$ git commit -a -m"bump version"
 $ git tag -m"version 0.x.x" 0.x.x
 
 (
