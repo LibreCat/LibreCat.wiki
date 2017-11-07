@@ -13,7 +13,7 @@ with the 'yum' command:
 
 ### ElasticSearch
 
-An ElasticSearch 1.X version needs to be available on the system. At this time of writing ElasticSearch 2.X
+An ElasticSearch 1.X version needs to be available on the system. At this time of writing ElasticSearch 2.X, 5.X, 6.X
 isn't yet supported (due to changes in the REST API and handling of facets). Follow the steps below to add
 ElasticSearch 1.7 on your server:
 
