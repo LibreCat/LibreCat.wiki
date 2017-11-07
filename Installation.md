@@ -1,5 +1,5 @@
 Follow the installation steps below to install the first release of LibreCat. The installation steps
-below assume a [CentOS 6](https://www.centos.org/) based installation. 
+below assume a [CentOS 6](https://www.centos.org/) based installation. For hints on CentOS 7 see [[Installation-(CentOS7)]].
 
 ### Prereqs
 
