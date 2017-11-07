@@ -3,7 +3,7 @@ suite of command line tools available to help in this task. When installing Libr
 in the databases with the 'index.sh' command:
 
     $ cd ${HOME}/LibreCat
-    $ ./index.sh create
+    $ ./index.sh demo
 
 Using the command line tool 'bin/librecat' these records can be listed and inspected:
 
