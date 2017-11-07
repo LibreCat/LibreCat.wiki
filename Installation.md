@@ -1,9 +1,4 @@
-
-LibreCat is still under heavy development. The development teams
-are working towards a first release of the software. Until that date it is advised to install the 
-'dev' branch of LibreCat available at: https://github.com/LibreCat/LibreCat/tree/dev
-
-Follow the installation steps below to install the first pre-release of LibreCat. The installation steps
+Follow the installation steps below to install the first release of LibreCat. The installation steps
 below assume a [CentOS 6](https://www.centos.org/) based installation. 
 
 ### Prereqs
