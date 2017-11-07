@@ -44,7 +44,7 @@ Add the ICU sorting and collations plugin:
 Make sure the ElasticSearch service starts at boot time and is up and running:
 
     # /bin/systemctl daemon-reload
-    # /bin/systemctl enable elasticsearch.servive
+    # /bin/systemctl enable elasticsearch.service
     # /bin/systemctl start elasticsearch.service
 
 ### MySQL
