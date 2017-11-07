@@ -34,6 +34,8 @@ And install the package:
 
     # yum -y install elasticsearch
 
+Edit `/etc/elasticsearch/elasticsearch.yml` set `network.host` to `localhost`.
+
 Make sure the ElasticSearch service starts at boot time and is up and running:
 
     # /bin/systemctl daemon-reload
