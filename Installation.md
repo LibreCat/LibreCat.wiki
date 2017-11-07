@@ -142,13 +142,11 @@ And reload your profile:
 LibreCat needs some MySQL tables to store the publications. Create these tables with the Mysql 'root' password created above:
 
     $ mysql -u root -p < devel/mysql.sql
-    $ mysql -u root -p librecat_system < devel/librecat_system.sql
-    $ mysql -u root -p librecat_backup < devel/librecat_backup.sql
-    $ mysql -u root -p librecat_metrics < devel/librecat_metrics.sql
+    $ mysql -u root -p librecat_main < devel/librecat_main.sql
 
 A basic setup of the database and ElasticSearch index with the provided sample data can be created with the following command:
 
-    $ ./index.sh create
+    $ ./index.sh demo
 
 Note that this command will first delete all existing indices and then create an index named "librecat1" and an alias named "librecat" pointing to this index.
 
