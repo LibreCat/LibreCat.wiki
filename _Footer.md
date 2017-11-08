@@ -1,1 +1,1 @@
-![Logo](http://librecat.org/assets/img/librecat.png)
+Visit our demo version: http://demo.librecat.org/
