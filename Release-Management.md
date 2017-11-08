@@ -28,6 +28,7 @@ $ git merge dev
 There should not be any merge conflicts. If this happens anyway, resolve them and doublecheck this again by running the tests.
 
 4. Add notes to the Changes file. (To see the changes run `git diff master` from the `dev` branch.)
+   Manually change the {{$NEXT}}
 
 5. Add the next version number to the file `public/version.txt`
 
