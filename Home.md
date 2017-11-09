@@ -24,6 +24,8 @@
   * [[Add/Change Applications]]
   * [[Audit messages]]
 * [[Deployment]]
+  * [[Deployment (CentOS6)]]
+  * [[Deployment (CentOS7)]]
 * [[Upgrade]]
   * [[Upgrade Felix to Nora]]
 * [[Cookbook]]
