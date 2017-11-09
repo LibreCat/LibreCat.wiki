@@ -11,6 +11,7 @@ This service description will use `etc/librecat.initd` to start and stop the ser
 To install and enable the service use the appropiate `systemctl` commands:
 
 ```
+# systemctl daemon-reload
 # systemctl enable librecat.service
 # systemctl start librecat.service
 # systemctl status librecat.service
@@ -27,6 +28,7 @@ This service description will use `etc/librecat-workers.initd` to start and stop
 To install and enable the service use the appropiate `systemctl` commands:
 
 ```
+# systemctl daemon-reload
 # systemctl enable librecat-workers.service
 # systemctl start librecat-workers.service
 # systemctl status librecat-workers.service
