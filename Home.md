@@ -1,6 +1,6 @@
 ## Table of contents
 
-* [[Installation]]
+* Installation
   * [[Installation (CentOS6)]]
   * [[Installation (CentOS7)]]
 * [[Architecture]]
