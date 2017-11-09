@@ -23,7 +23,7 @@
   * [[Add/Change OAI SRU | Add-Change--OAI--SRU]]
   * [[Add/Change Applications]]
   * [[Audit messages]]
-* [[Deployment]]
+* Deployment
   * [[Deployment (CentOS6)]]
   * [[Deployment (CentOS7)]]
 * [[Upgrade]]
