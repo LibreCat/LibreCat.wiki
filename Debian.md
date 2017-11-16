@@ -1,17 +1,23 @@
 This following steps will guide you through the system requirements on **Debian Stretch**
 
-### System Requirements WIP!!!
+### System Requirements
 
 To be able to compile LibreCat and run the system some packages are require, which can be installed
-with the '`apt` command:
+with the `apt` command.
+
 
 ```bash
 $ wget -qO - https://artifacts.elastic.co/GPG-KEY-elasticsearch | sudo apt-key add -
+
 $ echo "deb http://packages.elastic.co/elasticsearch/1.7/debian stable main" | sudo tee -a /etc/apt/sources.list.d/elasticsearch.list
+
 $ sudo apt update && sudo apt upgrade -y
-$ sudo apt install -y libapparmor1 ca-certificates software-properties-common build-essential ca-certificates \
-        wget gcc make xz-utils git imagemagick libexpat1-dev libssl-dev libxml2-dev libxslt1-dev libgdbm-dev \
-        zlib1g-dev curl telnet cpanminus openjdk-7-jre elasticsearch gearman gearman-server gearman-tools libgearman-de
+
+$ sudo apt install -y libapparmor1 ca-certificates software-properties-common \
+        build-essential ca-certificates wget gcc make xz-utils git imagemagick \
+        libexpat1-dev libssl-dev libxml2-dev libxslt1-dev libgdbm-dev \
+        zlib1g-dev curl telnet cpanminus openjdk-7-jre elasticsearch gearman \
+        gearman-server gearman-tools libgearman-de
 ```
 
 ### ElasticSearch
@@ -40,7 +46,7 @@ Install the MySQL database and set an administrative password:
 
 Reset the 'root' password for MariaDB. Don't remove the 'anonymous' user. Disallow remote 'root' login. Don't remove the 'test' database. Reload the privileges table.
 
-It is important to tune the MySQL database for librecat applications. Here are some recommended settings for MySQL that need to be added to the `[mysqld]` section of the `/etc/my.cnf` file:
+It is important to tune the MySQL database for LibreCat applications. Here are some recommended settings for MySQL that need to be added to the `[mysqld]` section of the `/etc/my.cnf` file:
 
     key_buffer_size=1024M
     query_cache_size=50M
