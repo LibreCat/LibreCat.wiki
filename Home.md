@@ -3,6 +3,7 @@
 * Installation
   * [[Installation (CentOS6)]]
   * [[Installation (CentOS7)]]
+  * [[Debian]]
 * [[Architecture]]
 * [[Configuration]]
 * Import
