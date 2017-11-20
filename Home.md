@@ -29,8 +29,9 @@
 * Deployment
   * [[Deployment (CentOS6)]]
   * [[Deployment (CentOS7)]]
-* [[Upgrade]]
+* Upgrade
   * [[Upgrade Felix to Nora]]
+  * [[Upgrade Dev Environment]]
 * [[Cookbook]]
 * Developer's Documentation
   * [[Communication]]
