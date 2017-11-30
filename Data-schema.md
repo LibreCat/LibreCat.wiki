@@ -9,7 +9,7 @@ Or to view the JSON schema of one entity:
     $ bin/librecat schemas get publication
 
 
-{*Generated on Mon Jul  3 13:20:53 2017 by 'bin/librecat schemas markdown'*}
+{*Generated on Thu Nov 30 13:27:18 2017 by 'bin/librecat schemas markdown'*}
 
 ## department
 
@@ -142,6 +142,7 @@ Or to view the JSON schema of one entity:
 | intvolume | string | ??? |  |
 | ipc | string or integer | International patent classification |  |
 | ipn | string or integer | Patent publication number |  |
+| isi | string or integer | Flag of ISI/WoS |  |
 | issue | string or integer | Issue number |  |
 | jel | array | Journal of Economic Literature Classification |  |
 | keyword | array | Keywords |  |
@@ -149,6 +150,9 @@ Or to view the JSON schema of one entity:
 | -language.iso | string |  |  |
 | link | string | URL to resource |  |
 | locked | string or integer | Flag of locked for editing (except for admins) |  |
+| main_file_link | object |  |  |
+| -main_file_link.open_access | integer | Is external fulltext open access (1) or not (0)? |  |
+| -main_file_link.url | string | Link to external source for fulltext |  |
 | message | string or integer | Notes, comments about this record |  |
 | msc_class | array | Mathematics Subject Classification |  |
 | nasc | array | NASC Seed Stock ID |  |
@@ -158,6 +162,7 @@ Or to view the JSON schema of one entity:
 | pacs_class | array | Physics and Astronomy Classification Scheme |  |
 | page | string or integer | Page number |  |
 | place | string | Place of publication |  |
+| pmid | string or integer | Flag of PubMed |  |
 | popular_science | string or integer | Flag of popular science |  |
 | project | array | Related projects |  |
 | -project._id | string | Project identifier | Y |
@@ -224,7 +229,7 @@ Or to view the JSON schema of one entity:
 | name | string | Name of research group | Y |
 | start_date | string | The research group's starting date |  |
 
-## researcher
+## user
 
 | machine name | data type | description | mandatory |
 | --- | --- | --- | --- |
@@ -242,15 +247,18 @@ Or to view the JSON schema of one entity:
 | department | array | Department |  |
 | -department._id | string or integer | Department identifier |  |
 | email | string | Email address |  |
+| ext_institution | string | External Institution |  |
 | first_name | string | First name | Y |
 | full_name | string | Full name | Y |
+| github | string or integer | Researcher github ID |  |
 | googleScholar | string or integer | Researcher Google Scholar identifier |  |
 | inspire | string or integer | Researcher Inspire identifier |  |
 | last_name | string | Last name | Y |
 | login | string (^\S+$) | Login name |  |
-| old_first_name | string | Older First name |  |
-| old_full_name | string | Older Full name |  |
-| old_last_name | string | Older Last name |  |
+| old_name | array |  |  |
+| -old_name.first_name | string | Older first name |  |
+| -old_name.full_name | string | Older full name |  |
+| -old_name.last_name | string | Older last name |  |
 | orcid | string or integer | Researcher ORCID identifier |  |
 | password | string (^\S+$) | Password |  |
 | photo | string | Researcher photo URL |  |
@@ -262,4 +270,3 @@ Or to view the JSON schema of one entity:
 | scopusId | string or integer | Researcher Scopus identifier |  |
 | style | string | Preferred citation style |  |
 | super_admin | string or integer | Is this user a super admin? |  |
-
