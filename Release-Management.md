@@ -56,6 +56,7 @@ At this point the release is done.
 ```
 $ git checkout dev
 $ git merge master
+$ git push
 ```
 
 Congrats! You have released a new version.
