@@ -110,6 +110,8 @@ LibreCat has many CPAN dependencies, they can be easiest installed using 'cpanm'
 
 ### Download and Compile
 
+Download the latest version from https://github.com/LibreCat/LibreCat/releases or get the latest version via Git:
+
     $ git clone https://github.com/LibreCat/LibreCat.git
 
 In the 'librecat' directory the 'carton' command can now be executed to download all CPAN dependencies as listed in the 'cpanfile':
