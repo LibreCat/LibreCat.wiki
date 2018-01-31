@@ -32,7 +32,6 @@ $ bin/librecat department add /tmp/department.yml
 An alternative method is to to create the directory tree by hand using a special tree YAML file which looks like this:
 
 ```(YAML)
-# Tree.yml
 ---
 tree:
   GUK:
