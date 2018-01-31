@@ -37,7 +37,7 @@ There should not be any merge conflicts. If this happens anyway, resolve them an
 ```
 $ git add Changes public/version.txt
 $ git commit -a -m"bump version"
-$ git tag -m"version 0.x.x" 0.x.x
+$ git tag -m"version 1.x.x" 1.x.x
 
 (
 # Additionally, in case of an major release choose a cute cat {name} and run
