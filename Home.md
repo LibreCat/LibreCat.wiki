@@ -29,6 +29,8 @@
 * Deployment
   * [[Deployment (CentOS6)]]
   * [[Deployment (CentOS7)]]
+* Next Generation Repository
+  * [[Signposting]]
 * Upgrade
   * [[Upgrade Felix to Nora]]
   * [[Upgrade Dev Environment]]
