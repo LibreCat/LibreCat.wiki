@@ -26,6 +26,16 @@ in the main LibreCat installation.
 One of the files that could be placed in a local `config` directory using the 'Layers' feature is `config/catmandu.local.yml`:
 
     $ cd ${HOME}/LibreCat
-    $ cp config/catmandu.local.yml-example /opt/librecat-myorg/config
+    $ cp config/catmandu.local.yml-example /opt/librecat-myorg/config/catmandu.local.yml
     
-And use from now on only the `/opt/librecat-myorg` for all local settings.
+All the configuration parameters in `/opt/librecat-myorg/config/catmandu.local.yml` have now preference over
+parameters defined in any of the `${HOME}/LibreCat/config` files.
+
+When you need local changes to the OAI-PMH and SRU settings, then the main `config.yml` file needs to be copied
+to the local layer:
+
+    $ cd ${HOME}/LibreCat
+    $ cp config/config.yml /opt/librecat-myorg/config.yml
+
+When using a local `config.yml`, then make sure the LibreCat startup scripts (hint: `etc/librecat.initd`) are
+edited and have a correct `LIBRECAT_LAYERS` environmental variable (See: [[Deployment (CentOS6)]] for details).
