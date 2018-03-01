@@ -33,6 +33,7 @@
   * [[Signposting]]
 * Upgrade
   * [[Upgrade Felix to Nora]]
+  * [[Upgrade Master Installation]]
   * [[Upgrade Dev Environment]]
 * [[Cookbook]]
 * Developer's Documentation
