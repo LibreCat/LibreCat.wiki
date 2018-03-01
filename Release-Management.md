@@ -22,6 +22,7 @@ At a certain point of time the release manager decides, by means of his own wisd
 
 ```
 $ git checkout master
+$ git pull
 $ git merge dev
 ```
 
