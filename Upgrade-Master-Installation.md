@@ -21,7 +21,7 @@ Check the 'catmandu.local.yml-example' file for any new configuration options th
 
 Check the `layers.yml` file and point it to your local [[Layer | Layers]].
 
-Restart the workers to provide the them the most recent code updates
+Restart the workers to provide the them the most recent code updates:
 
     $ bin/librecat queue stop
     $ bin/librecat queue start
