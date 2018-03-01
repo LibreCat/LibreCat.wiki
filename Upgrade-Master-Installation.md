@@ -17,7 +17,7 @@ The department display on the public website can be recreated with the `generate
 
     $ bin/librecat generate departments
 
-Check the 'catmandu.local.yml-example' file for any new configuration options that need to added your 'catmandu.local.yml' file.
+Check the 'catmandu.local.yml-example' file for any new configuration options that need to added your local (layer) 'catmandu.local.yml' file.
 
 Check the `layers.yml` file and point it to your local [[Layer | Layers]].
 
