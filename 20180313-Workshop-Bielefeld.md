@@ -1,3 +1,14 @@
+# Organisational Details
+
+## Date
+ 
+
+## Location
+Bielefeld University, X Building , Room F1-222 (see http://www.uni-bielefeld.de/orientierung/Wegweiser.pdf)
+
+## Social Event
+tba.
+
 # Participants
 
 * Patrick Hochstenbach
@@ -7,24 +18,39 @@
 * Jochen Schirrwagen
 * Vitali Peil
 
-## Location
-
-
 # Preliminary topics for the meeting
 
-## State of the project
+## Tuesday
 
+### State of the project
 
-## Next generation repositories
+* Technical Developments
+* 
 
-* Support of SWORD protocol?
+### Next generation repositories
+
+* SWORDv3: 
 * JSON-LD in frontdoors
+* Signposting
+* ResourceSync
 
-## LibreCat-CRIS interaction
+### LibreCat-CRIS interaction
 
 
-## Community
+### Community
 
 Basic question: **How to attract more users and more developers to this project?**
+
+* Marketing
+
+* Installation
+
+* Hosting services
+
+
+## Wednesday
+
+* ORCID layer
+* hacking current issues
 
 
