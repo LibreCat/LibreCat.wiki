@@ -25,7 +25,9 @@ tba.
 ### State of the project
 
 * Technical Developments
-* 
+* General coding practices
+   * For every module there should at least be one Test (even for only use/require)
+   * When custom fixes are created: at least a short POD documentation what it does
 
 ### Next generation repositories
 
@@ -33,9 +35,13 @@ tba.
 * JSON-LD in frontdoors
 * Signposting
 * ResourceSync
+* Separation of frontend and backend
+* Rewriting of Templates to make it much easier to add new fields
+* GDPR
 
 ### LibreCat-CRIS interaction
 
+* API to enrich publications (e.g. an external system wants link a publication to a project)
 
 ### Community
 
