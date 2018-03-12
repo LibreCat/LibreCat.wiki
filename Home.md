@@ -45,6 +45,7 @@
   * [[Testing]]
   * [[Workers]]
 * Events
+  * [[20180313-Workshop-Bielefeld]]
   * [[20170913-Workshop-Ghent]]
   * [[20170124-Workshop-Göttingen]]
   * [[20160921-Workshop-Bielefeld]]
