@@ -7,7 +7,8 @@
 Bielefeld University, X Building , Room F1-222 (see http://www.uni-bielefeld.de/orientierung/Wegweiser.pdf)
 
 ## Social Event
-tba.
+
+7pm at [Pepper's](https://www.google.de/maps/place/Pepper's/@52.0201096,8.5325725,17z/data=!3m1!4b1!4m5!3m4!1s0x47ba3d1af69fd65b:0xbb51a62ee5bb3bf1!8m2!3d52.0201096!4d8.5347612)
 
 # Participants
 
@@ -31,12 +32,13 @@ tba.
 
 ### Next generation repositories
 
-* SWORDv3: 
+* SWORDv3 
 * JSON-LD in frontdoors
 * Signposting
 * ResourceSync
 * Separation of frontend and backend
 * Rewriting of Templates to make it much easier to add new fields
+  * or use zenodo-like forms
 * GDPR
 
 ### LibreCat-CRIS interaction
@@ -51,12 +53,13 @@ Basic question: **How to attract more users and more developers to this project?
 
 * Installation
 
-* Hosting services
+* Hosting services?
 
 
 ## Wednesday
 
-* ORCID layer
-* hacking current issues
+* puglish ORCID layer on github
+* hacking on current issues
+* SSO features
 
 
