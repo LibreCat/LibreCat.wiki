@@ -26,11 +26,21 @@ Bielefeld University, X Building , Room F1-222 (see http://www.uni-bielefeld.de/
 ### State of the project
 
 * Technical Developments
+  * improve test coverage (**call for action**)
+  * make small pull requests
+  * 
+* Current installations
+  * Biblio at UGhent
+  * dark archive systemt GREP at UGhent
+  * PUB at UBielefeld
+  * RIS at UPaderborn
+  * installation at IST Austria
+
 * General coding practices
    * For every module there should at least be one Test (even for only use/require)
      * see commit https://github.com/LibreCat/LibreCat/commit/8e06d87612aae762fb988db8042f76d1ba2301b7
    * Fill new test files with life
-   * When custom fixes are created: at least a short POD documentation what it does
+   * When custom fixes are created: at least a short POD documentation what it does (see https://github.com/LibreCat/LibreCat/issues/413)
 
 ### Next generation repositories
 
