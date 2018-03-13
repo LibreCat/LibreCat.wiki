@@ -28,6 +28,8 @@ Bielefeld University, X Building , Room F1-222 (see http://www.uni-bielefeld.de/
 * Technical Developments
 * General coding practices
    * For every module there should at least be one Test (even for only use/require)
+     * see commit https://github.com/LibreCat/LibreCat/commit/8e06d87612aae762fb988db8042f76d1ba2301b7
+   * Fill new test files with life
    * When custom fixes are created: at least a short POD documentation what it does
 
 ### Next generation repositories
