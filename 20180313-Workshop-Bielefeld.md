@@ -39,7 +39,7 @@ Bielefeld University, X Building , Room F1-222 (see http://www.uni-bielefeld.de/
 * Separation of frontend and backend
 * Rewriting of Templates to make it much easier to add new fields
   * or use zenodo-like forms
-* GDPR
+* GDPR (see https://www.smashingmagazine.com/2018/02/gdpr-for-web-developers/)
 
 ### LibreCat-CRIS interaction
 
