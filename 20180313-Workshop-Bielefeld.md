@@ -42,6 +42,9 @@ Bielefeld University, X Building , Room F1-222 (see http://www.uni-bielefeld.de/
   * improve test coverage (**call for action**)
   * make **small** pull requests 
 
+* Features request
+  * shopping cart functionality
+
 ### Next generation repositories
 
 * SWORDv3 
