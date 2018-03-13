@@ -52,6 +52,7 @@ Bielefeld University, X Building , Room F1-222 (see http://www.uni-bielefeld.de/
 * JSON-LD in frontdoors
 * Signposting
 * ResourceSync
+* COUNTER statistics
 * Separation of frontend and backend
 * Rewriting of Templates to make it much easier to add new fields
   * or use zenodo-like forms
