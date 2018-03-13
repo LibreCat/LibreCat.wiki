@@ -44,6 +44,7 @@ Bielefeld University, X Building , Room F1-222 (see http://www.uni-bielefeld.de/
 
 * Features request
   * shopping cart functionality
+  * connection https://osf.io
 
 ### Next generation repositories
 
