@@ -41,6 +41,20 @@ Lists all audit records. Optional provide a record id
 bin/librecat audit list [<record-id>]
 ```
 
+### config: view the librecat configuration 
+
+View the complete merge librecat configuration files as a JSON output:
+
+```
+bin/librecat config
+```
+
+View only the default_facets setting:
+
+```
+bin/librecat config --fix 'retain(default_facets)'
+```
+
 ### department: manage librecat departments
 
 Lists all department records. Optional provide a CQL query
@@ -71,6 +85,103 @@ bin/librecat department delete <id>
 Validate the content of a import YAML file, and report any errors.
 ```
 bin/librecat department valid <FILE>
+```
+### file_store: manage librecat file stores
+
+A file store is the place where uploaded files are places. Each record can have a container for one of more files.
+
+Lists containers.
+```
+bin/librecat file_store list [recursive]
+```
+
+Retrieves a containers or a in a container file by its identifier.
+```
+bin/librecat file_store get <key> [<file>]
+```
+
+Adds a new file to a container specified by the container id and path to the file.
+```
+bin/librecat file_store add <key> <file>
+```
+
+Deletes a file from a container.
+```
+bin/librecat file_store delete <key> <file>
+```
+
+Purges the container.
+```
+bin/librecat file_store purge <key>
+```
+
+Exports container to a zip file.
+```
+bin/librecat file_store export <key> <zip>
+```
+
+Imports a container from a zipped file.
+```
+bin/librecat file_store import <key> <zip>
+```
+
+Stores a thumbnail for a file
+```
+bin/librecat file_store thumbnail <key> <file>
+```
+
+Options:
+* `-?`, `-h`, `--help` print a usage screen
+* `--store STR` specify store name
+* `--file_store STR` store class
+* `--file_opt KEY=STR...` store options
+* `--tmp_dir STR` specify a temporary directory
+* `--zip STR` zipper
+* `--unzip STR` unzipper
+
+## generate: create HTML forms
+
+Generate forms is the command to build all the HTML forms from field templates. Using all definitions in the configuration file `config/forms.yml` the templates in:
+
+* `views/backend/generator`
+* `views/admin/generator`
+
+will be transformed into templates in:
+
+* `views/backend/forms`
+* `views/admin/forms`
+
+When there are changes in the `config/forms.yml` or the `generator` templates, then the `bin/generate_forms.pl` command needs to be executed to regenerate all forms:
+
+```
+$ bin/librecat generate forms
+[/opt/librecat-ugent/views/backend/forms]
+Generating /opt/librecat-ugent/views/backend/forms/dissertation.tt
+Generating /opt/librecat-ugent/views/backend/forms/expert/dissertation.tt
+.
+{snip}
+.
+Generating /opt/librecat-ugent/views/backend/forms/expert/journal_article.tt
+Generating /opt/librecat-ugent/views/backend/forms/book_chapter.tt
+Generating /opt/librecat-ugent/views/backend/forms/expert/book_chapter.tt
+[/opt/librecat-ugent/views/admin/forms]
+Generating /opt/librecat-ugent/views/admin/forms/edit_project page
+Generating /opt/librecat-ugent/views/admin/forms/edit_department page
+Generating /opt/librecat-ugent/views/admin/forms/edit_research_group page
+Generating /opt/librecat-ugent/views/admin/forms/edit_account page
+Generating /opt/librecat-ugent/views/admin/forms/edit_award page
+```
+
+### id: view and set the LibreCat publication identifier generator
+
+Show the identifier for the next added publication
+```
+bin/librecat id get
+```
+
+Set the identifier for the next added publication
+```
+bin/librecat id set <...>
 ```
 
 ### project: manage librecat projects
@@ -171,74 +282,21 @@ This file needs to be uploaded using the `librecat publication files` command.
 bin/librecat publication embargo update embargo_update.yml
 ```
 
-### file_store: manage librecat file stores
+### queue: view the job queue status
 
-A file store is the place where uploaded files are places. Each record can have a container for one of more files.
-
-Lists containers.
+Show the job queue status
 ```
-bin/librecat file_store list [recursive]
+bin/librecat queue status
 ```
 
-Retrieves a containers or a in a container file by its identifier.
+Start all background workers
 ```
-bin/librecat file_store get <key> [<file>]
-```
-
-Adds a new file to a container specified by the container id and path to the file.
-```
-bin/librecat file_store add <key> <file>
+bin/librecat queue start
 ```
 
-Deletes a file from a container.
+Stop all background workers
 ```
-bin/librecat file_store delete <key> <file>
-```
-
-Purges the container.
-```
-bin/librecat file_store purge <key>
-```
-
-Exports container to a zip file.
-```
-bin/librecat file_store export <key> <zip>
-```
-
-Imports a container from a zipped file.
-```
-bin/librecat file_store import <key> <zip>
-```
-
-Stores a thumbnail for a file
-```
-bin/librecat file_store thumbnail <key> <file>
-```
-
-Options:
-* `-?`, `-h`, `--help` print a usage screen
-* `--store STR` specify store name
-* `--file_store STR` store class
-* `--file_opt KEY=STR...` store options
-* `--tmp_dir STR` specify a temporary directory
-* `--zip STR` zipper
-* `--unzip STR` unzipper
-
-### schema: list JSON validation schemas in use
-
-Lists all JSON schemas available.
-```
-bin/librecat schema list
-```
-
-View the JSON schema for for document type.
-```
-bin/librecat schema get <document_type>
-```
-
-Generte a Markdown documentation table for the JSON schema.
-```
-bin/librecat schema markdown
+bin/librecat queue stop
 ```
 
 ### user: manage librecat users
@@ -305,65 +363,3 @@ Options:
 * `--pid-dir STR`
 * `--workers INT` sets the number of workers
 * `--supervise`
-
-### queue: view the job queue status
-
-Show the job queue status
-```
-bin/librecat queue status
-```
-
-Start all background workers
-```
-bin/librecat queue start
-```
-
-Stop all background workers
-```
-bin/librecat queue stop
-```
-
-## generate: create HTML forms
-
-Generate forms is the command to build all the HTML forms from field templates. Using all definitions in the configuration file `config/forms.yml` the templates in:
-
-* `views/backend/generator`
-* `views/admin/generator`
-
-will be transformed into templates in:
-
-* `views/backend/forms`
-* `views/admin/forms`
-
-When there are changes in the `config/forms.yml` or the `generator` templates, then the `bin/generate_forms.pl` command needs to be executed to regenerate all forms:
-
-```
-$ bin/librecat generate forms
-[/opt/librecat-ugent/views/backend/forms]
-Generating /opt/librecat-ugent/views/backend/forms/dissertation.tt
-Generating /opt/librecat-ugent/views/backend/forms/expert/dissertation.tt
-.
-{snip}
-.
-Generating /opt/librecat-ugent/views/backend/forms/expert/journal_article.tt
-Generating /opt/librecat-ugent/views/backend/forms/book_chapter.tt
-Generating /opt/librecat-ugent/views/backend/forms/expert/book_chapter.tt
-[/opt/librecat-ugent/views/admin/forms]
-Generating /opt/librecat-ugent/views/admin/forms/edit_project page
-Generating /opt/librecat-ugent/views/admin/forms/edit_department page
-Generating /opt/librecat-ugent/views/admin/forms/edit_research_group page
-Generating /opt/librecat-ugent/views/admin/forms/edit_account page
-Generating /opt/librecat-ugent/views/admin/forms/edit_award page
-```
-
-### id: view and set the LibreCat publication identifier generator
-
-Show the identifier for the next added publication
-```
-bin/librecat id get
-```
-
-Set the identifier for the next added publication
-```
-bin/librecat id set <...>
-```
