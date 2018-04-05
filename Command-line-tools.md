@@ -41,11 +41,6 @@ Lists all audit records. Optional provide a record id
 bin/librecat audit list [<record-id>]
 ```
 
-Get the details for one audit record.
-```
-bin/librecat audit get <audit-id>
-```
-
 ### department: manage librecat departments
 
 Lists all department records. Optional provide a CQL query
