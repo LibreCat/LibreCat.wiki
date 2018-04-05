@@ -388,7 +388,7 @@ test.tsv:
 
 bin/librecat url check test.tsv
 1 http://www.google.com 200
-2 http://www.micrssssssoft.com 404
+2 http://www.micrsoft.com/blablablablabla 404
 ```
 
 ### worker: manage librecat worker processes
