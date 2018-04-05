@@ -375,6 +375,22 @@ Validate the content of a import YAML file, and report any errors.
 ```
 bin/librecat user valid <FILE>
 ```
+
+### url : a url tester
+
+Given an TSV input file with ID and URL pairs, this command will follow all the
+URLs and report the HTTP status.
+
+```
+test.tsv:
+1 http://www.google.com
+2 http://www.micrsoft.com/blablablablabla
+
+bin/librecat url check test.tsv
+1 http://www.google.com 200
+2 http://www.micrssssssoft.com 404
+```
+
 ### worker: manage librecat worker processes
 
 Starts worker(s).
