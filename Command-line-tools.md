@@ -337,6 +337,14 @@ Stop all background workers
 bin/librecat queue stop
 ```
 
+### sitemap: generate HTML sitemaps for a publications
+
+Create a sitemap in the `/var/www/html` directory:
+
+```
+bin/librecat sitemap -v /var/www/html
+```
+
 ### user: manage librecat users
 Lists user records. Optional provide a CQL query
 ```
