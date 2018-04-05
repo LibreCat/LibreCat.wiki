@@ -184,6 +184,44 @@ Set the identifier for the next added publication
 bin/librecat id set <...>
 ```
 
+### index: manage the indexation of records in Elastic Search
+
+(Re)initialize the Elastic Search indexes:
+
+```
+bin/librecat index initialize
+```
+
+Reindex the 'publication' database:
+
+```
+bin/librecat index create publication
+```
+
+Drop the 'publication' index:
+
+```
+bin/librecat index drop publication
+```
+
+Drop all the LibreCat indexes in Elastic Search:
+
+```
+bin/librecat index purge
+```
+
+Show which LibreCat indexes are available:
+
+```
+bin/librecat index status
+```
+
+Reindex all LibreCat databases:
+
+```
+bin/librecat index switch
+```
+
 ### project: manage librecat projects
 
 Lists all project records. Optional provide a CQL query
