@@ -26,9 +26,9 @@ bin/librecat convert YAML to JSON < data.yml
 **It is adviced to use the `librecat` version of all commands**. LibreCat [[Configuration]] and [[Layers]] are automatically available using the `librecat` version of all Catmandu commands.
 
 ## LibreCat
-The `librecat` command take place in `bin/librecat` file. You can add this file to your path, or specify a path such as `bin/librecat ...`.  
+The `librecat` command is available in `${LIBRECATHOME}/bin/librecat` file. You can add this file to your path, or specify a path such as `bin/librecat ...`.  
 
-    $ cd ${HOME}/LibreCat
+    $ cd ${LIBRECATHOME}
     $ bin/librecat
     $ bin/librecat help
 
