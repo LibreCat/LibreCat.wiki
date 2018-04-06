@@ -12,7 +12,7 @@ with the `apt` command.
             build-essential ca-certificates wget gcc make xz-utils git imagemagick \
             libexpat1-dev libssl-dev libxml2-dev libxslt1-dev libgdbm-dev \
             zlib1g-dev curl telnet cpanminus openjdk-7-jre gearman \
-            gearman-server gearman-tools libgearman-de
+            gearman-server gearman-tools libgearman-dev
 
 
 ### ElasticSearch
