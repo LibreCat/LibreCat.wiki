@@ -376,11 +376,6 @@ Validate the content of a import YAML file, and report any errors.
 bin/librecat user valid <FILE>
 ```
 
-Update the publication counters for users
-```
-bin/librecat user update_stats
-```
-
 ### url : a url tester
 
 Given an TSV input file with ID and URL pairs, this command will follow all the
