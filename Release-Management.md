@@ -49,15 +49,19 @@ $ git push --tags origin master
 ```
 **Remark:** Probably, steps `5` and `6` can be automated (e.g. `make release`) 
 
-7. Go the the [repository's release page](https://github.com/LibreCat/LibreCat/releases) and create a new release. Just insert the notes form the Changes file here.
+7. Wait for Travis to report a succesfull build
+
+8. Go the the [repository's release page](https://github.com/LibreCat/LibreCat/releases) and create a new release. Just insert the notes form the Changes file here.
 At this point the release is done.
 
-8. Finally, merge the `master` branch back into `dev`:
+9. Finally, merge the `master` branch back into `dev`:
 
 ```
 $ git checkout dev
 $ git merge master
 $ git push
 ```
+
+10. Inform your network via email about the new release 
 
 Congrats! You have released a new version.
