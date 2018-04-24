@@ -26,6 +26,7 @@
   * [[Add/Change OAI SRU | Add-Change--OAI--SRU]]
   * [[Add/Change Applications]]
   * [[Audit messages]]
+  * [[Extra-Perl-Packages]]
 * Deployment
   * [[Deployment (CentOS6)]]
   * [[Deployment (CentOS7)]]
