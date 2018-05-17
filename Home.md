@@ -27,6 +27,7 @@
   * [[Add/Change Applications]]
   * [[Audit messages]]
   * [[Extra Perl Packages]]
+  * [[DOI Registration]]
 * Deployment
   * [[Deployment (CentOS6)]]
   * [[Deployment (CentOS7)]]
