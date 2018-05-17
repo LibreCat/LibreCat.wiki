@@ -42,7 +42,7 @@ forms:
 
 ## Finally
 
-You need to run these commands to complete the DOI registration feature.
+You need to run these commands to complete the DOI registration feature:
 
 ```bash
 $ bin/librecat generate forms
