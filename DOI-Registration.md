@@ -40,9 +40,12 @@ forms:
             register: 1 # this is the relevant line here
 ```
 
-## Restart your services
+## Finally
+
+You need to run these commands to complete the DOI registration feature.
 
 ```bash
+$ bin/librecat generate forms
 $ bin/librecat queue start
 $ sudo systemctl restart librecat.service
 ```
