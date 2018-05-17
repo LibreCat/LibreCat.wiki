@@ -1,0 +1,47 @@
+DOI registraion at DataCite is supported by LibreCat. Make sure that your institution is a member at DataCite and you must have your credentials at hand (at least some demo or test credentials).
+
+## Configuration
+
+Before editing the configuration stop your workers:
+
+```bash
+$ bin/librecat queue stop
+```
+
+In your `catmandu.local.yml` (or a config file in your custom layer) you need to add
+
+```yaml
+doi:
+  prefix: "10.5072/test"
+
+worker:
+  Datacite:
+    user: 'DEMO.XXX'
+    password: 'secret'
+
+queue:
+  workers:
+    datacite:
+      count: 1
+      supervise: 1
+```
+
+Furthermore, one needs to change the configuration of the forms:
+
+```yaml
+publication_types:
+  book:
+    fields:
+      basic_fields:
+        doi: &doi
+          mandatory: 0
+          multiple: 0
+          register: 1 # this is the relevant line here
+```
+
+## Restart your services
+
+```bash
+$ bin/librecat queue start
+$ sudo systemctl restart librecat.service
+```
