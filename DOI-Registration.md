@@ -11,32 +11,33 @@ $ bin/librecat queue stop
 In your `catmandu.local.yml` (or a config file in your custom layer) you need to add
 
 ```yaml
+# Test prefix! Add your valid DataCite prefix here.
 doi:
   prefix: "10.5072/test"
 
+# Add you valid credentials here.
 worker:
   Datacite:
     user: 'DEMO.XXX'
     password: 'secret'
 
+# The datacite workers needs to be running.
 queue:
   workers:
     datacite:
       count: 1
       supervise: 1
-```
 
-Furthermore, one needs to change the configuration of the forms:
-
-```yaml
-publication_types:
-  book:
-    fields:
-      basic_fields:
-        doi: &doi
-          mandatory: 0
-          multiple: 0
-          register: 1 # this is the relevant line here
+# Generating the forms with DOI registration checkbox.
+forms:
+  publication_types:
+    book:
+      fields:
+        basic_fields:
+          doi: &doi
+            mandatory: 0
+            multiple: 0
+            register: 1 # this is the relevant line here
 ```
 
 ## Restart your services
