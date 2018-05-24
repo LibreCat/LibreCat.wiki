@@ -9,7 +9,7 @@ with the 'yum' command:
     # yum groupinstall -y "Development Tools"
     # yum install -y epel-release expat-devel expat openssl-devel openssl libxml2 libxml2-devel \
                      automake libxslt libxslt-devel gdbm gdbm-devel ImageMagick ghostscript \
-                     libgearman libgearman-devel gearmand java-1.7.0-openjdk
+                     libgearman libgearman-devel gearmand java-1.7.0-openjdk mailx
 
 ### ElasticSearch
 
