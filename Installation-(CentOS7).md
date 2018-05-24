@@ -10,7 +10,7 @@ with the 'yum' command:
     # yum install -y epel-release expat-devel expat openssl-devel openssl libxml2 libxml2-devel \
                      automake libxslt libxslt-devel gdbm gdbm-devel ImageMagick ghostscript \
                      libgearman libgearman-devel gearmand java-1.8.0-openjdk \
-                     mariadb mariadb-server mariadb-devel mariadb-libs
+                     mariadb mariadb-server mariadb-devel mariadb-libs mailx
 
 ### ElasticSearch
 
