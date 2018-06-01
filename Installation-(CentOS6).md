@@ -141,6 +141,10 @@ LibreCat needs some MySQL tables to store the publications. Create these tables 
     $ mysql -u root -p < devel/mysql.sql
     $ mysql -u root -p librecat_main < devel/librecat_main.sql
 
+Initialise the ElasticSearch index
+
+    $ ./index.sh init
+
 A basic setup of the database and ElasticSearch index with the provided sample data can be created with the following command:
 
     $ ./index.sh demo
