@@ -23,16 +23,18 @@ csl:
 ```
 
 # Using Citeproc as Docker image
-You can integrate the CSL server as [Docker Image](https://hub.docker.com/r/citeac/citeproc-node/), **please note that this image will listen on port 8080 instead of the one that is stated in the documentation.** The sources of this image can be found on [GitHub](https://github.com/citeac/citeproc-node). There is also a test file provided.
+You can integrate the CSL server as [Docker Image](https://hub.docker.com/r/librecat/citeproc-node/). The sources of this image can be found on [GitHub](https://github.com/LibreCat/citeproc-node). There is also a test file provided.
+
 ## Testing
-If you have setup the Docker image, you can use the test file from the [GitHub](https://github.com/citeac/citeproc-node) repository. This example assumes that you have `curl` installed.
+If you have setup the Docker image, you can use the test file from the [GitHub](https://github.com/zotero/citeproc-node) repository. This example assumes that you have `curl` installed.
 ```
-curl -O https://raw.githubusercontent.com/citeac/citeproc-node/master/sampledata.json
+curl -O https://raw.githubusercontent.com/zotero/citeproc-node/master/sampledata.json
 curl --header "Content-type: application/json" \
   --data @sampledata.json -X POST \
   http://127.0.0.1:8085?responseformat=html\&style=modern-language-association
 ```
-After that you should see a result. Otherwise refer to the [documentation](https://github.com/citeac/citeproc-node/blob/master/README.md) of the citeproc-node docker image.
+After that you should see a result. Otherwise refer to the [documentation](https://github.com/zotero/citeproc-node/blob/master/README.md) of the citeproc-node docker image.
+
 # Using LibreCat to test 
 You can also use LibreCat to test if it can communicate with the csl server. Given, that your local LibreCat installation listens to `http://127.0.0.1:5001` you can just use the live citation feature. This is also a good way to experiment with different styles. Just get an id of a publication from the web fontend or the command line and pass it to the `livecitation` endpoint. 
 Examples:
