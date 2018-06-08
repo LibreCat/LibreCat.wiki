@@ -38,11 +38,13 @@ session_sso:
     options:
       uri_base: "http://localhost:5001"
       session_key: "auth_sso"
-      access_denied_path: "/access-denied"
+      denied_path: "/access-denied"
       success_path: "/"
 ```
 
 At the login screen, a new link will appear below, containing the text "authenticate with CAS".
+
+"Plack::Auth::SSO::CAS" or "CAS" as a short name, is a Plack application that does all the communication with the external CAS server.
 
 These are the possible options:
 
@@ -52,7 +54,7 @@ These are the possible options:
 * **i18n**: place in the configuration where localized label for the link can be found.
 * **class**: CSS class (or classes) that must be added to the link.
 
-"Plack::Auth::SSO::CAS" or "CAS" as a short name, is a Plack application that does all the communication with the external CAS server. When done it stores this information in session key "auth_sso" ..
+When done the plack application stores this information in session key "auth_sso" ..
 
 ```
 {
@@ -87,8 +89,28 @@ Options for Plack::Auth::SSO::CAS:
 
 * **cas_url**: base url for the CAS server.
 
+## Options for "LibreCat::Auth::SSO::Simple":
 
+Options for all implementations of "LibreCat::Auth::SSO":
 
+* **uri_base**: base url of the applicaton
+* **session_key**: place where the authentication hash is stored. Default: "auth_sso"
+* **success_path**: when the user session is created, you are redirected here. Default: "/"
+* **denied_path**: when the authentication hash does not exist, you are redirected here. Default: "/access_denied".
 
+This package uses the function..
+```
+LibreCat->user->find_by_username( "my-uid" );
+```
+to load the user.
 
-
+If the cas uid is stored in a different attribute of your user records, then add this in config/catmandu.local.yml:
+```
+user:
+  sources:
+    # [ .. ]
+    - store: search
+      bag: user
+      username_attr: cas_uid
+```
+depending on where the user records are stored.
