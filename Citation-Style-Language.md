@@ -45,7 +45,7 @@ Examples:
 The available styles are in [this](https://github.com/citation-style-language/styles) repository (without the `.csl` file name ending). 
 
 # Invocation
-Currently (at the time of this writing) the citations are generated in [LibreCat::App::Helper](https://github.com/LibreCat/LibreCat/blob/master/lib/LibreCat/App/Helper.pm#L426), during the import and by updates to a record. 
+Currently (at the time of this writing) the citations are generated in [LibreCat::Model::Publication](https://github.com/LibreCat/LibreCat/blob/master/lib/LibreCat/Model/Publication.pm#L23), during the import and by updates to a record. 
 
 
 # Add a new style
