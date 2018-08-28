@@ -25,6 +25,7 @@
   * [[Add/Change Fields - Front-End]]
   * [[Add/Change OAI SRU | Add-Change--OAI--SRU]]
   * [[Add/Change Applications]]
+  * [[Add/Export format]]
   * [[Audit messages]]
   * [[Extra Perl Packages]]
   * [[DOI Registration]]
