@@ -44,6 +44,7 @@ exporter:
        package: EXPORTER
        content_type: MIMETYPE
        label: LABEL
+       extension: EXTENSION
        options:
           fix: 
              - FIX1
@@ -56,6 +57,7 @@ where:
 * MYFORMAT : a format extension to be used in record urls http://localhost:5001/record/2737388.MYFORMAT
 * EXPORTER : the name of a Catmandu::Exporter modiule
 * MIMETYPE : a mime type associated with the format
+* EXTENSION : optional an file name extension to use when directly downloading the file (e.g. publication.EXTENSION)
 * LABEL : a name for this format that can be used in the web frontend
 * options : exporter options as defined by the specific Catmandu::Exporter (including the Catmandu::Fix-es one might want to execute.
 
