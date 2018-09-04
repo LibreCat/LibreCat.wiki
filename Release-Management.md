@@ -38,6 +38,14 @@ There should not be any merge conflicts. If this happens anyway, resolve them an
 ```
 $ git add Changes public/version.txt
 $ git commit -a -m"bump version"
+$ git push
+```
+
+7. Wait for Travis to report a succesfull build
+
+8. Create a new tag
+
+```
 $ git tag -m"version 1.x.x" 1.x.x
 
 (
@@ -47,14 +55,11 @@ $ git tag -m"major release {name}" {name}
 
 $ git push --tags origin master
 ```
-**Remark:** Probably, steps `5` and `6` can be automated (e.g. `make release`) 
 
-7. Wait for Travis to report a succesfull build
-
-8. Go the the [repository's release page](https://github.com/LibreCat/LibreCat/releases) and create a new release. Just insert the notes form the Changes file here.
+9. Go the the [repository's release page](https://github.com/LibreCat/LibreCat/releases) and create a new release. Just insert the notes form the Changes file here.
 At this point the release is done.
 
-9. Finally, merge the `master` branch back into `dev`:
+10. Finally, merge the `master` branch back into `dev`:
 
 ```
 $ git checkout dev
@@ -62,6 +67,6 @@ $ git merge master
 $ git push
 ```
 
-10. Inform your network via email about the new release 
+11. Inform your network via email about the new release 
 
 Congrats! You have released a new version.
