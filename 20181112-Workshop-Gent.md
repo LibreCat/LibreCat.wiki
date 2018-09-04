@@ -1,0 +1,31 @@
+# Organisational Details
+
+## Date
+
+Monday  November 12 , 13:00  - 17:00
+Tuesday November 13 ,  09:00 - 15:30
+
+## Location
+
+Ghent University Library, Main Building , 
+https://www.google.com/maps/place/Sint-Hubertusstraat+8,+9000+Gent/@51.0445062,3.722251,17z/data=!3m1!4b1!4m5!3m4!1s0x47c3715af37d0a71:0xc4802ad0c5c32704!8m2!3d51.0445062!4d3.724445
+
+## Social Event
+
+TODO
+
+# Participants
+
+* Johann Rolschewski
+* Carsten Klee
+* Petra Kohorst
+* Vitali Peil
+* Nicolas Franck
+* Nicolas Steenlant
+* Patrick Hochstenbach
+* Dries Moreels
+
+# Preliminary topics for the meeting
+
+* State of the projects
+
