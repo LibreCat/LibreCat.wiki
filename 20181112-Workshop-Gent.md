@@ -29,4 +29,5 @@ TODO
 
 * State of the projects
 * LibreCat/Catmandu Search engine alternatives (like BlackLight,VuFind, but more basic)
+* FIG : Fix Interest Group
 * Catmandu Paths
