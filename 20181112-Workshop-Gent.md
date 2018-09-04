@@ -28,4 +28,5 @@ TODO
 # Preliminary topics for the meeting
 
 * State of the projects
-
+* LibreCat/Catmandu Search engine alternatives (like BlackLight,VuFind, but more basic)
+* Catmandu Paths
