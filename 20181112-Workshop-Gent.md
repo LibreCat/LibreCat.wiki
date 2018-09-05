@@ -28,6 +28,8 @@ TODO
 # Preliminary topics for the meeting
 
 * State of the projects
-* LibreCat/Catmandu Search engine alternatives (like BlackLight,VuFind, but more basic)
+* LibreCat/Catmandu Search engine alternatives (like BlackLight, VuFind, but more basic)
 * FIG : Fix Interest Group
 * Catmandu Paths
+* Documentation
+* Best Practice for Perl dependencies
