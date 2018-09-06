@@ -15,6 +15,7 @@ In your `catmandu.local.yml` (or a config file in your custom layer) you need to
 doi:
   prefix: "10.5072/test"
   queue: datacite
+  default_publisher: "My University"
 
 # Add you valid credentials here.
 worker:
@@ -28,6 +29,12 @@ queue:
     datacite:
       count: 1
       supervise: 1
+
+# define action when the worker should be fired
+hooks:
+  publication-publish:
+    before_fixes: []
+    after_fixes: ['register_doi']
 
 # Generating the forms with DOI registration checkbox.
 forms:
