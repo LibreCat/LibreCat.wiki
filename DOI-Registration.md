@@ -14,6 +14,7 @@ In your `catmandu.local.yml` (or a config file in your custom layer) you need to
 # Test prefix! Add your valid DataCite prefix here.
 doi:
   prefix: "10.5072/test"
+  queue: datacite
 
 # Add you valid credentials here.
 worker:
