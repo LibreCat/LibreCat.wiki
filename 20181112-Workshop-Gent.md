@@ -24,6 +24,8 @@ TODO
 * Nicolas Steenlant
 * Patrick Hochstenbach
 * Dries Moreels
+* Snorri Briem
+* Maria Hedberg
 
 # Preliminary topics for the meeting
 
