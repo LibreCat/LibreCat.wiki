@@ -184,7 +184,10 @@ To support MathJax in the LibreCat record input a [MathJax](https://www.mathjax.
 
 See [[MathJax]] for more information.
 
-#### Markdown
+#### Markdown (deprecated)
+
+WARNING: This is a deprecated feature. We strongly advice against using Markdown in metadata records.
+ 
 To support Markdown in the LibreCat record input a [Commonmark](http://commonmark.org/) JS distribution needs to be installed in your LibreCat environment:
 
     $ mkdir -p public/javascripts/commonmarkjs/dist/
