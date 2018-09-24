@@ -199,6 +199,7 @@ See and read [[Markdown]] first before installing this library.
 #### Integration of Markdown and MathJax
 Just downloading Markdown and MathJax dependencies doesn't work. You will also need to reference the libraries in the front end code. The prefered way is to reference both in the file `views/footer.tt` (before the closing `</body>` tag) like this:
 ```html
+<!-- Markdown support -->
 <script src="/javascripts/commonmarkjs/dist/commonmark.min.js"></script>
 <script>
 var reader = new commonmark.Parser();
@@ -214,6 +215,8 @@ $(document).ready(function () {
   });
 });
 </script>
+
+<!-- MathJax support -->
 <script type="text/x-mathjax-config">
   MathJax.Hub.Config({
     tex2jax: {inlineMath: [['$','$'], ['\\(','\\)']]}
