@@ -40,6 +40,7 @@
 - [ ] memento integration
 - [ ] check if ´gearman´ is needed for a development environment
 - [ ] validation tool for a layer (are all (file) references satisfied, is each referenced field defined in the schema, etc.)
+- [ ] implement the Memento protocol 
 
 ## Infrastructure
 - [ ] use ´gearman´more to decouple indexing etc. from the frontend processes
