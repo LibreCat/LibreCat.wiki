@@ -26,22 +26,12 @@ $ bin/librecat queue status | grep audit
 The audit messages can be viewed with the `librecat audit` command:
 
 ```(bash)
-$ bin/librecat audit list
-047F96EA-DBFA-11E6-B2C2-A3D4590C0FAE 2017-01-16T14:42:34 2737400 activated by einstein (1234)
-0ED1EBD4-DBFA-11E6-B2C2-A3D4590C0FAE 2017-01-16T14:42:51 2737400 activated by einstein (1234)
-1BD4E534-DBFA-11E6-B2C2-A3D4590C0FAE 2017-01-16T14:43:13 2737398 activated by einstein (1234)
-26FCB428-DBFA-11E6-B2C2-A3D4590C0FAE 2017-01-16T14:43:32 2737387 activated by einstein (1234)
-$ bin/librecat audit get 1BD4E534-DBFA-11E6-B2C2-A3D4590C0FAE
----
-_id: 1BD4E534-DBFA-11E6-B2C2-A3D4590C0FAE
-action: after_fixes
-bag: publication
-id: '2737398'
-message: activated by einstein (1234)
-process: hook(publication-return)
-time: '1484577793'
-...
+$ bin/librecat audit list 2555
+2018-10-04T06:59:18Z 2555 librecat publication add test
 ```
+
+The audit listing about shows that at `06:59:18` the `librecat publication` process added record `2552` with a log message `test`.
+
 
 In the backend web interface the 'Audit' view can be activated by setting the `audit` parameter in the
 `catmandu.yml` configuration file:
