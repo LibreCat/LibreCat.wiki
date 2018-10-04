@@ -39,3 +39,10 @@ In the backend web interface the 'Audit' view can be activated by setting the `a
 ```(yaml)
 audit:1
 ```
+
+By default, the command line tools will not add audit messages to the records. Use the `--log` option to add a descriptive audit message to your commands:
+
+```
+bin/librecat publication --log="mass import" add /tmp/data.yml
+bin/librecat publication --log="deleting silly publication" purge 2555
+```
