@@ -20,6 +20,7 @@ TODO
 * Carsten Klee
 * Petra Kohorst
 * Vitali Peil
+* Friedrich Summann
 * Nicolas Franck
 * Nicolas Steenlant
 * Patrick Hochstenbach
