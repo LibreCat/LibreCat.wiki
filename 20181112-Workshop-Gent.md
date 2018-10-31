@@ -7,8 +7,8 @@ Tuesday November 13 ,  09:00 - 15:30
 
 ## Location
 
-Ghent University Library, Main Building , 
-https://www.google.com/maps/place/Sint-Hubertusstraat+8,+9000+Gent/@51.0445062,3.722251,17z/data=!3m1!4b1!4m5!3m4!1s0x47c3715af37d0a71:0xc4802ad0c5c32704!8m2!3d51.0445062!4d3.724445
+Ghent University Library, Main Building, 
+[see it on Google Maps](https://www.google.com/maps/place/Sint-Hubertusstraat+8,+9000+Gent/@51.0445062,3.722251,17z/data=!3m1!4b1!4m5!3m4!1s0x47c3715af37d0a71:0xc4802ad0c5c32704!8m2!3d51.0445062!4d3.724445)
 
 ## Social Event
 
