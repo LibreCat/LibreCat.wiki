@@ -312,12 +312,12 @@ bin/librecat publication embargo
 
 Create a YAML file with file changes that will update the embargo date for expired files.
 ```
-bin/librecat publication embargo > embargo_update.yml
+bin/librecat publication embargo update > embargo_update.yml
 ```
 
 This file needs to be uploaded using the `librecat publication files` command.
 ```
-bin/librecat publication embargo update embargo_update.yml
+bin/librecat publication files embargo_update.yml
 ```
 
 ### queue: view the job queue status
