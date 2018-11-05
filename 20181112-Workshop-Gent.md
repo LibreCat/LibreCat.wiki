@@ -34,6 +34,8 @@ TODO
 * LibreCat/Catmandu Search engine alternatives (like BlackLight, VuFind, but more basic)
 * FIG : Fix Interest Group
 * Catmandu Paths
+* BackPAN
 * Documentation
+* LibreCat Validation/FormHandler
 * Best Practice for Perl dependencies
 * Roadmap
