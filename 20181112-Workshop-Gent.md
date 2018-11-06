@@ -12,7 +12,11 @@ Ghent University Library, Main Building,
 
 ## Social Event
 
-TODO
+Brasserie HA’
+
+http://www.brasserieha.be/
+
+Kouter 29, BE 9000 Gent
 
 # Participants
 
