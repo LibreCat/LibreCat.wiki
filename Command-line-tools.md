@@ -383,8 +383,8 @@ URLs and report the HTTP status.
 
 ```
 test.tsv:
-1 http://www.google.com
-2 http://www.micrsoft.com/blablablablabla
+1    http://www.google.com
+2    http://www.micrsoft.com/blablablablabla
 
 bin/librecat url check test.tsv
 1 http://www.google.com 200
