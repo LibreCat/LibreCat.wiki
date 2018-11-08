@@ -12,6 +12,8 @@ Ghent University Library, Main Building,
 
 ## Social Event
 
+19:00
+
 Brasserie HA’
 
 http://www.brasserieha.be/
