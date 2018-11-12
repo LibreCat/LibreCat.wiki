@@ -46,6 +46,7 @@ Kouter 29, BE 9000 Gent
 * LibreCat Validation/FormHandler
 * Best Practice for Perl dependencies
 * Testing framework against many relevant Catmandu modules
+   * App::cpm
 * Roadmap
 * Master journal list (for autocomplete etc)
    * https://data.dnb.de/opendata/
