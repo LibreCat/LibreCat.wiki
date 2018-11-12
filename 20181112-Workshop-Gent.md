@@ -49,5 +49,6 @@ Kouter 29, BE 9000 Gent
 * Master journal list (for autocomplete etc)
    * https://data.dnb.de/opendata/
    * https://lobid.org/resources/api ( has the data of ZDB )
+   * https://gokb.org/
 * Shorten command line statements
    * https://fishshell.com/
