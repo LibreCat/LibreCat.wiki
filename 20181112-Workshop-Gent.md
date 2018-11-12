@@ -33,6 +33,7 @@ Kouter 29, BE 9000 Gent
 * Dries Moreels
 * Snorri Briem
 * Maria Hedberg
+* Matthias Vandermaesen
 
 # Preliminary topics for the meeting
 
