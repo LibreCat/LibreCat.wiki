@@ -47,3 +47,4 @@ Kouter 29, BE 9000 Gent
 * Best Practice for Perl dependencies
 * Roadmap
 * Master journal list (for autocomplete etc)
+* Shorten command line statements
