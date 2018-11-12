@@ -39,6 +39,7 @@ Kouter 29, BE 9000 Gent
 
 * State of the projects
 * LibreCat/Catmandu Search engine alternatives (like BlackLight, VuFind, but more basic)
+   * https://www.lukida.org/ (GBV)
 * FIG : Fix Interest Group
 * Catmandu Paths
 * BackPAN
