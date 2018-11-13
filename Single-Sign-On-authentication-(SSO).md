@@ -111,11 +111,11 @@ after successfull authentication.
 
 Now we have enough information registered in the session key "auth_sso" to make a decision how about to link the external user to an internal one:
 
-* package: type of authentication controller
-* package_id: id of authentication controller. e.g. differentiate between user logged in with CAS from UGent, or one from Bielefeld.
-* uid : unique identifier
-* info : hash containing attributes for the user
-* extra : hash containing additional attributes for the user
+* **package**: type of authentication controller
+* **package_id**: id of authentication controller. e.g. differentiate between user logged in with CAS from UGent, or one from Bielefeld.
+* **uid** : unique identifier
+* **info** : hash containing attributes for the user
+* **extra** : hash containing additional attributes for the user
 
 ## Create an authorization controller
 
@@ -146,3 +146,4 @@ Common options:
 * **denied_path**:
   * where should the user be redirected to if authorization fails.
   * Default value: "/access_denied"
+
