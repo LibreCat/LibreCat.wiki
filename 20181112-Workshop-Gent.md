@@ -44,6 +44,8 @@ Kouter 29, BE 9000 Gent
    * http://gbv.github.io/paia/paia.html
 * FIG : Fix Interest Group
 * Catmandu Paths
+* Vlaamse kunstcollectie
+   * https://arthub.vlaamsekunstcollectie.be/nl
 * BackPAN
 * Documentation
    * Johann will set up a mkdocs installation http://catmandu.jorol.de/
