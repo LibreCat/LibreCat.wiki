@@ -57,3 +57,4 @@ Kouter 29, BE 9000 Gent
    * https://gokb.org/
 * Shorten command line statements
    * https://fishshell.com/
+* ElasticSearch configuration
