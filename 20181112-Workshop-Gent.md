@@ -46,7 +46,7 @@ Kouter 29, BE 9000 Gent
 * Catmandu Paths
 * BackPAN
 * Documentation
-   * Johann will set up a mkdocs installation
+   * Johann will set up a mkdocs installation http://catmandu.jorol.de/
 * LibreCat Validation/FormHandler
 * Best Practice for Perl dependencies
 * Testing framework against many relevant Catmandu modules
