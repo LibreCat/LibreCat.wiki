@@ -63,7 +63,6 @@ Kouter 29, BE 9000 Gent
    * Get list of Catmandu dependencies [here](http://jorol.de/2018-Catmandu-Workshop/tools/dependencies.xlsx)
 * Testing framework against many relevant Catmandu modules
    * use App::cpm for parallel installation of dependencies
-* Roadmap
 * Master journal list (for autocomplete etc)
    * https://data.dnb.de/opendata/
    * https://lobid.org/resources/api ( has the data of ZDB  )
@@ -71,3 +70,23 @@ Kouter 29, BE 9000 Gent
 * Shorten command line statements
    * https://fishshell.com/
 * ElasticSearch configuration
+* Roadmap
+   * [C] Pipelining, reduce, state records
+   * [L,C] API + Minion
+   * [L] Research Data Schema.org
+       * Large file support
+       * ZIP
+       * Nginx streaming
+       * Arbitrary metadata to files
+   * [L] Form/validation
+   * [L] Transactional safety
+   * [C] Catmandu::Importer::Folio
+   * [L] Mass editing
+   * [C] Natural Language Analysis
+   * [L] Interface to make results of dedup analysis happen
+   * [L] ORCID login
+   * [L] Autocreate users
+   * [C] Fulltext search
+   * [C] Metadata extraction from PDF
+   * [L] Fancy statistics
+   * [L] Integration with Zenodo, Figshare
