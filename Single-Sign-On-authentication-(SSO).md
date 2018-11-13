@@ -139,7 +139,7 @@ authorization_sso:
 Common options:
 
 * **path**: path where your plack application is attached to
-* **package**: package name
+* **package**: package name. You can also specify the full package name ( e.g. "LibreCat::Auth::SSO::Simple" )
 * **success_path**:
   * where should the user be redirected to after the session is created.
   * Default value: "/"
