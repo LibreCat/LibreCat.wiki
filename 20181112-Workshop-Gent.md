@@ -52,6 +52,7 @@ Kouter 29, BE 9000 Gent
    * https://github.com/thedatahub/Datahub-Factory-Pipelines
    * https://github.com/thedatahub/Datahub-Factory-Arthub
 * BackPAN
+   * List of modules: https://gist.github.com/vpeil/7b0e64d2a9257cc21c41bed0efe196bf
 * Documentation
    * Johann will set up a mkdocs installation http://catmandu.jorol.de/
 * LibreCat Validation/FormHandler
