@@ -9,6 +9,29 @@ it is implemented here.
 
 # Configure external authentication
 
- 
+Open your Dancer configuration file (config.yml or environmnents/development.yml):
+
+```
+auth_sso:
+  - path: "/auth/cas"
+    class: "auth-sso-cas btn btn-not-strict btn-default btn-block"
+    i18n: "auth_sso.cas.label"
+    class_icon: "fa fa-sign-in"
+    package: "CAS"
+    options:
+      cas_url: "https://localhost:8443/cas"
+      authorization_path: "/authorize/sso"
+```
+
+What is done:
+
+* An object of class Plack::Auth::SSO::CAS is created with options "cas_url" and "authorization_path"
+* This object has a method "to_app" that returns a raw Plack application
+* This Plack application is attached to the route "/auth/cas"
+
+There are other implementations available:
+
+* [ORCID](https://metacpan.org/pod/Plack::Auth::SSO::ORCID)
+* [Shibboleth](https://metacpan.org/pod/Plack::Auth::SSO::Shibboleth)
 
 # Link external user to an internal user
