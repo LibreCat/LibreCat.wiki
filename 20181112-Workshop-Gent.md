@@ -54,10 +54,12 @@ Kouter 29, BE 9000 Gent
 * BackPAN
    * List of modules: https://gist.github.com/vpeil/7b0e64d2a9257cc21c41bed0efe196bf
 * Documentation
-   * Johann will set up a mkdocs installation http://catmandu.jorol.de/
+   * Johann will set up a [MkDocs](https://www.mkdocs.org/) installation (see http://catmandu.jorol.de/ for example)
+   * see https://metacpan.org/about/missing_modules for best practice of documentation modules  
 * LibreCat Validation/FormHandler
 * Best Practice for Perl dependencies
-   * In new mkdocs pages we will start with a best practices page
+   * In new MkDocs pages we will start with a best practices page
+   * Johann will publish to result of his analysis of Catmandu dependencies
 * Testing framework against many relevant Catmandu modules
    * App::cpm
 * Roadmap
