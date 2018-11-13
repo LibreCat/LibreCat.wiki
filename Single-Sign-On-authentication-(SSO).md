@@ -147,3 +147,6 @@ Common options:
   * where should the user be redirected to if authorization fails.
   * Default value: "/access_denied"
 
+# Notes:
+
+* This implementation does not require one authorization controller for every authentication controller. One authorization controller can differentiate between them using the information from the session key "auth_sso". So you can set the option "authorization_path" to the same value for every authentication controller you define.
