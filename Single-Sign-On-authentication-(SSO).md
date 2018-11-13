@@ -17,6 +17,7 @@ auth_sso:
     class: "auth-sso-cas btn btn-not-strict btn-default btn-block"
     i18n: "auth_sso.cas.label"
     class_icon: "fa fa-sign-in"
+    package_id: "cas-ugent"
     package: "CAS"
     options:
       cas_url: "https://localhost:8443/cas"
@@ -37,11 +38,12 @@ There are other implementations available:
 All options:
 
 * **package**: implementation of Plack::Auth::SSO. Can be specified as as the full package name (e.g. "Plack::Auth::SSO::ORCID" instead of just "ORCID")
+* **package_id**: Differentiates two authentication controllers of the same type (mostly for CAS). Set to same value as **package** by default.
 * **options**: arguments for package. Some of these options are common:
-  * session_key: after authentication, a hash is stored in the session containing data about the user, and how he or she was authenticated. See below for more information. Use this if you want this data to be stored elsewhere in the session. Default value is "auth_sso".
+  * **session_key**: after authentication, a hash is stored in the session containing data about the user, and how he or she was authenticated. See below for more information. Use this if you want this data to be stored elsewhere in the session. Default value is "auth_sso".
   * uri_base: set to uri_base of LibreCat. Don't use.
-  * authorization_path: path to the Dancer controller where the external user is linked to an internal user.
-  * error_path: path to the Dancer controller that shows an error when authentication fails.
+  * **authorization_path**: path to the Dancer controller where the external user is linked to an internal user.
+  * **error_path**: path to the Dancer controller that shows an error when authentication fails.
 * **path**: url path the Plack application needs to be attached to. In case your application is proxied: this is the path as it is known within the application.
 * **class**: add these css class names to the login button
 * **class_icon**: add these css class name to the login icon
@@ -52,6 +54,25 @@ Authentication workflow:
 * On the login page, a list of buttons appears, one for every SSO you have defined. The button links to the authentication controller.
 * The authentication controller redirects to the SSO
 * The user is redirected back from the SSO to authentication controller.
+* The authentication controller validates the response from the SSO.
+* When invalid the user is redirected to error_path (see above).
+* When ok the following information is stored in the session_key "auth_sso":
+
+```
+{
+  package => "Plack::Auth::SSO::CAS",
+  package_id => "cas-ugent",
+  response => {
+    content => "[xml from cas login]",
+    content_type => "text/xml"
+  },
+  uid => "njfranck",
+  info => {
+     email => "nicolas.franck@ugent.be"
+  },
+  extra => {}
+}
+```
 
 P.S. the naming of the routes ( e.g. "/auth/cas" ) does not imply that you cannot have multiple SSO's of the same type, but you'll have to attach them to a different path.
 
