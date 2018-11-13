@@ -49,6 +49,7 @@ Kouter 29, BE 9000 Gent
    * Johann will set up a mkdocs installation http://catmandu.jorol.de/
 * LibreCat Validation/FormHandler
 * Best Practice for Perl dependencies
+   * In new mkdocs pages we will start with a best practices page
 * Testing framework against many relevant Catmandu modules
    * App::cpm
 * Roadmap
