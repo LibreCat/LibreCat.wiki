@@ -46,6 +46,11 @@ Kouter 29, BE 9000 Gent
 * Catmandu Paths
 * Vlaamse kunstcollectie
    * https://arthub.vlaamsekunstcollectie.be/nl
+   * https://github.com/VlaamseKunstcollectie/Arthub-Frontend
+   * https://github.com/thedatahub/datahub
+   * https://github.com/thedatahub/Datahub-Factory
+   * https://github.com/thedatahub/Datahub-Factory-Pipelines
+   * https://github.com/thedatahub/Datahub-Factory-Arthub
 * BackPAN
 * Documentation
    * Johann will set up a mkdocs installation http://catmandu.jorol.de/
