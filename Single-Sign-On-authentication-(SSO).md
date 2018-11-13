@@ -37,10 +37,27 @@ There are other implementations available:
 All options:
 
 * **package**: implementation of Plack::Auth::SSO. Can be specified as as the full package name (e.g. "Plack::Auth::SSO::ORCID" instead of just "ORCID")
-* **options**: arguments for package. Mostly implementation specific.
+* **options**: arguments for package. Some of these options are common:
+  * session_key: after authentication, a hash is stored in the session containing data about the user, and how he or she was authenticated. See below for more information. Use this if you want this data to be stored elsewhere in the session. Default value is "auth_sso".
+  * uri_base: set to uri_base of LibreCat. Don't use.
+  * authorization_path: path to the Dancer controller where the external user is linked to an internal user.
+  * error_path: path to the Dancer controller that shows an error when authentication fails.
 * **path**: url path the Plack application needs to be attached to. In case your application is proxied: this is the path as it is known within the application.
 * **class**: add these css class names to the login button
 * **class_icon**: add these css class name to the login icon
 * **i18n**: localization key for the button label
+
+Authentication workflow:
+
+* On the login page, a list of buttons appears, one for every SSO you have defined. The button links to the authentication controller.
+* The authentication controller redirects to the SSO
+* The user is redirected back from the SSO to authentication controller.
+
+P.S. the naming of the routes ( e.g. "/auth/cas" ) does not imply that you cannot have multiple SSO's of the same type, but you'll have to attach them to a different path.
+
+e.g.
+
+* /auth/cas-ugent
+* /auth/cas-bielefeld
 
 # Link external user to an internal user
