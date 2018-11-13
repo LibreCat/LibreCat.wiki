@@ -22,7 +22,7 @@ Kouter 29, BE 9000 Gent
 
 # Participants
 
-* Johann Rolschewski
+* Johann Rolschewski ([slides](http://jorol.de/2018-Catmandu-Workshop/#1))
 * Carsten Klee
 * Petra Kohorst
 * Vitali Peil
@@ -55,17 +55,17 @@ Kouter 29, BE 9000 Gent
    * List of modules: https://gist.github.com/vpeil/7b0e64d2a9257cc21c41bed0efe196bf
 * Documentation
    * Johann will set up a [MkDocs](https://www.mkdocs.org/) installation (see http://catmandu.jorol.de/ for example)
-   * see https://metacpan.org/about/missing_modules for best practice of documentation modules  
+   * See https://metacpan.org/about/missing_modules for best practice of documentation modules  
 * LibreCat Validation/FormHandler
 * Best Practice for Perl dependencies
    * In new MkDocs pages we will start with a best practices page
-   * Johann will publish to result of his analysis of Catmandu dependencies
+   * Get list of Catmandu dependencies [here](http://jorol.de/2018-Catmandu-Workshop/tools/dependencies.xlsx)
 * Testing framework against many relevant Catmandu modules
-   * App::cpm
+   * use App::cpm for parallel installation of dependencies
 * Roadmap
 * Master journal list (for autocomplete etc)
    * https://data.dnb.de/opendata/
-   * https://lobid.org/resources/api ( has the data of ZDB )
+   * https://lobid.org/resources/api ( has the data of ZDB  )
    * https://gokb.org/
 * Shorten command line statements
    * https://fishshell.com/
