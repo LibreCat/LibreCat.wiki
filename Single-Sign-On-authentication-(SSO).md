@@ -58,6 +58,8 @@ Authentication workflow:
 * When invalid the user is redirected to error_path (see above).
 * When ok the following information is stored in the session_key "auth_sso":
 
+Example of "auth_sso" for CAS:
+
 ```
 {
   package => "Plack::Auth::SSO::CAS",
@@ -74,6 +76,27 @@ Authentication workflow:
 }
 ```
 
+Example of "auth_sso" for ORCID:
+
+```
+{
+  package => "Plack::Auth::SSO::ORCID",
+  package_id => "Plack::Auth::SSO::ORCID",
+  response => {
+    content => "[json response from orcid]",
+    content_type => "application/json"
+  },
+  uid => "njfranck",
+  info => {
+     email => "nicolas.franck@ugent.be",
+     name => "Nicolas Franck"
+  },
+  extra => {}
+}
+```
+
+* The user is redirect to the **authorization_path**. That is the place where the external is linked to an internal user, and a session is created.
+
 P.S. the naming of the routes ( e.g. "/auth/cas" ) does not imply that you cannot have multiple SSO's of the same type, but you'll have to attach them to a different path.
 
 e.g.
@@ -82,3 +105,44 @@ e.g.
 * /auth/cas-bielefeld
 
 # Link external user to an internal user
+
+This happens in what we call the authorization controller. The user is redirected here 
+after successfull authentication.
+
+Now we have enough information registered in the session key "auth_sso" to make a decision how about to link the external user to an internal one:
+
+* package: type of authentication controller
+* package_id: id of authentication controller. e.g. differentiate between user logged in with CAS from UGent, or one from Bielefeld.
+* uid : unique identifier
+* info : hash containing attributes for the user
+* extra : hash containing additional attributes for the user
+
+## Create an authorization controller
+
+All authorization controller should derive from the base class LibreCat::Auth::SSO.
+
+Current implementations:
+
+* [Simple](https://github.com/LibreCat/LibreCat/blob/master/lib/LibreCat/Auth/SSO/Simple.pm)
+  * calls `user->find_by_username( auth_sso.uid )` to find the user
+
+## Register an authorization controller
+
+Open your Dancer configuration (either config.yml or environments/development.yml):
+
+```
+authorization_sso:
+  - path: "/authorize/sso"
+    package: "Simple"
+```
+
+Common options:
+
+* **path**: path where your plack application is attached to
+* **package**: package name
+* **success_path**:
+  * where should the user be redirected to after the session is created.
+  * Default value: "/"
+* **denied_path**:
+  * where should the user be redirected to if authorization fails.
+  * Default value: "/access_denied"
