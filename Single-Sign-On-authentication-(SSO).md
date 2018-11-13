@@ -34,4 +34,13 @@ There are other implementations available:
 * [ORCID](https://metacpan.org/pod/Plack::Auth::SSO::ORCID)
 * [Shibboleth](https://metacpan.org/pod/Plack::Auth::SSO::Shibboleth)
 
+All options:
+
+* **package**: implementation of Plack::Auth::SSO. Can be specified as as the full package name (e.g. "Plack::Auth::SSO::ORCID" instead of just "ORCID")
+* **options**: arguments for package. Mostly implementation specific.
+* **path**: url path the Plack application needs to be attached to. In case your application is proxied: this is the path as it is known within the application.
+* **class**: add these css class names to the login button
+* **class_icon**: add these css class name to the login icon
+* **i18n**: localization key for the button label
+
 # Link external user to an internal user
