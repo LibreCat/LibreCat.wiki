@@ -73,7 +73,8 @@ Kouter 29, BE 9000 Gent
 * Roadmap
    * [C] Pipelining, reduce, state records
    * [L,C] API + Minion
-   * [L] Research Data Schema.org
+   * [L] Research Data
+       * Schema.org
        * Large file support
        * ZIP
        * Nginx streaming
