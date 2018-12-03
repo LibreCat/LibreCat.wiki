@@ -26,6 +26,7 @@
   * [[Add/Change OAI SRU | Add-Change--OAI--SRU]]
   * [[Add/Change Applications]]
   * [[Add/Export format]]
+  * [[Add/Change facet]]
   * [[Audit messages]]
   * [[Extra Perl Packages]]
   * [[DOI Registration]]
