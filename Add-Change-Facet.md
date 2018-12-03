@@ -3,7 +3,7 @@ To add or change factes, the following files should be edited:
 - `catmandu.local.yml` - the field `default_facts` provides a listing of all facets that need to be searched in Elastic Search
 - `features.yml` - a listing of templates that need to be used to create a facet
 - `locale.[en|de|..].yml` - field `facets` the I18N translations that need to be used for the facet
-- `store.yml` - field field` - search.options.bags.cql_mapping` should contain a CQL mapping for the facet field.
+- `store.yml` - field field` - search.options.index_mappings.publication` should contain the facet field.
 - `views/facets/{facet}.tt` - the template HTML definition of the facet.
 
 ### catmandu.local.yml
@@ -41,4 +41,8 @@ where:
 - *facet* : the name of the facet
 - *facet_template_file* : the template to use to create a facet display
 - *min_terms* : don't display facets with less results than min_terms (default: 2)
+
+### store.yml
+
+The CQL configuration for the field
 
