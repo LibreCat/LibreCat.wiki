@@ -42,7 +42,4 @@ where:
 - *facet_template_file* : the template to use to create a facet display
 - *min_terms* : don't display facets with less results than min_terms (default: 2)
 
-### store.yml
-
-The CQL configuration for the field
 
