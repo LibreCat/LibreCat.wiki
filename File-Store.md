@@ -123,7 +123,7 @@ To get a YAML file for all records with file uploads use the 'publication files'
     embargo: NA
     file_name: cpanfile
 
-To see the CSV listing for a single publication use the 'publication files' command with a record identifier:
+To see the YAML listing for a single publication use the 'publication files' command with a record identifier:
 
     $ bin/librecat publication files 000000002
     ---
