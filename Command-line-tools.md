@@ -320,6 +320,28 @@ This file needs to be uploaded using the `librecat publication files` command.
 bin/librecat publication files embargo_update.yml
 ```
 
+### reqcopy : view the request a copy database
+
+Show listing of all active request a copy requests
+```
+bin/librecat reqcopy list
+```
+
+Show the details of one request a copy request
+```
+bin/librecat reqcopy get <id>
+```
+
+Expire all old request a copy requests
+```
+bin/librecat reqcopy expire
+```
+
+Delete manually one request a copy request
+```
+bin/librecat reqcopy delete <id>
+```
+
 ### queue: view the job queue status
 
 Show the job queue status
