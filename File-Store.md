@@ -1,3 +1,5 @@
+## File Store Backend
+
 File Stores are used in LibreCat to store uploaded files. The location of the store is configured in the file 'config/files.yml'.
 
     filestore:
@@ -56,6 +58,8 @@ To view the content of a file use the <tt>file_store get</tt> command with the n
     ... {content} ...
 
 File can be deleted with the <tt>file_store delete</tt> command and the entire container can be deleted with the <tt>file_store purge</tt> command.
+
+## Publication File Metadata
 
 When changing the content of a FileStore container, the metadata records aren't updated. Adding or deleting
 files to the container will not change the database, nor will they be visible in the web interface.
