@@ -14,8 +14,7 @@ created based on the record identifier of the associated publication. For instan
 12345 are stored in the directory <tt>data/file_uploads/000/012/345</tt>.
 
 It is possible to upload files using other filestore implementations. As a demonstration LibreCat provides an
-implementation in the [BagIt](https://en.wikipedia.org/wiki/BagIt) format or into a [FedoraCommons 3](http://fedorarepository.org/) database. The 'catmandu.files.yml' contains an example of such a configuration.
-To use for instance the 'BagIt' implementation, overwrite the <tt>filestore.default</tt> settings:
+implementation in the [BagIt](https://en.wikipedia.org/wiki/BagIt) format or into a [FedoraCommons 3](http://fedorarepository.org/) database. BagIt containers add support for checksums to files. The 'catmandu.files.yml' contains an example of such a configuration. To use for instance the 'BagIt' implementation, overwrite the <tt>filestore.default</tt> settings:
 
     filestore:
         default: &filestore_settings
@@ -65,8 +64,7 @@ When changing the content of a FileStore container, the metadata records aren't 
 files to the container will not change the database, nor will they be visible in the web interface.
 
 To keep the container in sync with the web interface a listing of files need to be uploaded into the database.
-This can be done with the 'publication files' command and a YAML file containing the files and metadata that need
-to be added to the metadata record:
+This can be done with the 'publication files' command and a YAML file containing the files and metadata that needs to be added to the metadata record:
 
     $ cat files.yml
     ---
@@ -108,7 +106,7 @@ Given this file the metadata record will be updated with the <tt>publication fil
 
 When updating the record all previous stored values will be overwritten if they are different from the provided
 YAML file. If files weren't previously available in the record, they will be added. Also an automatic regeneration
-of the record thumbnail will be triggered by this command.
+of the record thumbnails will be triggered by this command.
 
 To get a YAML file for all records with file uploads use the 'publication files' command without a file argument:
 
