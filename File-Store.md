@@ -169,4 +169,8 @@ The output of these `file_store` command can be imported to the metadata record 
 
     $ bin/librecat publication file --csv /tmp/import.csv
 
-Using this command the metadata records for the records `000000002`, `000000005` and `002737386` will be updated. Any files that are not in the CSV file but available in the metadata record will be **deleted**. Any metadata updates to files will be merged with **exisiting** data found in the record. New added files in the CSV will be **added** to the metadata record.
+Using this command the metadata records for the records `000000002`, `000000005` and `002737386` will be updated. Any metadata updates to files will be merged with **exisiting** data found in the record. New added files in the CSV will be **added** to the metadata record. It is not possible to **delete** files from the record in this way, the `librecat publication file` will fail with a message like:
+
+```
+FATAL - cowardly refusing to delete `camel.fix` from 2737388 at /opt/librecat/local/lib/perl5/App/Cmd.pm line 468.
+```
