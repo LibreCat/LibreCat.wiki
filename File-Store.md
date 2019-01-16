@@ -142,7 +142,9 @@ To see the YAML listing for a single publication use the 'publication files' com
     embargo: NA
     file_name: cpanfile
 
-To create a CSV file for a FileStore container use the 'store --csv get' command:
+## Upload files to the FileStore and metadata record using CSV
+
+There is also CSV support in both the `librecat file_store` and `librecat publication file` commands. To create a CSV file for a FileStore container use the 'store --csv get' command:
 
     $ bin/librecat file_store --csv get 000000002
     id       	file_name        access_level   relation  embargo
@@ -156,7 +158,6 @@ Or, the the 'file_store --csv list' to get a CSV file for all containers:
     000000002	183589768.pdf
     000000002	cpanfile
     000000005	183589768.pdf
-    000000010	slides.pdf
     002737386	cpanfile
     002737386	iconen.png
     002737386	new ODS JC Assenede.jpg
@@ -164,4 +165,8 @@ Or, the the 'file_store --csv list' to get a CSV file for all containers:
 
 In all FileStore CSV listings the access_level, relation and embargo fields aren't filled out. They are only available in the metadate store. These fields are provided as a template to be added by hand (if they need to be changed).
 
-The CSV files can be used to add uploads via the command line to the metadata records, but also to change the ordering of files in records or change any of the file metadata fields.
+The output of these `file_store` command can be imported to the metadata record using the `librecat publication file` command:
+
+    $ bin/librecat publication file --csv /tmp/import.csv
+
+Using this command the metadata records for the records `000000002`, `000000005` and `002737386` will be updated. Any files that are not in the CSV file but available in the metadata record will be **deleted**. Any metadata updates to files will be merged with **exisiting** data found in the record. New added files in the CSV will be **added** to the metadata record.
