@@ -131,7 +131,7 @@ Current implementations:
 Open your Dancer configuration (either config.yml or environments/development.yml):
 
 ```
-authorization_sso:
+session_sso:
   - path: "/authorize/sso"
     package: "Simple"
 ```
