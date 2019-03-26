@@ -13,7 +13,7 @@ Stop all cron scripts (need *root* privileges):
 # /etc/init.d/crond stop
 ```
 
-Install the **Oscar** installation into a **separate directory** from the Nora installation and follow the [[Installation]] instructions. We assume there are now two installations available on your server:
+Install the **Oscar** installation into a **separate directory** from the Nora installation and follow the installation instructions. We assume there are now two installations available on your server:
 
    * `/opt/librecat-nora` - the **Nora** installation
    * `/opt/librecat-oscar` - the **Oscar** installation
