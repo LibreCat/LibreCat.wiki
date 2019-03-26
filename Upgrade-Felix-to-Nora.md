@@ -1,4 +1,4 @@
-Please follow the steps below to upgrade you **Felix** installation to a **Nora** installation.
+Please follow the steps below to upgrade your **Felix** installation (version 0.X.X) to a **Nora** installation (version 1.X.X).
 
 Stop the LibreCat web frontend and workers (need *root* privileges):
 
