@@ -20,6 +20,12 @@ Install the **Oscar** installation into a **separate directory** from the Nora i
 
 ### Catmandu.local.yml
 
-Update the `default_facets` in your `conf/catmandu.local.yml` file by copying the section from the `conf/catmandu.local.yml-example` file.
+Update the `default_facets` in your `config/catmandu.local.yml` file by copying the section from the `config/catmandu.local.yml-example` file.
 
 See https://github.com/LibreCat/LibreCat/issues/579 for detailed changed in facets and search issues.
+
+### Store.yml
+
+There are many configuration changes in the `config/store.yml` file. When you have changed the default LibreCat ElasticSearch settings or added own search fields in a local layer, please consult the guidelines in https://github.com/LibreCat/LibreCat/issues/579 to update the configuration. 
+
+When you didn't touch the default LibreCat settings, then nothing needs to be done.
