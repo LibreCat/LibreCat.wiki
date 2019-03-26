@@ -13,7 +13,7 @@ Stop all cron scripts (need *root* privileges):
 # /etc/init.d/crond stop
 ```
 
-Install the **Nora** installation into a **separate directory** from the Felix installation and follow the [[Installation]] instructions. We assume there are now two installations available on your server:
+Install the **Nora** installation into a **separate directory** from the Felix installation and follow the installation instructions. We assume there are now two installations available on your server:
 
    * `/opt/librecat-felix` - the **Felix** installation
    * `/opt/librecat-nora` - the **Nora** installation
