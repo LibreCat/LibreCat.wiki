@@ -36,7 +36,8 @@
 * Next Generation Repository
   * [[Signposting]]
 * Upgrade
-  * [[Upgrade Felix to Nora]]
+  * [[Upgrade Nora to Oscar]] 1.*.* -> 2.0.0
+  * [[Upgrade Felix to Nora]] 0.*.* -> 1.0.0
   * [[Upgrade Master Installation]]
   * [[Upgrade Dev Environment]]
 * [[Cookbook]]
