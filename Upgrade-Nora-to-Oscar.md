@@ -17,3 +17,9 @@ Install the **Oscar** installation into a **separate directory** from the Nora i
 
    * `/opt/librecat-nora` - the **Nora** installation
    * `/opt/librecat-oscar` - the **Oscar** installation
+
+### Catmandu.local.yml
+
+Update the `default_facets` in your `conf/catmandu.local.yml` file by copying the section from the `conf/catmandu.local.yml-example` file.
+
+See https://github.com/LibreCat/LibreCat/issues/579 for detailed changed in facets and search issues.
