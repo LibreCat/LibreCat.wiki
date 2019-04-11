@@ -68,7 +68,7 @@ default_facets:
         order: {_key: desc}
 ```
 
-- any facet regex options need to be replaces by `include` and is anchored by default. E.g.
+- any facet `regex` option need to be replaced by `include` and is anchored by default. This option shows only facet values that matches a specific regular expression. E.g.
 
 ```
 default_facets:
@@ -88,6 +88,33 @@ default_facets:
         field: 'year'
         size: 20
         include: 'alice|bob|charly'
+```
+
+- any facet `all_terms` option becomes `min_doc_count: 0`. With this option one can show all the values of a facet.
+- any facet `facet_filter` options are replaced by nested aggregation. This is only important when you define 
+facets in Perl code. E.g.:
+
+```
+facets => {
+    co_author => {
+        terms => {field => 'author._id', exclude => [$person->{_id}]},
+        facet_filter => {term => {'author._id' => $person->{_id}}},
+    }
+}
+```
+
+becomes:
+
+```
+aggs => {
+    co_author => {
+        filter => {term => {'author._id' => $person->{_id}}},
+        aggs => {
+            filtered_co_author => {
+                terms => {field => 'author._id', exclude => [$person->{_id}]},
+        }
+    }
+}
 ```
 
 See https://github.com/LibreCat/LibreCat/issues/579 for detailed changed in facets and search issues.
