@@ -21,12 +21,11 @@ Install the **Oscar** installation into a **separate directory** from the Nora i
 ### Catmandu.local.yml
 
 Copy the `config/catmandu.local.yml` from `/opt/librecat-nora` to `/opt/librecat-oscar` and edit the local settings.
+Update the `default_facets` in your `/opt/librecat-oscar/config/catmandu.local.yml` file by copying the section from the `/opt/librecat-oscar/config/catmandu.local.yml-example` file.
 
 When you didn't change any of the fields in the `default_facets`, then you are ok and can skip the rest of this section.
 
 When you did define local facets, or changed how the default facets behaved, then read on.
-
-Update the `default_facets` in your `/opt/librecat-oscar/config/catmandu.local.yml` file by copying the section from the `/opt/librecat-oscar/config/catmandu.local.yml-example` file.
 
 **Important** changes for the `default_facets` field:
 
@@ -130,6 +129,8 @@ There are many configuration changes in the `/opt/librecat-oscar/config/store.ym
 When you didn't change any of the `store.yml` or don't have any *local facets*, then you are ok and you can skip the rest of this section.
 
 When you did made local changes to the `default_facets` or added local indexed or stored fields than read on.
+
+**Important** changes for the `store.yml` file:
 
 - The `include_in_all` option in `index_mapping` doesn't work anymore. One needs to create an `all` index and `copy_to` this new `all` field for every index entry. E.g.
 
