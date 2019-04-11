@@ -296,7 +296,7 @@ move_field(data_reuse_license,license);
 lookup(license, license_update.csv, delete: 1)
 ```
 
-Second, create a file license_update.csv with the following content:
+Second, create a file `license_update.csv` with the following content:
 
 ```csv
 old,new
