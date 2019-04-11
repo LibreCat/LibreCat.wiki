@@ -229,7 +229,7 @@ https://www.elastic.co/downloads/
 See [[Sample-ElasticSearch-init.d-script]] for a sample init.d script on CentOS 6 installations. Consult your
 local system administrator before any ElasticSearch installation in a production system.
 
-## Initialise and reindex the data
+## Initialise the index and reindex the data
 
 Go to your new Oscar installation `/opt/librecat-oscar` and initalise and reindex all your data.
 
