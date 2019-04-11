@@ -252,6 +252,21 @@ $ ./index.sh init
 $ ./index.sh reindex
 ```
 
+## Legacy routes
+
+The following routes (URLs) were deprecated and are not anymore available in the Oscar installation:
+
+- http://yourhost/ **publication** /<id>
+- http://yourhost/ **data** /<id>
+
+These routes are all now only available via:
+
+- http://yourhost/ **record** /<id>
+
+To keep supporting the old URLs, add these lines to your Apache VHost configuration:
+
+{{TODO}}
+
 ## Update the startup scripts
 
 Update the paths to the new installation directory in your local `/etc/init.d` scripts (or startup system of choice).
