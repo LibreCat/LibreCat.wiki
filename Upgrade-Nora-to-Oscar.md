@@ -18,6 +18,10 @@ Install the **Oscar** installation into a **separate directory** from the Nora i
    * `/opt/librecat-nora` - the **Nora** installation
    * `/opt/librecat-oscar` - the **Oscar** installation
 
+## Prerequisites
+
+Before doing any upgrade steps, please consult the changes in the files below. The new **Oscar** installation contains support for ElasticSearch 6.x. Alas, there are many incompatible changes with previous ElasticSearch implementations. We try in the following steps to make the number of required changes to a minimum.
+
 ### Catmandu.local.yml
 
 Copy the `config/catmandu.local.yml` from `/opt/librecat-nora` to `/opt/librecat-oscar` and edit the local settings.
@@ -215,3 +219,45 @@ for my $term (@{$hits->{aggregations}{organizations}{buckets}}) {
 ```
 
 See https://github.com/LibreCat/LibreCat/issues/579 for detailed changes in facets and search Perl code.
+
+## Elastic Search
+
+Stop the current Elastic Search daemon and upgrade your local Elastic Search installation to version 6.0 or better. 
+
+https://www.elastic.co/downloads/
+
+See [[Sample-ElasticSearch-init.d-script]] for a sample init.d script on CentOS 6 installations. Consult your
+local system administrator before any ElasticSearch installation in a production system.
+
+## Initialise and reindex the data
+
+Go to your new Oscar installation `/opt/librecat-oscar` and initalise and reindex all your data.
+
+```
+$ cd /opt/librecat-oscar
+$ ./index.sh init
+$ ./index.sh reindex
+```
+
+## Update the startup scripts
+
+Update the paths to the new installation directory in your local `/etc/init.d` scripts (or startup system of choice).
+
+Update the paths to the new installation directory for your local cron scripts.
+
+## Start system
+
+Start LibreCat and the workers (need *root* privileges):
+
+```
+# /etc/init.d/librecat start
+# /etc/init.d/librecat-workers start
+```
+
+Start all cron scripts (need *root* privileges):
+
+```
+# /etc/init.d/crond stop
+```
+
+
