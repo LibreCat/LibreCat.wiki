@@ -265,7 +265,15 @@ These routes are all now only available via:
 
 To keep supporting the old URLs, add these lines to your Apache VHost configuration:
 
-{{TODO}}
+```
+<VirtualHost *:80>
+  ...
+  RewriteEngine on
+  RewriteRule ^/data/(.*) http://yourhost/record/$1 [R]
+  RewriteRule ^/publication/(.*) http://yourhost/record/$1 [R]
+  ...
+</VirtualHost>
+```
 
 ## Update the startup scripts
 
