@@ -20,7 +20,10 @@ Install the **Oscar** installation into a **separate directory** from the Nora i
 
 ### Catmandu.local.yml
 
-Copy the `config/catmandu.local.yml` from `/opt/librecat-nora` to `/opt/librecat-oscar` .
+Copy the `config/catmandu.local.yml` from `/opt/librecat-nora` to `/opt/librecat-oscar` and edit the local settings.
+
+When you didn't change any of the fields in the `default_facets`, then you are ok. 
+When you did define local facets, or changed how the default facets behaved, then read on.
 
 Update the `default_facets` in your `/opt/librecat-oscar/config/catmandu.local.yml` file by copying the section from the `/opt/librecat-oscar/config/catmandu.local.yml-example` file.
 
@@ -121,6 +124,56 @@ See https://github.com/LibreCat/LibreCat/issues/579 for detailed changes in face
 
 ### Store.yml
 
-There are many configuration changes in the `/opt/librecat-oscar/config/store.yml` file. When you have changed the default LibreCat ElasticSearch settings or added own search fields in a local layer, please consult the guidelines in https://github.com/LibreCat/LibreCat/issues/579 to update the configuration. 
+There are many configuration changes in the `/opt/librecat-oscar/config/store.yml` file. 
 
-When you didn't touch the default LibreCat settings, then nothing needs to be done.
+When you didn't change any of the `store.yml` settings then you are ok. 
+When you did made local changes to the `default_facets` or added local indexed or stored fields than read on.
+
+- The `include_in_all` option in `index_mapping` doesn't work anymore. One needs to create an `all` index and `copy_to` this new `all` field for every index entry. E.g.
+
+```
+all:
+  type: text
+title:
+  type: text
+  copy_to: all
+year:
+  type: text
+  copy_to: all
+```
+
+This `all` field also needs to be added to the `cql_mapping` field:
+
+```
+cql_mapping:
+  default_index: basic
+  indexes:
+    basic:
+      field: all
+```
+
+- All `{type: string}` in the `mapping` sections need to be replaced with `{type: text}`
+- All `{type: string, index: not_analyzed}` in the `mapping` sections need to be placed with `{type: keyword}`
+- When you created a **local facet** you need to add the `fielddata: true` option in the field `mapping`
+- All `{type: multi_field}` need to be changed into a more general syntax. E.g.
+
+```
+funder:
+   type: multi_field
+   fields:
+     funder: {type: string}
+     exact: {type: string, analyzer: name}
+```
+
+becomes:
+
+```
+funder:
+   type: text
+   fields:
+     exact: {type: text, analyzer: name}
+```
+
+By default the `funder` is of type `text` but the `funder.exact` will have another `name` analyzer.
+
+See https://github.com/LibreCat/LibreCat/issues/579 for detailed changes in facets and search Perl code.
