@@ -179,4 +179,9 @@ funder:
 
 By default the `funder` is of type `text` but the `funder.exact` will have another `name` analyzer.
 
+- only real booleans are accepted, replace `store: 1` or `store: yes` by `store: 'true'`, etc
+(**quotes are needed because perl has no boolean type**).
+
+- remove the `_id` field from your mapping if you still have it in there.
+
 See https://github.com/LibreCat/LibreCat/issues/579 for detailed changes in facets and search Perl code.
