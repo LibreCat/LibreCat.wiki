@@ -220,9 +220,9 @@ for my $term (@{$hits->{aggregations}{organizations}{buckets}}) {
 
 See https://github.com/LibreCat/LibreCat/issues/579 for detailed changes in facets and search Perl code.
 
-## Elastic Search
+## ElasticSearch
 
-Stop the current Elastic Search daemon and upgrade your local Elastic Search installation to version 6.0 or better. 
+Stop the current ElasticSearch daemon and upgrade your local ElasticSearch installation to version 6.0 or better. 
 
 https://www.elastic.co/downloads/
 
