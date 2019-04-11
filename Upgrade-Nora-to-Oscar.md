@@ -275,6 +275,51 @@ To keep supporting the old URLs, add these lines to your Apache VHost configurat
 </VirtualHost>
 ```
 
+## Data Migration
+
+The new installation requires some data migration.
+
+a. Backup your publication data first:
+
+```bash
+$ bin/librecat publication export > publications.yml
+```
+
+b. Do the necessary data conversion:
+
+First, create a file `oscar.fix` with the following content:
+
+```bash
+reject all_match(status, deleted)
+move_field(cc_license,license);
+move_field(data_reuse_license,license);
+lookup(license, license_update.csv, delete: 1)
+```
+
+Second, create a file license_update.csv with the following content:
+
+```csv
+old,new
+PDDL,pddl_1_0
+ODC-By,odc-by_1_0
+ODbL,odbl_1_0
+cc_0,cc_0_1_0
+cc_by,cc_by_4_0
+cc_by_sa,cc_by_sa_4_0
+```
+Now, run the following command for the data conversion:
+
+```bash
+$ catmandu convert YAML to YAML --fix oscar.fix  < publications.yml >licenses.yml
+```
+
+c. Finally, validate and add your data: 
+
+```bash
+$ bin/librecat publication valid licenses.yml
+$ bin/librecat publication add licenses.yml
+```
+
 ## Update the startup scripts
 
 Update the paths to the new installation directory in your local `/etc/init.d` scripts (or startup system of choice).
