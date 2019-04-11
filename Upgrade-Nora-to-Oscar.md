@@ -128,7 +128,7 @@ There are many configuration changes in the `/opt/librecat-oscar/config/store.ym
 
 When you didn't change any of the `store.yml` or don't have any *local facets*, then you are ok and you can skip the rest of this section.
 
-When you did made local changes to the `default_facets` or added local indexed or stored fields than read on.
+When you did made local changes to the `default_facets` or added local indexed or stored fields, then read on.
 
 **Important** changes for the `store.yml` file:
 
@@ -183,5 +183,35 @@ By default the `funder` is of type `text` but the `funder.exact` will have anoth
 (**quotes are needed because perl has no boolean type**).
 
 - remove the `_id` field from your mapping if you still have it in there.
+
+See https://github.com/LibreCat/LibreCat/issues/579 for detailed changes in facets and search Perl code.
+
+### Local controllers
+
+When you didn't change any of the Perl code of the controllers, then you are ok and you can skip the rest of this section.
+
+When you did made local changes to the local Perl code, then read on.
+
+**Important** changes for the local Perl code:
+
+- `$hits->{facets}` is now `$hits->{aggregations}`
+- aggregations are collected into buckets
+- translating a simple terms facet is straightforward:
+
+```
+for my $term (@{$hits->{facets}{organizations}{terms}}) {
+    print $term->{term};
+    print $term->{count};
+}
+```
+
+becomes
+
+```
+for my $term (@{$hits->{aggregations}{organizations}{buckets}}) {
+    print $term->{key};
+    print $term->{doc_count};
+}
+```
 
 See https://github.com/LibreCat/LibreCat/issues/579 for detailed changes in facets and search Perl code.
