@@ -24,6 +24,72 @@ Copy the `config/catmandu.local.yml` from `/opt/librecat-nora` to `/opt/librecat
 
 Update the `default_facets` in your `/opt/librecat-oscar/config/catmandu.local.yml` file by copying the section from the `/opt/librecat-oscar/config/catmandu.local.yml-example` file.
 
+**Important** changes for the `default_facets` field:
+
+- the `fields` array should be replaced with `field`. E.g.
+
+```
+default_facets:
+  open_access:
+     terms: 
+       fields: ['oa']
+       size: 1
+```
+
+becomes:
+
+```
+default_facets:
+  open_access:
+     terms: 
+       field: oa
+       size: 1
+```
+
+- the `order: 'reverse_term'` becomes `order: {_key: desc}`. E.g.:
+
+```
+default_facets:
+   year:
+      terms:
+        field: 'year'
+        size: 100
+        order: 'reverse_term'
+```
+
+becomes:
+
+```
+default_facets:
+   year:
+      terms:
+        field: 'year'
+        size: 20
+        order: {_key: desc}
+```
+
+- any facet regex options need to be replaces by `include` and is anchored by default. E.g.
+
+```
+default_facets:
+   my_subject:
+      terms:
+        field: 'year'
+        size: 20
+        regex: '^alice|bob|charly$'
+```
+
+becomes:
+
+```
+default_facets:
+   my_subject:
+      terms:
+        field: 'year'
+        size: 20
+        include: 'alice|bob|charly'
+```
+
 See https://github.com/LibreCat/LibreCat/issues/579 for detailed changed in facets and search issues.
 
 ### Store.yml
