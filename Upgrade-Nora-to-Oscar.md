@@ -18,6 +18,19 @@ Install the **Oscar** installation into a **separate directory** from the Nora i
    * `/opt/librecat-nora` - the **Nora** installation
    * `/opt/librecat-oscar` - the **Oscar** installation
 
+Enter the Oscar installation directory and build all Per dependencies:
+
+```
+$ cd /opt/librecat-oscar
+$ carton
+```
+
+Generate all forms:
+
+```
+make generate
+```
+
 ## Prerequisites
 
 Before doing any upgrade steps, please consult the changes in the files below. The new **Oscar** installation contains support for ElasticSearch 6.x. Alas, there are many incompatible changes with previous ElasticSearch implementations. We try in the following steps to make the number of required changes to a minimum.
