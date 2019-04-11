@@ -117,7 +117,7 @@ aggs => {
 }
 ```
 
-See https://github.com/LibreCat/LibreCat/issues/579 for detailed changed in facets and search issues.
+See https://github.com/LibreCat/LibreCat/issues/579 for detailed changes in facets and search Perl code.
 
 ### Store.yml
 
