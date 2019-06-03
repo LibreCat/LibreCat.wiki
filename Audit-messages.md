@@ -15,14 +15,6 @@ should be added to the `after_fixes`. In the example below the audit messages ar
       - audit_message
 ```
 
-To have the generated audit messages stored an `audit` [[Worker | Workers]] should be up and running:
-
-```(bash)
-$ bin/librecat queue status | grep audit
-| 34 | 127.0.0.1 | -  | audit     |
-| audit    | 0      | 0    | 1    | 1       |
-```
-
 The audit messages can be viewed with the `librecat audit` command:
 
 ```(bash)
