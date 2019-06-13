@@ -1,4 +1,4 @@
-Extra Perl packages can be added to a Librecat installation with help of a [[Layers (1.X.X)]]. In the examples below
+Extra Perl packages can be added to a Librecat installation with help of a [[Layer | Layers (1.X.X)]]. In the examples below
 we assume a `/opt/librecat-myorg` layer directory was created and configured in `layers.yml`.
 
 To add new Perl packages to the installation, create in the layers directory a `cpanfile` with a listing of
