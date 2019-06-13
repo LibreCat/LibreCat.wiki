@@ -1,4 +1,4 @@
-In the previous sections [[Add/Change Fields (1.X.X)]] and [[Add/Change Fields - Front-End (1.X.X)]] demonstrated how fields can be 
+In the previous sections [[Add/Change Fields (1.X.X)]] and [[Add/Change Fields Front-End (1.X.X)]] demonstrated how fields can be 
 added or changed in the backend or front-end of the LibreCat. In this sections some hints will be provided to add new 
 fields to the OAI and SRU backends and change other configuration settings for these services.
 
