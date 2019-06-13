@@ -91,7 +91,7 @@ to the metadata record. All the field that can be set are:
 * **access_level** - file access (open_access,local,closed,request)
 * **content_type** - MIME type of the file
 * **creator** - creator of the file
-* **relation** - relation of the file to the record (see [[Data-schema#publication]])
+* **relation** - relation of the file to the record (see [[Data-schema (1.X.X)]])
 * **embargo** - embargo period (or NA to delete the embargo)
 * **embargo_to** - access_level to set after embargo period (or NA to delete embargo_to field)
 * **title** - title of the file (or NA to delete the title)
