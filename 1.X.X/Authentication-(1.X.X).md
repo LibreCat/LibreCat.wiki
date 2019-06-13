@@ -1,5 +1,5 @@
 Authentication in LibreCat is done via a sequence of authentication methods configured by the 'authentication' key found
-in the file 'config/catmandu.local.yml' (it is highly **recommended** to use the [[Layers]] feature when creating local settings):
+in the file 'config/catmandu.local.yml' (it is highly **recommended** to use the [[Layers (1.X.X)]] feature when creating local settings):
 
 ```(yaml)
 authentication:
