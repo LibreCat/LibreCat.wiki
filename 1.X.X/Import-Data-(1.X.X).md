@@ -101,5 +101,5 @@ command:
     added 9
 
 Next steps: 
-* read in the [[Data schema]] section how to map your own data to LibreCat.
-* read in the [[File store]] section how to upload binary files.
+* read in the [[Data schema (1.X.X)]] section how to map your own data to LibreCat.
+* read in the [[File store (1.X.X)]] section how to upload binary files.
