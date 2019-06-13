@@ -32,7 +32,7 @@ Currently LibreCat supports the following export formats:
 * dc_json
 * csl_json
 
-A new format can be added by editing the `config/route.yml` file, or better create a new `config/route.yml` in your local [[Layer | Layers]] with the new format parameters:
+A new format can be added by editing the `config/route.yml` file, or better create a new `config/route.yml` in your local [[Layer | Layers (1.X.X)]] with the new format parameters:
 
 ```
 _prefix:
