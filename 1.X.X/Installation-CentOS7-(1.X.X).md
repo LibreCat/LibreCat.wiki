@@ -183,7 +183,7 @@ To support MathJax in the LibreCat record input a [MathJax](https://www.mathjax.
     $ unzip ../../v2.6-latest.zip
     $ mv MathJax-2.6-latest MathJax
 
-See [[MathJax]] for more information.
+See [[MathJax (1.X.X)]] for more information.
 
 #### Markdown (deprecated)
 
@@ -195,7 +195,7 @@ To support Markdown in the LibreCat record input a [Commonmark](http://commonmar
     $ cd public/javascripts/commonmarkjs/dist/
     $ wget --no-check-certificate https://raw.githubusercontent.com/jgm/commonmark.js/master/dist/commonmark.min.js
 
-See and read [[Markdown]] first before installing this library.
+See and read [[Markdown (1.X.X)]] first before installing this library.
 
 #### Integration of Markdown and MathJax
 Just downloading Markdown and MathJax dependencies doesn't work. You will also need to reference the libraries in the front end code. The prefered way is to reference both in the file `views/footer.tt` (before the closing `</body>` tag) like this:
@@ -259,4 +259,4 @@ Test if the CSL processor is running:
            --data @sampledata.json -X POST \
            'http://127.0.0.1:8085?responseformat=html&style=modern-language-association'
 
-See [[Citation Style Language]] for more information.
+See [[Citation Style Language (1.X.X)]] for more information.
