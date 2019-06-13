@@ -1,4 +1,4 @@
-[MathJax](http://docs.mathjax.org/en/latest/index.html) can be imported into any field and displayed in the web interface if the MathJax libraries are installed in LibreCat (see [[Installation]]).
+[MathJax](http://docs.mathjax.org/en/latest/index.html) can be imported into any field and displayed in the web interface if the MathJax libraries are installed in LibreCat (see [[Installation CentOS7 (1.X.X)]]).
 
 To use MathJax use the $..$ delimiters for inline mathematical expressions. E.g.
 
