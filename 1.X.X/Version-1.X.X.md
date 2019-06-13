@@ -2,7 +2,7 @@
 
 * Installation
   * [[Installation CentOS6 (1.X.X)]]
-  * [[Installation CentOS7(1.X.X)]]
+  * [[Installation CentOS7 (1.X.X)]]
   * [[Debian (1.X.X)]]
 * [[Architecture (1.X.X)]]
 * [[Configuration (1.X.X)]]
