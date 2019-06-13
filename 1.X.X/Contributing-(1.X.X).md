@@ -1,7 +1,7 @@
 # Patch Submission
 
 The LibreCat development team uses GitHub to collaborate. We greatly appreciate
-[contributions](Contribution) submitted via GitHub, as it makes tracking these 
+[[contributions| Contribution (1.X.X)]] submitted via GitHub, as it makes tracking these 
 contributions and applying them much, much easier. This gives your contribution 
 a much better chance of being integrated into LibreCat quickly!
 
