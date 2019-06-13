@@ -1,0 +1,272 @@
+The existing data schema is defined in the `catmandu.schemas.yml` file. The schemas belows contains the following entities: award, publication, researcher, department, project, research group. All provides data types reflect the input validation of the web forms and should be treated as a "loose", "good enough" validation when the web forms are a free text field and as a strict, exact validation when the forms use a selection.
+
+Use the command line tool 'bin/librecat' to generate this documentation:
+
+    $ bin/librecat schemas markdown
+
+Or to view the JSON schema of one entity:
+
+    $ bin/librecat schemas get publication
+
+
+{*Generated on Thu Nov 30 13:27:18 2017 by 'bin/librecat schemas markdown'*}
+
+## department
+
+| machine name | data type | description | mandatory |
+| --- | --- | --- | --- |
+| _id | string or integer | Department identifier | Y |
+| _version | integer |  |  |
+| date_created | string | Department creation date |  |
+| date_updated | string | Department last update date |  |
+| display | string | Displayed name |  |
+| layer | string or integer | Depth in the organizational tree | Y |
+| name | string | Department name |  |
+| tree | array | Hierarchical structure | Y |
+| -tree._id | string or integer | Parent department |  |
+
+## project
+
+| machine name | data type | description | mandatory |
+| --- | --- | --- | --- |
+| _id | string | Project identifier | Y |
+| _version | integer |  |  |
+| acronym | string | Project acronym |  |
+| affiliation | string | Project's affiliation |  |
+| alternative_name | string | Project's alternative name |  |
+| call_identifier | string or integer | Identifier of the call |  |
+| cooperator | array | Cooperating partner |  |
+| date_created | string | The project creation date |  |
+| date_updated | string | The project last modification date |  |
+| description | string | Description of the project |  |
+| designated_editor | array | Designated editor |  |
+| -designated_editor.first_name | string | Designated editor first name |  |
+| -designated_editor.last_name | string | Designated editor last name |  |
+| end_date | string | Ending date |  |
+| funded | string or integer | Flag of funding status |  |
+| funder | array | Funding agency |  |
+| grant_number | string or integer | Grant number |  |
+| member | array | Participating university members |  |
+| -member.first_name | string | Participating university members first name |  |
+| -member.last_name | string | Participating university members last name |  |
+| name | string | Project name | Y |
+| owner | array | Project's owners |  |
+| -owner.first_name | string | Project's owners first name |  |
+| -owner.last_name | string | Project's owners last name |  |
+| principal_investigator | array | Principal investigators |  |
+| -principal_investigator.first_name | string | Principal investigators first name |  |
+| -principal_investigator.last_name | string | Principal investigators last name |  |
+| psp_element | string or integer | ??? |  |
+| sc39 | string or integer | ??? |  |
+| start_date | string | Starting date |  |
+| url | string | Project's URL |  |
+
+## publication
+
+| machine name | data type | description | mandatory |
+| --- | --- | --- | --- |
+| _id | string or integer | Publication identifier | Y |
+| _version | integer |  |  |
+| abstract | array | Abstract |  |
+| -abstract.lang | string | Abstract used language |  |
+| -abstract.text | string | Abstract content |  |
+| accept | string or integer | Flag agree with the copyright and license |  |
+| alternative_id | array | Returned Record Ids |  |
+| alternative_title | array | Alternative title |  |
+| applicant | array | Patent applicant |  |
+| application_date | string | Patent application date |  |
+| application_number | string or integer | Patent application number |  |
+| article_number | string | Article number |  |
+| article_type | string | Article type |  |
+| author | array | Author |  |
+| -author.first_name | string | Person first name |  |
+| -author.full_name | string | Person full name |  |
+| -author.id | string or integer | Identifier of person |  |
+| -author.last_name | string | Person last name |  |
+| -author.orcid | string | Person's ORCID iD |  |
+| cc_license | string | Files copyright |  |
+| ccs_class | array | Computing Classification System |  |
+| citation | object |  |  |
+| conference | object | Conference details |  |
+| -conference.end_date | string | Conference end date |  |
+| -conference.location | string | Conference location |  |
+| -conference.name | string | Conference name |  |
+| -conference.start_date | string | Conference start date |  |
+| corporate_editor | array | Corporate editors |  |
+| creator | object | Creator |  |
+| -creator.id | string or integer | Creator id |  |
+| -creator.login | string | Creator user name |  |
+| data_reuse_license | string | Data re-use license |  |
+| date_created | string | Record creation date |  |
+| date_updated | string | Record last update date |  |
+| ddc | array | Dewey Decimal Classification |  |
+| defense_date | string | Date of dissertation defense |  |
+| department | array | Department |  |
+| -department._id | string or integer | Department identifier | Y |
+| -department.tree | array | Hierarchical structure |  |
+| -tree._id | string or integer | Parent department |  |
+| doi | string or integer | DOI |  |
+| edition | string or integer | Edition |  |
+| editor | array | Editor |  |
+| -editor.first_name | string | Person first name |  |
+| -editor.full_name | string | Person full name |  |
+| -editor.id | string or integer | Identifier of person |  |
+| -editor.last_name | string | Person last name |  |
+| -editor.orcid | string | Person's ORCID iD |  |
+| email | string | Email address (of dissertation student) |  |
+| extern | string or integer | Published while at external organization |  |
+| external_id | object | External identifier |  |
+| -external_id.ahf | array | ??? |  |
+| -external_id.arxiv | array | Arxiv identifier |  |
+| -external_id.inspire | array | Inspire identifier |  |
+| -external_id.isi | array | Web of Science identifier |  |
+| -external_id.opac | array | Opac identifier |  |
+| -external_id.pmid | array | PubMed identifier |  |
+| -external_id.scoap3 | array | ??? |  |
+| -external_id.unknown | array | Unknown source identifier |  |
+| file | array | File uploads |  |
+| -file.access_level |  <ul type="square"><li>open_access</li><li>local</li><li>closed</li><li>request</li></ul> | Access level | Y |
+| -file.content_type | string | MIME Type | Y |
+| -file.creator | string | User name |  |
+| -file.date_created | string | Upload date | Y |
+| -file.date_updated | string | Last modification date | Y |
+| -file.description | string | File description |  |
+| -file.embargo | string | Date when the embargo period ends and the file becomes open access |  |
+| -file.embargo_to | string | The new access level after the end of the embargo date |  |
+| -file.file_id | string or integer | Persistent File Id | Y |
+| -file.file_name | string or integer | File name |  |
+| -file.file_size | string or integer | File size |  |
+| -file.relation | string | Relation upload to main record | Y |
+| -file.title | string | File title |  |
+| genbank | array | GenBank ID |  |
+| intvolume | string | ??? |  |
+| ipc | string or integer | International patent classification |  |
+| ipn | string or integer | Patent publication number |  |
+| isi | string or integer | Flag of ISI/WoS |  |
+| issue | string or integer | Issue number |  |
+| jel | array | Journal of Economic Literature Classification |  |
+| keyword | array | Keywords |  |
+| language | array | Language of publication |  |
+| -language.iso | string |  |  |
+| link | string | URL to resource |  |
+| locked | string or integer | Flag of locked for editing (except for admins) |  |
+| main_file_link | object |  |  |
+| -main_file_link.open_access | integer | Is external fulltext open access (1) or not (0)? |  |
+| -main_file_link.url | string | Link to external source for fulltext |  |
+| message | string or integer | Notes, comments about this record |  |
+| msc_class | array | Mathematics Subject Classification |  |
+| nasc | array | NASC Seed Stock ID |  |
+| open_data_release | string or integer | Flag agree with the copyright and license |  |
+| original_language | array | Language of original publication |  |
+| -original_language.iso | string |  |  |
+| pacs_class | array | Physics and Astronomy Classification Scheme |  |
+| page | string or integer | Page number |  |
+| place | string | Place of publication |  |
+| pmid | string or integer | Flag of PubMed |  |
+| popular_science | string or integer | Flag of popular science |  |
+| project | array | Related projects |  |
+| -project._id | string | Project identifier | Y |
+| -project.name | string | Project name |  |
+| publication | string | Title of host publication |  |
+| publication_date | string or integer | Date of publication (patent/newpaper) |  |
+| publication_identifier | object | Publication identifier |  |
+| -publication_identifier.eisbn | array | electronic ISBN number |  |
+| -publication_identifier.eissn | array | electonic ISSN number |  |
+| -publication_identifier.isbn | array | ISBN number |  |
+| -publication_identifier.issn | array | ISSN number |  |
+| publication_status |  <ul type="square"><li>draft</li><li>submitted</li><li>accepted</li><li>inpress</li><li>epub_ahead</li><li>published</li></ul> | Publication status |  |
+| publisher | string | Publisher |  |
+| pubmedID | string or integer | PubMed identifier |  |
+| quality_controlled | string or integer | Flag of quality control |  |
+| related_material | object | Links to related materials |  |
+| -related_material.link | array | Related external links |  |
+| --related_material.link.description | string |  |  |
+| --related_material.link.relation |  <ul type="square"><li>main_file</li><li>table_of_contents</li><li>erratum</li><li>supplementary_material</li><li>research_data</li><li>software</li><li>earlier_version</li><li>later_version</li><li>contains</li><li>published_in</li><li>dissertation_contains</li><li>part_of_dissertation</li><li>old_edition</li><li>new_edition</li><li>continues</li><li>is_continued_by</li><li>popular_science</li><li>research_paper</li><li>translation</li><li>original</li><li>other</li><li>cites</li><li>is_cited_by</li><li>confirmation</li><li>hidden</li></ul> |  |  |
+| --related_material.link.url | string | URL to related document |  |
+| -related_material.record | array | Related records |  |
+| --related_material.record.id | string or integer | Identifier of related document |  |
+| --related_material.record.relation |  <ul type="square"><li>main_file</li><li>table_of_contents</li><li>erratum</li><li>supplementary_material</li><li>research_data</li><li>software</li><li>earlier_version</li><li>later_version</li><li>contains</li><li>published_in</li><li>dissertation_contains</li><li>part_of_dissertation</li><li>old_edition</li><li>new_edition</li><li>continues</li><li>is_continued_by</li><li>popular_science</li><li>research_paper</li><li>translation</li><li>original</li><li>other</li><li>cites</li><li>is_cited_by</li><li>confirmation</li><li>hidden</li></ul> |  |  |
+| --related_material.record.status |  <ul type="square"><li>draft</li><li>submitted</li><li>accepted</li><li>inpress</li><li>epub_ahead</li><li>published</li></ul> |  |  |
+| report_number | string or integer | Report number |  |
+| research_group | array | Research group |  |
+| -research_group._id | string | Research group identifier | Y |
+| -research_group.name | string | Research group name |  |
+| series_title | string | Title of (book) series |  |
+| status |  <ul type="square"><li>new</li><li>submitted</li><li>public</li><li>returned</li><li>private</li><li>deleted</li></ul> | Record status | Y |
+| supervisor | array | Supervisor |  |
+| -supervisor.first_name | string | Person first name |  |
+| -supervisor.full_name | string | Person full name |  |
+| -supervisor.id | string or integer | Identifier of person |  |
+| -supervisor.last_name | string | Person last name |  |
+| -supervisor.orcid | string | Person's ORCID iD |  |
+| thematic_area | string | Thematic publication area |  |
+| title | string | Publication title | Y |
+| translator | array | Translator |  |
+| -translator.first_name | string | Person first name |  |
+| -translator.full_name | string | Person full name |  |
+| -translator.id | string or integer | Identifier of person |  |
+| -translator.last_name | string | Person last name |  |
+| -translator.orcid | string | Person's ORCID iD |  |
+| type |  <ul type="square"><li>book</li><li>book_editor</li><li>book_chapter</li><li>review</li><li>conference_abstract</li><li>conference_editor</li><li>conference</li><li>dissertation</li><li>encyclopedia_article</li><li>journal_article</li><li>journal_editor</li><li>newspaper_article</li><li>patent</li><li>preprint</li><li>report</li><li>translation</li><li>translation_chapter</li><li>working_paper</li><li>research_data</li></ul> | Publication type | Y |
+| ubi_funded | string or integer | Flag of APC co-financed by DFG |  |
+| urn | string or integer | Universal Resource Name |  |
+| user_id | string or integer | Id of the user that saved this version |  |
+| volume | string or integer | Volume |  |
+| year | string or integer | Publication year |  |
+
+## research_group
+
+| machine name | data type | description | mandatory |
+| --- | --- | --- | --- |
+| _id | string | Research group identifier | Y |
+| _version | integer |  |  |
+| acronym | string | Acronym |  |
+| date_created | string | The research group creation date |  |
+| date_updated | string | The research group last modification date |  |
+| department | array | Affiliation of the research group |  |
+| -department._id | string or integer | The department identifier |  |
+| end_date | string | The research group's ending date |  |
+| name | string | Name of research group | Y |
+| start_date | string | The research group's starting date |  |
+
+## user
+
+| machine name | data type | description | mandatory |
+| --- | --- | --- | --- |
+| _id | string or integer | Researcher identifier | Y |
+| _version | integer |  |  |
+| account_status |  <ul type="square"><li>active</li><li>inactive</li></ul> | Account status | Y |
+| alias | string | Researcher alias name |  |
+| arxiv | string or integer | Researcher arXiv identifier |  |
+| authorClaim | string or integer | Researcher authorClaim identifier |  |
+| data_manager | array | Data manager for departments |  |
+| -data_manager._id | string or integer | Department identifier |  |
+| date_created | string | The user creation date |  |
+| date_updated | string | The user last modification date |  |
+| delegate | array | Delegate for researchers |  |
+| department | array | Department |  |
+| -department._id | string or integer | Department identifier |  |
+| email | string | Email address |  |
+| ext_institution | string | External Institution |  |
+| first_name | string | First name | Y |
+| full_name | string | Full name | Y |
+| github | string or integer | Researcher github ID |  |
+| googleScholar | string or integer | Researcher Google Scholar identifier |  |
+| inspire | string or integer | Researcher Inspire identifier |  |
+| last_name | string | Last name | Y |
+| login | string (^\S+$) | Login name |  |
+| old_name | array |  |  |
+| -old_name.first_name | string | Older first name |  |
+| -old_name.full_name | string | Older full name |  |
+| -old_name.last_name | string | Older last name |  |
+| orcid | string or integer | Researcher ORCID identifier |  |
+| password | string (^\S+$) | Password |  |
+| photo | string | Researcher photo URL |  |
+| project_reviewer | array | Reviewer for departments |  |
+| -project_reviewer._id | string | Project identifier |  |
+| researcherId | string or integer | Researcher Researcher Id identifier |  |
+| reviewer | array | Reviewer for departments |  |
+| -reviewer._id | string or integer | Department identifier |  |
+| scopusId | string or integer | Researcher Scopus identifier |  |
+| style | string | Preferred citation style |  |
+| super_admin | string or integer | Is this user a super admin? |  |

@@ -1,0 +1,1 @@
+The LibreCat developers are available on the Slack platform: https://librecat.slack.com
