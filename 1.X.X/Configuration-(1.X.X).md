@@ -40,7 +40,7 @@ All `config/[...].yml` files are merged when used in Perl applications. It makes
 
 1. Create a catmandu.local.yml file. This will be read after all other configurations are loaded.
 2. Create a [...].yml file with a name that gets alphabetically sorted last. E.g. zzzz.yml
-3. **Recommended**: use the [[Layers]] feature and put all local configuration changes in a separate new `config` directory.
+3. **Recommended**: use the [[Layers (1.X.X)]] feature and put all local configuration changes in a separate new `config` directory.
 
 For instance, if the `foo.yml` file contains:
 
