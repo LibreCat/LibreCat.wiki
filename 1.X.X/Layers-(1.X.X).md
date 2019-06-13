@@ -38,4 +38,4 @@ to the local layer:
     $ cp config/config.yml /opt/librecat-myorg/config.yml
 
 When using a local `config.yml`, then make sure the LibreCat startup scripts (hint: `etc/librecat.initd`) are
-edited and have a correct `LIBRECAT_LAYERS` environmental variable (See: [[Deployment (CentOS6)]] for details).
+edited and have a correct `LIBRECAT_LAYERS` environmental variable (See: [[Deployment CentOS6 (1.X.X)]] for details).
