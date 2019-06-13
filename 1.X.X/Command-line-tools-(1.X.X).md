@@ -23,7 +23,7 @@ Is the same as
 bin/librecat convert YAML to JSON < data.yml
 ```
 
-**It is adviced to use the `librecat` version of all commands**. LibreCat [[Configuration]] and [[Layers]] are automatically available using the `librecat` version of all Catmandu commands.
+**It is adviced to use the `librecat` version of all commands**. LibreCat [[Configuration (1.X.X)]] and [[Layers (1.X.X)]] are automatically available using the `librecat` version of all Catmandu commands.
 
 ## LibreCat
 The `librecat` command is available in `${LIBRECATHOME}/bin/librecat` file. You can add this file to your path, or specify a path such as `bin/librecat ...`.  
@@ -34,7 +34,7 @@ The `librecat` command is available in `${LIBRECATHOME}/bin/librecat` file. You 
 
 ### audit: manage audit messages
 
-See [[Audit | Audit-messages]] for more information on activation of audit messages
+See [[Audit | Audit-messages (1.X.X)]] for more information on activation of audit messages
 
 Lists all audit records. Optional provide a record id
 ```
