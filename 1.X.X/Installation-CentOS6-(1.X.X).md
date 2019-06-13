@@ -257,4 +257,4 @@ Test if the CSL processor is running:
            --data @sampledata.json -X POST \
            'http://127.0.0.1:8085?responseformat=html&style=modern-language-association'
 
-See [[Citation Style Language]] for more information.
+See [[Citation Style Language (1.X.X)]] for more information.
