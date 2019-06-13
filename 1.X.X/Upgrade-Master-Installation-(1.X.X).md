@@ -19,7 +19,7 @@ The department display on the public website can be recreated with the `generate
 
 Check the 'catmandu.local.yml-example' file for any new configuration options that need to added your local (layer) 'catmandu.local.yml' file.
 
-Check the `layers.yml` file and point it to your local [[Layer | Layers]].
+Check the `layers.yml` file and point it to your local [[Layer | Layers (1.X.X)]].
 
 Restart the workers to provide the them the most recent code updates:
 
