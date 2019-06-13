@@ -1,5 +1,5 @@
 Audit messages keep track of important user actions on publications stored in LibreCat. The audit mechanism can be
-activated in LibreCat by adding `audit_message` [[Hook | Hooks]] to the `hooks.yml` configuration files. This hook
+activated in LibreCat by adding `audit_message` [[Hook | Hooks (1.X.X)]] to the `hooks.yml` configuration files. This hook
 should be added to the `after_fixes`. In the example below the audit messages are added when adding and editing publications:
 
 ```(yaml)
