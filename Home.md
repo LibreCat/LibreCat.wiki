@@ -58,3 +58,5 @@
   * [[20160921-Workshop-Bielefeld]]
   * [[20160704-Workshop-Ghent]]
   * [[20160704-Architecture-Layers]]
+* Previous versions
+  * [[1.X.X (Nora) | Version (1.X.X)]]
