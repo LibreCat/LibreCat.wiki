@@ -1,4 +1,4 @@
-## Table of contents
+## LibreCat 1.X.X (Nora)
 
 * Installation
   * [[Installation CentOS6 (1.X.X)]]
