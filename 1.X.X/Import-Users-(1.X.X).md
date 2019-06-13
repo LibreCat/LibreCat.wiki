@@ -5,7 +5,7 @@ Three account types are available in LibreCat:
 
 * **Local** : accounts connected to a (local) authentication database such as LDAP
 * **External** : accounts for external users for which no LDAP services are available
-* **Internal** : hard coded user accounts defined in the YAML [[configuration | Configuration]] files
+* **Internal** : hard coded user accounts defined in the YAML [[configuration | Configuration (1.X.X)]] files
 
 ### Web admin
 
@@ -44,7 +44,7 @@ style: apa
 ...
 ```
 
-At least following fields need to be provided (see [[Data schema]] for a complete list):
+At least following fields need to be provided (see [[Data schema (1.X.X)]] for a complete list):
 
 * **account_status** : `active` | `inactive`
 * **first_name** : First name of the user
