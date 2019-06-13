@@ -1,11 +1,11 @@
-In the previous sections [[Add/Change Fields]] and [[Add/Change Fields - Front-End]] demonstrated how fields can be 
+In the previous sections [[Add/Change Fields (1.X.X)]] and [[Add/Change Fields - Front-End (1.X.X)]] demonstrated how fields can be 
 added or changed in the backend or front-end of the LibreCat. In this sections some hints will be provided to add new 
 fields to the OAI and SRU backends and change other configuration settings for these services.
 
 The OAI and SRU API-s are configured using the Dancer configuration file `config.yml` in the main LibreCat installation
 directory. This `config.yml` file can't be easily overwritten as demonstrated in the previous sections for the Catmandu configuration files in the `config/` directory. To change any Dancer configuration settings, the complete `config.yml` needs to be edited with new values.
 
-For the demonstration below it is assumed that all [[Layers]] configuration steps have been done and a local layer directory is available at `/opt/librecat-myorg`.
+For the demonstration below it is assumed that all [[Layers (1.X.X)]] configuration steps have been done and a local layer directory is available at `/opt/librecat-myorg`.
 
 To overwrite the Dancer configuration setting, copy the `config.yml` file from the main installation directory to the local layers directory:
 
@@ -65,4 +65,4 @@ When a local Dancer configuration file is used, then it must also be set in the 
 
     $ ls -ld etc/librecat.initd
 
-See [[Deployment]] for more information.
+See [[Deployment (1.X.X)]] for more information.
