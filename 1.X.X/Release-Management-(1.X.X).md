@@ -8,7 +8,7 @@
 
 This document describes the necessary steps for releasing a new version of the LibreCat software.
 
-As described in [[Contributing]] all development happens in separate branches which get merged into the `dev` branch as soon as a feature has been completed or a bug has been fixed.
+As described in [[Contributing (1.X.X)]] all development happens in separate branches which get merged into the `dev` branch as soon as a feature has been completed or a bug has been fixed.
 
 At a certain point of time the release manager decides, by means of his own wisdom, to release a new version.
 
