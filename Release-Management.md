@@ -46,7 +46,7 @@ $ git push
 8. Create a new tag
 
 ```
-$ git tag -m"version 1.x.x" 1.x.x
+$ git tag -m"version 2.x.x" 2.x.x
 
 (
 # Additionally, in case of an major release choose a cute cat {name} and run
