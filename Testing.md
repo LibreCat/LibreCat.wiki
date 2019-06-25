@@ -1,34 +1,29 @@
 Every new code contribution should be accompanied by tests. This document describes how to write tests for this piece of software.
 
-The structure of the test suite follows the structure of the software:
+The structure of the test suite follows the structure of the `lib` directory:
 
 ```bash
-$ tree t/
-t
-├── lib
-│   └── TestHeader.pm
+tree -L 1 ../LibreCat/t
+../LibreCat/t
+├── api
+├── Catmandu
+├── data2
+├── data3
+├── layer
 ├── LibreCat
-│   ├── Auth
-│   │   ├── Bag.t
-│   │   ├── LDAP.t
-│   │   └── Multi.t
-│   ├── Auth.t
-│   ├── CLI.t
-│   ├── Cmd
-│   │   ├── award.t
-│   │   ├── department.t
-│   │   ├── project.t
-│   ├── Cmd.t
-│   ├── Validator.t
-│   ├── Worker
-│   │   ├── DataCite.t
-│   │   ├── ImageResizer.t
-│   │   └── Mailer.t
-│   └── Worker.t
+├── LibreCat.t
+├── Locale
+├── Mojolicious
+├── pod.t
+├── records
+├── Template
+├── tmp
+├── views.t
 └── www
 ```
 
-The directory `t/lib` contains all common testing utilities and testing functions. `t/LibreCat` is the home of all tests of LibreCat modules and `t/web` contains all Dancer tests.
+The directory `t/layer` contains test specific overrides of the default behaviour shipped with the software.
+
 
 Running the tests:
 
@@ -36,19 +31,17 @@ Running the tests:
 $ make test
 ```
 
-To see the test coverage run:
+To see the overall test coverage run
 
 ```bash
 $ make cover
 ```
 
-If you'd like to test e.g. all the command line tools only:
+or if you would like to test the coverage for one specific file run
 
+```bash
+$ make cover FILE=t/LibreCat/App.t
 ```
-$ prove -lr t/LibreCat/Cmd
-```
-
-If you are using **Carton** then use `carton exec prove` instead of `prove`.
 
 # Fontend Testing
 
