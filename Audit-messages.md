@@ -26,7 +26,7 @@ The audit listing about shows that at `06:59:18` the `librecat publication` proc
 
 
 In the backend web interface the 'Audit' view can be activated by setting the `audit` parameter in the
-`catmandu.yml` configuration file:
+`config/audit.yml` configuration file:
 
 ```(yaml)
 audit:1
