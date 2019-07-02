@@ -165,7 +165,7 @@ To start the LibreCat application a local configuration file needs to be availab
 
     $ cp config/catmandu.local.yml-example config/catmandu.local.yml
 
-Start the development server with the 'boot.sh' script:
+Start the LibreCat server with the 'boot.sh' script:
 
     $ ./boot.sh
 
@@ -182,7 +182,8 @@ $ bmkpasswd YOUR_PASSWORD
 ```
 
 where `YOUR_PASSWORD` is your secret new password for the `einstein` user. Fill add this password to the
-`store.builtin_users.options.init_data.0.password` field in `config/catmandu.local.yml`.
+`store.builtin_users.options.init_data.0.password` field in `config/catmandu.local.yml` and restart the
+LibreCat server.
 
 ### Extra features (optional)
 
