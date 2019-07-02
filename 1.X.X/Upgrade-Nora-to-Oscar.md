@@ -291,6 +291,7 @@ First, create a file `oscar.fix` with the following content:
 
 ```bash
 reject all_match(status, deleted)
+move_field(accepted, has_accepted_license)
 move_field(cc_license,license);
 move_field(data_reuse_license,license);
 lookup(license, license_update.csv, delete: 1)
