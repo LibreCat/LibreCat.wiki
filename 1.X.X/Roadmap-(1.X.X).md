@@ -38,7 +38,7 @@
 - [ ] using more gearman for heavy computing tasks like indexing or file handling
 - [ ] move record validation from browser to server
 - [ ] memento integration
-- [ ] check if ´gearman´ is needed for a development environment
+- [ ] check if ´gearman´ is needed for a development environment (use Minion?)
 - [ ] validation tool for a layer (are all (file) references satisfied, is each referenced field defined in the schema, etc.)
 - [ ] implement the Memento protocol 
 - [ ] implement LDF protocol
