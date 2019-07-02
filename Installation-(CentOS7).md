@@ -172,6 +172,20 @@ Start the development server with the 'boot.sh' script:
 
 The application is now available at http://localhost:5001. Login with username 'einstein' and password 'einstein'.
 
+### After installation
+
+#### Change the password for the built in admin user
+
+On the command line generate a new hashed password using the `bmkpasswd` tool:
+
+```
+$ bmkpasswd YOUR_PASSWORD
+```
+
+where `YOUR_PASSWORD` is your secret new password for the `einstein` user. Fill add this password to the
+`store.builtin_users.options.init_data.0.password` field in `config/catmandu.local.yml` and restart the
+LibreCat server.
+
 ### Extra features (optional)
 
 #### MathJax
