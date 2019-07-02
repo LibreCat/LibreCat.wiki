@@ -8,7 +8,9 @@ This is a discussion document on desirable features for the next release of Libr
 
 - Asynchronous uploads of files
   - These could trigger further archiving steps before the files end up in the repository
-- More file level metadata slots (file versions, pronom-id, license, online/offline, filestore implementation)
+- More file level metadata slots
+    - file versions, pronom-id, license, online/offline, filestore implementation
+- Better JSONSchema integration for whitelisting (only top level properties can be whitelisted not deeper levels)
 - OCFL support
 - Configurable hierarchical classification of publications
 - Configurable workflows
