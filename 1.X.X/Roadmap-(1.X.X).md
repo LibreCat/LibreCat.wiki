@@ -51,3 +51,4 @@
 
 ## Other
 - [ ] check if ´bin/authentication_admin.pl´ uses the layer or just integrate the functionality in ´bin/librecat´
+- [ ] LibreCat-CLI as separate project
