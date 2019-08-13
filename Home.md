@@ -1,4 +1,4 @@
-## LibreCat 2.0.0 (Oscar)
+## LibreCat 2.0.x (Oscar)
 
 * Installation
   * [[Installation (CentOS6)]]
