@@ -41,7 +41,7 @@ $ git commit -a -m"bump version"
 $ git push
 ```
 
-7. Wait for Travis to report a succesfull build
+7. Wait for [[Travis | https://travis-ci.org/LibreCat/LibreCat]] to report a succesfull build
 
 8. Create a new tag
 
