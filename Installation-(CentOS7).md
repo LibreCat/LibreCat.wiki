@@ -118,7 +118,6 @@ Download the latest version from https://github.com/LibreCat/LibreCat/releases o
 In the 'librecat' directory the 'carton' command can now be executed to download all CPAN dependencies as listed in the 'cpanfile':
 
     $ cd ${HOME}/LibreCat
-    $ ls -ld cpanfile
     $ carton
 
 ### Bash Profile
