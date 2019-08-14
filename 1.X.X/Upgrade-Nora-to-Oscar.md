@@ -33,7 +33,7 @@ make generate
 
 ## Prerequisites
 
-Before doing any upgrade steps, please consult the changes in the files below. The new **Oscar** installation contains support for ElasticSearch 6.x. Alas, there are many incompatible changes with previous ElasticSearch implementations. We try in the following steps to make the number of required changes to a minimum.
+Before doing any upgrade steps, please consult the changes in the files below. The new **Oscar** installation contains support for **ElasticSearch 6.x** (Do not use ElasticSearch 7.x in LibreCat as it is not supported by now). Alas, there are many incompatible changes with previous ElasticSearch implementations. We try in the following steps to make the number of required changes to a minimum.
 
 ### Catmandu.local.yml
 
