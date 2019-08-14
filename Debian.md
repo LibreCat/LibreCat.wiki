@@ -71,8 +71,9 @@ Restart the `mysql` service to make these configuration changes effective.
 
 Make sure gearman will be started at boot time:
 
-    $ sudo systemctl enable gearman-job-server.service
-    $ sudo systemctl start gearman-job-server.service
+    $ sudo systemctl daemon-reload
+    $ sudo systemctl enable gearman-server.service
+    $ sudo systemctl start gearman-server
 
 ### Perl
 
