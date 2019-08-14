@@ -38,7 +38,7 @@ Before doing any upgrade steps, please consult the changes in the files below. T
 ### Catmandu.local.yml
 
 Copy the `config/catmandu.local.yml` from `/opt/librecat-nora` to `/opt/librecat-oscar` and edit the local settings.
-Update the `default_facets` in your `/opt/librecat-oscar/config/catmandu.local.yml` file by copying the section from the `/opt/librecat-oscar/config/catmandu.local.yml-example` file.
+Update the `default_facets` in your `/opt/librecat-oscar/config/catmandu.local.yml` file by copying the section from the `/opt/librecat-oscar/config/catmandu.local.yml-example` file (which is renamed to `facets.publication`).
 
 When you didn't change any of the fields in the `default_facets`, then you are ok and can skip the rest of this section.
 
@@ -46,24 +46,27 @@ When you did define local facets, or changed how the default facets behaved, the
 
 **Important** changes for the `default_facets` field:
 
+- The field name has changed: it is now `facets.publication` instead of `default_facets`
+
 - the `fields` array should be replaced with `field`. E.g.
 
 ```
 default_facets:
   open_access:
-     terms: 
-       fields: ['oa']
-       size: 1
+    terms: 
+      fields: ['oa']
+      size: 1
 ```
 
 becomes:
 
 ```
-default_facets:
-  open_access:
-     terms: 
-       field: oa
-       size: 1
+facets:
+  publication:
+    open_access:
+      terms: 
+        field: oa
+        size: 1
 ```
 
 - the `order: 'reverse_term'` becomes `order: {_key: desc}`. E.g.:
@@ -80,8 +83,9 @@ default_facets:
 becomes:
 
 ```
-default_facets:
-   year:
+facets:
+  publication:
+    year:
       terms:
         field: 'year'
         size: 20
@@ -102,8 +106,9 @@ default_facets:
 becomes:
 
 ```
-default_facets:
-   my_subject:
+facets:
+  publication:
+    my_subject:
       terms:
         field: 'year'
         size: 20
