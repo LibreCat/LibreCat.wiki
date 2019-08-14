@@ -1,7 +1,6 @@
 ## LibreCat 2.x.x (Oscar)
 
 * Installation
-  * [[Installation (CentOS6)]]
   * [[Installation (CentOS7)]]
   * [[Debian]]
 * [[Architecture]]
