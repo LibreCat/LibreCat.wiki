@@ -100,11 +100,11 @@ Checkout and install plenv **not as root** but with a normal Unix account that w
 
 Now a recent version of Perl can be installed and compiled (with thread support):
 
-    $ plenv install -j 9 -D usethreads 5.24.3
+    $ plenv install -j 9 -D usethreads 5.28.2
 
 LibreCat has many CPAN dependencies, they can be easiest installed using 'cpanm' and 'Carton' using the following commands:
 
-    $ plenv global 5.24.3
+    $ plenv global 5.28.2
     $ plenv install-cpanm
     $ cpanm Carton LWP::Protocol::https 
     $ plenv rehash
