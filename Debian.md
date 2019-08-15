@@ -12,7 +12,7 @@ with the `apt` command.
             build-essential ca-certificates wget gcc make xz-utils git imagemagick \
             libexpat1-dev libssl-dev libxml2-dev libxslt1-dev libgdbm-dev \
             zlib1g-dev curl telnet cpanminus gearman openjdk-11-jre \
-            gearman-server gearman-tools libgearman-dev
+            gearman-job-server gearman-tools libgearman-dev
 
 
 ### ElasticSearch
@@ -69,11 +69,29 @@ Restart the `mysql` service to make these configuration changes effective.
 
 ### Gearman
 
+The systemd script provided the the gearman-job-server package does not work! Please replace the content of `/lib/systemd/system/gearman-job-server.service` with the following:
+
+```
+[Unit]
+Description=gearman job control server
+Documentation=http://gearman.info/
+
+[Service]
+EnvironmentFile=-/etc/default/gearman-job-server
+User=gearman
+Type=forking
+Restart=always
+ExecStart=/usr/sbin/gearmand -d --listen 127.0.0.1 --port 4730 --pid-file=/run/gearman/gearmand.pid
+
+[Install]
+WantedBy=multi-user.target
+```
+
 Make sure gearman will be started at boot time:
 
     $ sudo systemctl daemon-reload
-    $ sudo systemctl enable gearman-server.service
-    $ sudo systemctl start gearman-server
+    $ sudo systemctl enable gearman-job-server.service
+    $ sudo systemctl start gearman-job-server.service
 
 ### Perl
 
