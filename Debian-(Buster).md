@@ -1,4 +1,4 @@
-This following steps will guide you through the system requirements on **Debian**
+This following steps will guide you through the system requirements on **Debian**.
 
 ### System Requirements
 
