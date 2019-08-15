@@ -2,7 +2,7 @@
 
 * Installation
   * [[Installation (CentOS7)]]
-  * [[Debian]]
+  * [[Debian (Buster)]]
 * [[Architecture]]
 * [[Configuration]]
 * Import
