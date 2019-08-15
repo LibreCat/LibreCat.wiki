@@ -344,7 +344,7 @@ Start LibreCat and the workers (need *root* privileges):
 Start all cron scripts (need *root* privileges):
 
 ```
-# /etc/init.d/crond stop
+# /etc/init.d/crond start
 ```
 
 
