@@ -6,8 +6,8 @@ below assume a [CentOS 7](https://www.centos.org/) based installation.
 To be able to compile LibreCat and run the system some RPM packages are require, which can be installed
 with the 'yum' command:
 
-    # yum groupinstall -y "Development Tools"
-    # yum install -y epel-release expat-devel expat openssl-devel openssl libxml2 libxml2-devel \
+    $ sudo yum groupinstall -y "Development Tools"
+    $ sudo yum install -y epel-release expat-devel expat openssl-devel openssl libxml2 libxml2-devel \
                      automake libxslt libxslt-devel gdbm gdbm-devel ImageMagick ghostscript \
                      libgearman libgearman-devel gearmand java-1.8.0-openjdk \
                      mariadb mariadb-server mariadb-devel mariadb-libs mailx
@@ -18,11 +18,11 @@ At this time of writing ElasticSearch 6.X is supported. Follow the steps below t
 
 Run the following command to import the Elasticsearch public GPG key into rpm:
 
-    #  rpm --import https://artifacts.elastic.co/GPG-KEY-elasticsearch
+    $ sudo  rpm --import https://artifacts.elastic.co/GPG-KEY-elasticsearch
 
 Create a new yum repository for ElasticSearch:
 
-    # cat > /etc/yum.repos.d/elasticsearch-.repo <<EOF
+    $ sudo cat > /etc/yum.repos.d/elasticsearch-.repo <<EOF
     [elasticsearch-6.x]
     name=Elasticsearch repository for 6.x packages
     baseurl=https://artifacts.elastic.co/packages/6.x/yum
@@ -35,26 +35,26 @@ Create a new yum repository for ElasticSearch:
 
 And install the package:
 
-    # yum -y install elasticsearch
+    $ sudo yum -y install elasticsearch
 
 Add the ICU sorting and collations plugin:
 
-    # /usr/share/elasticsearch/bin/elasticsearch-plugin install analysis-icu
+    $ sudo /usr/share/elasticsearch/bin/elasticsearch-plugin install analysis-icu
 
 Make sure the ElasticSearch service starts at boot time and is up and running:
 
-    # /bin/systemctl daemon-reload
-    # /bin/systemctl enable elasticsearch.service
-    # /bin/systemctl start elasticsearch.service
+    $ sudu /bin/systemctl daemon-reload
+    $ sudo /bin/systemctl enable elasticsearch.service
+    $ sudo /bin/systemctl start elasticsearch.service
 
 ### MySQL
 
 Install the MySQL database and set an administrative password:
 
-    # /bin/systemctl daemon-reload
-    # /bin/systemctl enable mariadb
-    # /bin/systemctl start mariadb
-    # mysql_secure_installation
+    $ sudo /bin/systemctl daemon-reload
+    $ sudo /bin/systemctl enable mariadb
+    $ sudo /bin/systemctl start mariadb
+    $ sudo mysql_secure_installation
 
 Reset the 'root' password for MariaDB. Don't remove the 'anonymous' user. Disallow remote 'root' login. Don't remove the 'test' database. Reload the privileges table.
 
@@ -72,8 +72,8 @@ It is very much recommended to create a large partition for the /tmp direcory (u
 
 Make sure this directory is writable by the mysql user. E.g.:
 
-    # chown root:root /mnt/scratch/tmp
-    # chmod 7777 /mnt/scratch/tmp 
+    $ sudo chown root:root /mnt/scratch/tmp
+    $ sudo chmod 7777 /mnt/scratch/tmp 
 
 Restart the `mysql` service to make these configuration changes effective.
 
@@ -81,8 +81,8 @@ Restart the `mysql` service to make these configuration changes effective.
 
 Start the Gearman daemon and make sure it is running at boot time:
 
-    # systemctl enable gearmand
-    # systemctl start gearmand
+    $ sudo systemctl enable gearmand
+    $ sudo systemctl start gearmand
 
 ### Perl
 
