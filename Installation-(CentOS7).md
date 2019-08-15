@@ -6,8 +6,8 @@ below assume a [CentOS 7](https://www.centos.org/) based installation.
 To be able to compile LibreCat and run the system some RPM packages are require, which can be installed
 with the 'yum' command:
 
-    $ sudo yum groupinstall -y "Development Tools"
-    $ sudo yum install -y epel-release expat-devel expat openssl-devel openssl libxml2 libxml2-devel \
+    sudo yum groupinstall -y "Development Tools"
+    sudo yum install -y epel-release expat-devel expat openssl-devel openssl libxml2 libxml2-devel \
                      automake libxslt libxslt-devel gdbm gdbm-devel ImageMagick ghostscript \
                      libgearman libgearman-devel gearmand java-1.8.0-openjdk \
                      mariadb mariadb-server mariadb-devel mariadb-libs mailx
@@ -18,11 +18,11 @@ At this time of writing ElasticSearch 6.X is supported. Follow the steps below t
 
 Run the following command to import the Elasticsearch public GPG key into rpm:
 
-    $ sudo  rpm --import https://artifacts.elastic.co/GPG-KEY-elasticsearch
+    sudo  rpm --import https://artifacts.elastic.co/GPG-KEY-elasticsearch
 
 Create a new yum repository for ElasticSearch:
 
-    $ sudo cat > /etc/yum.repos.d/elasticsearch-.repo <<EOF
+    sudo cat > /etc/yum.repos.d/elasticsearch-.repo <<EOF
     [elasticsearch-6.x]
     name=Elasticsearch repository for 6.x packages
     baseurl=https://artifacts.elastic.co/packages/6.x/yum
@@ -35,26 +35,26 @@ Create a new yum repository for ElasticSearch:
 
 And install the package:
 
-    $ sudo yum -y install elasticsearch
+    sudo yum -y install elasticsearch
 
 Add the ICU sorting and collations plugin:
 
-    $ sudo /usr/share/elasticsearch/bin/elasticsearch-plugin install analysis-icu
+    sudo /usr/share/elasticsearch/bin/elasticsearch-plugin install analysis-icu
 
 Make sure the ElasticSearch service starts at boot time and is up and running:
 
-    $ sudu /bin/systemctl daemon-reload
-    $ sudo /bin/systemctl enable elasticsearch.service
-    $ sudo /bin/systemctl start elasticsearch.service
+    sudo /bin/systemctl daemon-reload
+    sudo /bin/systemctl enable elasticsearch.service
+    sudo /bin/systemctl start elasticsearch.service
 
 ### MySQL
 
 Install the MySQL database and set an administrative password:
 
-    $ sudo /bin/systemctl daemon-reload
-    $ sudo /bin/systemctl enable mariadb
-    $ sudo /bin/systemctl start mariadb
-    $ sudo mysql_secure_installation
+    sudo /bin/systemctl daemon-reload
+    sudo /bin/systemctl enable mariadb
+    sudo /bin/systemctl start mariadb
+    sudo mysql_secure_installation
 
 Reset the 'root' password for MariaDB. Don't remove the 'anonymous' user. Disallow remote 'root' login. Don't remove the 'test' database. Reload the privileges table.
 
@@ -72,8 +72,8 @@ It is very much recommended to create a large partition for the /tmp direcory (u
 
 Make sure this directory is writable by the mysql user. E.g.:
 
-    $ sudo chown root:root /mnt/scratch/tmp
-    $ sudo chmod 7777 /mnt/scratch/tmp 
+    sudo chown root:root /mnt/scratch/tmp
+    sudo chmod 7777 /mnt/scratch/tmp 
 
 Restart the `mysql` service to make these configuration changes effective.
 
@@ -81,8 +81,8 @@ Restart the `mysql` service to make these configuration changes effective.
 
 Start the Gearman daemon and make sure it is running at boot time:
 
-    $ sudo systemctl enable gearmand
-    $ sudo systemctl start gearmand
+    sudo systemctl enable gearmand
+    sudo systemctl start gearmand
 
 ### Perl
 
@@ -92,39 +92,37 @@ recent versions of Perl (version 5.20 or better). Follow the steps below to inst
 
 Checkout and install plenv **not as root** but with a normal Unix account that will run the Librecat server:
 
-    $ git clone https://github.com/tokuhirom/plenv.git ~/.plenv
-    $ echo 'export PATH="$HOME/.plenv/bin:$PATH"' >> ~/.bash_profile
-    $ echo 'eval "$(plenv init -)"' >> ~/.bash_profile
-    $ exec $SHELL -l
-    $ git clone https://github.com/tokuhirom/Perl-Build.git ~/.plenv/plugins/perl-build/
+    git clone https://github.com/tokuhirom/plenv.git ~/.plenv
+    echo 'export PATH="$HOME/.plenv/bin:$PATH"' >> ~/.bash_profile
+    echo 'eval "$(plenv init -)"' >> ~/.bash_profile
+    exec $SHELL -l
+    git clone https://github.com/tokuhirom/Perl-Build.git ~/.plenv/plugins/perl-build/
 
 Now a recent version of Perl can be installed and compiled (with thread support):
 
-    $ plenv install -j 9 -D usethreads 5.28.2
+    plenv install -j 9 -D usethreads 5.28.2
 
 LibreCat has many CPAN dependencies, they can be easiest installed using 'cpanm' and 'Carton' using the following commands:
 
-    $ plenv global 5.28.2
-    $ plenv install-cpanm
-    $ cpanm Carton LWP::Protocol::https 
-    $ plenv rehash
+    plenv global 5.28.2
+    plenv install-cpanm
+    cpanm Carton LWP::Protocol::https 
+    plenv rehash
 
 ### Download and Compile
 
 Download the latest version from https://github.com/LibreCat/LibreCat/releases or get the latest version via Git:
 
-    $ git clone https://github.com/LibreCat/LibreCat.git
+    git clone https://github.com/LibreCat/LibreCat.git
 
 In the 'librecat' directory the 'carton' command can now be executed to download all CPAN dependencies as listed in the 'cpanfile':
 
-    $ cd ${HOME}/LibreCat
-    $ carton
+    cd ${HOME}/LibreCat
+    carton
 
 ### Bash Profile
 
-Add your '.bash_profile' and add the following lines to be able to execute the LibreCat command line tools:
-
-    $ vi ~/.bash_profile
+Edit your '~/.bash_profile' and add the following lines to be able to execute the LibreCat command line tools:
 
     export LIBRECATHOME=${HOME}/LibreCat
     export PATH=${LIBRECATHOME}/local/bin:${PATH}
@@ -132,42 +130,42 @@ Add your '.bash_profile' and add the following lines to be able to execute the L
 
 And reload your profile:
 
-    $ source ~/.bash_profile
+    source ~/.bash_profile
 
 ### Create tables, indexes an forms
 
 LibreCat needs some MySQL tables to store the publications. Create these tables with the Mysql 'root' password created above:
 
-    $ mysql -u root -p < devel/mysql.sql
-    $ mysql -u root -p librecat_main < devel/librecat_main.sql
+    mysql -u root -p < devel/mysql.sql
+    mysql -u root -p librecat_main < devel/librecat_main.sql
 
 Initialise the ElasticSearch index 
 
-    $ ./index.sh init
+    ./index.sh init
 
 A basic setup of the database and ElasticSearch index with the provided sample data can be created with the following command:
 
-    $ ./index.sh demo
+    ./index.sh demo
 
 Note that this command will first delete all existing indices and then create an index named "librecat1" and an alias named "librecat" pointing to this index.
 
 All web forms are generated from the configuration file catmandu.forms.yml using the `generate forms` command:
 
-    $ bin/librecat generate forms
+    bin/librecat generate forms
 
 The department tree on the homepage is generated from the departments database (if available) using the `generate departments` command:
 
-    $ bin/librecat generate departments
+    bin/librecat generate departments
 
 ### Start LibreCat
 
 To start the LibreCat application a local configuration file needs to be available:
 
-    $ cp config/catmandu.local.yml-example config/catmandu.local.yml
+    cp config/catmandu.local.yml-example config/catmandu.local.yml
 
 Start the development server with the 'boot.sh' script:
 
-    $ ./boot.sh
+    ./boot.sh
 
 The application is now available at http://localhost:5001. Login with username 'einstein' and password 'einstein'.
 
@@ -178,7 +176,7 @@ The application is now available at http://localhost:5001. Login with username '
 On the command line generate a new hashed password using the `bmkpasswd` tool:
 
 ```
-$ bmkpasswd YOUR_PASSWORD
+bmkpasswd YOUR_PASSWORD
 ```
 
 where `YOUR_PASSWORD` is your secret new password for the `einstein` user. Fill add this password to the
@@ -191,10 +189,10 @@ LibreCat server.
 
 To support MathJax in the LibreCat record input a [MathJax](https://www.mathjax.org/) JS distribution needs to be installed in your LibreCat environment:
 
-    $ wget https://github.com/mathjax/MathJax/archive/v2.6-latest.zip
-    $ cd public/javascripts
-    $ unzip ../../v2.6-latest.zip
-    $ mv MathJax-2.6-latest MathJax
+    wget https://github.com/mathjax/MathJax/archive/v2.6-latest.zip
+    cd public/javascripts
+    unzip ../../v2.6-latest.zip
+    mv MathJax-2.6-latest MathJax
 
 See [[MathJax]] for more information.
 
@@ -204,9 +202,9 @@ WARNING: This is a deprecated feature. We strongly advice against using Markdown
 
 To support Markdown in the LibreCat record input a [Commonmark](http://commonmark.org/) JS distribution needs to be installed in your LibreCat environment:
 
-    $ mkdir -p public/javascripts/commonmarkjs/dist/
-    $ cd public/javascripts/commonmarkjs/dist/
-    $ wget --no-check-certificate https://raw.githubusercontent.com/jgm/commonmark.js/master/dist/commonmark.min.js
+    mkdir -p public/javascripts/commonmarkjs/dist/
+    cd public/javascripts/commonmarkjs/dist/
+    wget --no-check-certificate https://raw.githubusercontent.com/jgm/commonmark.js/master/dist/commonmark.min.js
 
 See and read [[Markdown]] first before installing this library.
 
@@ -245,30 +243,30 @@ To support the CSL citation style processing a Docker image with the CSL softwar
 
 Install docker:
 
-    # yum update -y
-    # yum -y install docker-io
-    # service docker start
-    # chkconfig docker on
+    sudo yum update -y
+    sudo yum -y install docker-io
+    sudo service docker start
+    sudo chkconfig docker on
 
 Clone the CSL repository and build a new docker image:
 
-    # cd /opt
-    # git clone --recursive https://github.com/LibreCat/citeproc-node
-    # cd citeproc-node
-    # docker build -t myciteproc .
+    cd /opt
+    sudo git clone --recursive https://github.com/LibreCat/citeproc-node
+    cd citeproc-node
+    sudo docker build -t myciteproc .
 
 Start the CSL docker image:
 
-    # docker run -d -p 8085:8085 -t myciteproc
+    sudo docker run -d -p 8085:8085 -t myciteproc
 
 Or, start it automatically at boot time:
 
-    # docker run --restart=always -d -p 8085:8085 -t myciteproc
+    sudo docker run --restart=always -d -p 8085:8085 -t myciteproc
 
 Test if the CSL processor is running:
 
-    # cd /opt/citeproc-node
-    # curl --header "Content-type: application/json" \
+    cd /opt/citeproc-node
+    sudo curl --header "Content-type: application/json" \
            --data @sampledata.json -X POST \
            'http://127.0.0.1:8085?responseformat=html&style=modern-language-association'
 
