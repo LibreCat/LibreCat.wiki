@@ -11,10 +11,10 @@ Setting a roadmap for the next release
 
 ## Participants
 
-Vitali Peil
-Jochen Schirrwagen
-Nicolas Steenlant (not available)
-Patrick Hochstenbach 
+Vitali Peil<br>
+Jochen Schirrwagen<br>
+Nicolas Steenlant (not available)<br>
+Patrick Hochstenbach<br>
 
 ## Call highlights
 
