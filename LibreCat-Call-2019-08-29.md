@@ -71,4 +71,4 @@ OR2019 Repository Platform Census
     - 9% in house
     - 2% Hyrax (Ruby)
     - 1% Hydra (Ruby)
-    - 1% Haplo (Javascript)
+    - 1% Haplo (Javascript) https://www.haplo.com/
