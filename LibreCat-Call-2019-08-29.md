@@ -1,0 +1,49 @@
+LibreCat kickoff meeting.
+
+### Agenda
+
+Setting a roadmap for the next release
+
+### Inspiration from Open Repositories 2019
+
+Sword protocol support?
+  
+Pro:
+  - Looks very good in slides to be able to have a standards based migration tool
+  - There isn't really on standard way to import data in LibreCat now (no MODS/MARC etc upload)
+  - Sword 3 seems to be a better behaved protocol than earlier versions
+  
+Con:
+  - Sword is certainly not a replacement for out own REST api. Example DSpace: they required
+    to implement their own REST api to be able to use Angular JS in their DSpace 7 frontend
+  - I don't know if there are actual clients using Sword in production
+  - I don't know if supporting Sword really means supporting all the versions (for all possible clients)
+  
+Statistics
+  - Seen in EPrints. They have out of the box very nice statistics pages for all data available
+    in the repository. It would be nice to have something R / (Shiny) like to be able to 
+    have local extension. I don't think any local 'customer' will go into Perl statistics programming
+
+Flavours
+  - Seen in EPrints. We have layers to have customizartion. EPrints has layers and something 
+    in between `flavour`. It is a custom, out of the box, layer tuned for a specific use case.
+    E.g. the `students paper repository`, `the image database respository`. This way some of
+    our own customizations could be part of the general code base.
+
+OCFL
+  - Oxford Common File Layout. DSpace, Fedora and other are all planning to move to this way
+    to store the files on disk. It provides a versioned way to store data and looks a bit like
+    BagIt but with JSON manifests files and metadata.
+
+Hiearchical classification
+  - We currently have 2 ways to classify records: via departments and projects. We need 
+    a generic way to create any custom deeply nested collections and be able to let records
+    be part of that tree.
+
+Configurable workflows
+  - Part of DSpace 6 
+
+Licenses on file level
+  - The people working with research data stress this as a requirement: every file attached
+to a record could have another license file. E.g. the software packages has an MIT license, 
+the documentation is Creative Commons. 
