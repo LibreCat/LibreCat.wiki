@@ -9,6 +9,13 @@ Place: https://meet.jit.si/LibreCat
 
 Setting a roadmap for the next release
 
+## Participants
+
+Vitali Peil
+Jochen Schirrwagen
+Nicolas Steenlant (not available)
+Patrick Hochstenbach 
+
 ## Call highlights
 
 ## Context
