@@ -12,7 +12,13 @@ Setting a roadmap for the next release
 ### UGent requirements
   
 - Forms generation
+- Server based validation only
 - IRODs integration
+- Workflow integration
+- Reporting integration
+- Smaller code base
+- Audit tracking by default (and viewable in the interface)
+- Possibility to have a versions conversation attached to a record (to track reviewer remarks edits)
 
 ### Inspiration from Open Repositories 2019
 
