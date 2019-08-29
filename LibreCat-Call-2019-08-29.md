@@ -19,6 +19,7 @@ Patrick Hochstenbach<br>
 ## Call highlights
 
 - We keep a monthly call every month 
+- Tentative technical meeting in December or Januari in Bielefeld
 
 ## Context
 
