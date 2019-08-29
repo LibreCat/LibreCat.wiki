@@ -20,10 +20,11 @@ Patrick Hochstenbach<br>
 
 - We keep a monthly call every month 
 - Tentative technical meeting in December or Januari in Bielefeld
+- Next meeting 26 september 2019 15:00
 
 ## Context
 
-### UGent requirements
+### UGent requirement
   
 - Forms generation
 - Server based validation only
