@@ -54,6 +54,8 @@ Hiearchical classification
 
 Configurable workflows
   - Part of DSpace 6 
+  - Task reporting. Make a dedicated interface for admins to review the tasks that need to be done to repository record.
+Preferably use an external task tool to interface with
 
 Licenses on file level
   - The people working with research data stress this as a requirement: every file attached
