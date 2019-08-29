@@ -5,9 +5,13 @@ Time 15:00 - 16:00
 
 Place: https://meet.jit.si/LibreCat
 
-### Agenda
+## Agenda
 
 Setting a roadmap for the next release
+
+## Call highlights
+
+## Context
 
 ### UGent requirements
   
