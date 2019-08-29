@@ -62,9 +62,13 @@ the documentation is Creative Commons.
 
 OR2019 Repository Platform Census
 
-- 60% DSpace
-- 10% EPrints
-- 5%  Fedora
-- 4%  Invenio
-- 3%  Dataverse
+- 60% DSpace (Java)
+- 10% EPrints (Perl)
+- 5%  Fedora (Java)
+- 4%  Invenio (Python)
+- 3%  Dataverse (Java)
 - 18% Something else
+    - 9% in house
+    - 2% Hyrax (Ruby)
+    - 1% Hydra (Ruby)
+    - 1% Haplo (Javascript)
