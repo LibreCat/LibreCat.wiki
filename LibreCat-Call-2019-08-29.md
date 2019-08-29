@@ -4,6 +4,11 @@ LibreCat kickoff meeting.
 
 Setting a roadmap for the next release
 
+### UGent requirements
+  
+- Forms generation
+- IRODs integration
+
 ### Inspiration from Open Repositories 2019
 
 Sword protocol support?
