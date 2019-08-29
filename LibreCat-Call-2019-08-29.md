@@ -19,7 +19,7 @@ Patrick Hochstenbach<br>
 ## Call highlights
 
 - We keep a monthly call every month 
-- Tentative technical meeting in December or Januari in Bielefeld
+- Tentative technical meeting in December or January in Bielefeld
 - Next meeting 26 september 2019 15:00
 
 ## Context
