@@ -18,6 +18,8 @@ Patrick Hochstenbach<br>
 
 ## Call highlights
 
+- We keep a monthly call every month 
+
 ## Context
 
 ### UGent requirements
