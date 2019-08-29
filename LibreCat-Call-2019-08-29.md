@@ -11,6 +11,8 @@ Setting a roadmap for the next release
 
 ### Inspiration from Open Repositories 2019
 
+https://lecture2go.uni-hamburg.de/l2go/-/get/l/5134
+
 Sword protocol support?
   
 Pro:
