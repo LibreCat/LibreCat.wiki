@@ -59,3 +59,12 @@ Licenses on file level
   - The people working with research data stress this as a requirement: every file attached
 to a record could have another license file. E.g. the software packages has an MIT license, 
 the documentation is Creative Commons. 
+
+OR2019 Repository Platform Census
+
+- 60% DSpace
+- 10% EPrints
+- 5%  Fedora
+- 4%  Invenio
+- 3%  Dataverse
+- 18% Something else
