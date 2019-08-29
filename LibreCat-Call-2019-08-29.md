@@ -21,8 +21,15 @@ Patrick Hochstenbach<br>
 - We keep a monthly call every month 
 - Tentative technical meeting in December or January in Bielefeld
 - Next meeting 26 september 2019 15:00
+- Homework: create a local short list of sort term goals (for 2.1 release) and longer term (for 2020 Q4)
 
 ## Context
+
+### Bielefeld requirement
+
+- GitLab integration
+- CRIS integration
+- Split front-end from backend
 
 ### UGent requirement
   
