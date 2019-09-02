@@ -11,17 +11,17 @@ Setting a roadmap for the next release
 
 ## Participants
 
-Vitali Peil<br>
-Jochen Schirrwagen<br>
-Nicolas Steenlant (not available)<br>
-Patrick Hochstenbach<br>
+- Vitali Peil
+- Jochen Schirrwagen
+- Nicolas Steenlant (not available)
+- Patrick Hochstenbach
 
 ## Call highlights
 
 - We keep a monthly call every month 
 - Tentative technical meeting in December or January in Bielefeld
 - Next meeting 26 september 2019 15:00
-- Homework: create a local short list of sort term goals (for 2.1 release) and longer term (for 2020 Q4)
+- Homework: create a local short list of short term goals (for 2.1 release) and longer term (for 2020 Q4)
 
 ## Context
 
