@@ -1,5 +1,5 @@
 
-LibreCat kickoff meeting.
+LibreCat web call.
 
 Time 15:00 - 16:00
 
