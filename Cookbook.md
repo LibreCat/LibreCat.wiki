@@ -206,7 +206,7 @@ Unfortunately, the underlying [Catmandu module](https://github.com/LibreCat/Catm
 German sorting is different than Swedish sorting or French sorting for that matter. ElasticSearch schemas can be configured for language specific sorting rules by installing the ICU plugin.
 
 ```(bash)
-sudo /usr/share/elasticsearch/bin/plugin install elasticsearch/elasticsearch-analysis-icu/2.7.0
+sudo /usr/share/elasticsearch/elasticsearch-plugin install analysis-icu
 ```
 
 With the ICU plugin in place and the ElasticSearch server restarted, new schema settings can be created using the file `config/store.yml`. Around line 880, the language settings for sorting and collation can be configured:
