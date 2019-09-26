@@ -35,4 +35,4 @@ Place: https://meet.jit.si/LibreCat
 
  - Ghent wants to split of front-end
  - File handling in seperate process
- - Ghent wants to have a more easier filehandling
+ - Ghent wants to have a more easier form handling
