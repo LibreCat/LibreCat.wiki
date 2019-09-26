@@ -29,8 +29,6 @@ Place: https://meet.jit.si/LibreCat
    - Start investigate how to:
         - Splitting of the file processing in a seperate process --> Ghent
 
-**Not finalized. Add your topics here.**
-
 ### Bielefeld
 
  - Central CRIS system which will manage the publications
