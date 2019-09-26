@@ -10,6 +10,7 @@ Place: https://meet.jit.si/LibreCat
 - Long-term roadmap
    - Splitting of the LibreCat front-end into a seperate project
    - Splitting of the file processing in a seperate process --> Ghent
+   - MySQL -> Postgres
 - Short-term roadmap
    - Docker --> Bielefeld
    - Demo of Kibana/LibreCat interaction --> Bielefeld
