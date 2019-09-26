@@ -5,18 +5,28 @@ Time 15:00 - 16:00
 
 Place: https://meet.jit.si/LibreCat
 
+## Call highlights
+
+- We keep a monthly call every month
+- Tentative technical meeting in December or January in Bielefeld
+- Next meeting 31 october 2019 15:00
+- Homework: 
+   - Start working on short term and show progress next time
+
 ## Agenda
 
 - Long-term roadmap
-   - Splitting of the LibreCat front-end into a seperate project
+   - Splitting of the LibreCat front-end into a separate project
    - MySQL -> Postgres
    - Form generation replacement
+   - Splitting of the file processing in a separate process --> Ghent
 - Short-term roadmap
    - Docker --> Bielefeld
    - Demo of Kibana/LibreCat interaction --> Bielefeld
    - Audit by default --> Ghent
    - MD5 checksums by default --> Ghent
-   - Splitting of the file processing in a seperate process --> Ghent
+   - Start investigate how to:
+        - Splitting of the file processing in a seperate process --> Ghent
 
 **Not finalized. Add your topics here.**
 
