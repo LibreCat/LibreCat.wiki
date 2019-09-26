@@ -9,7 +9,6 @@ Place: https://meet.jit.si/LibreCat
 
 - Long-term roadmap
    - Splitting of the LibreCat front-end into a seperate project
-   - Splitting of the file processing in a seperate process --> Ghent
    - MySQL -> Postgres
    - Form generation replacement
 - Short-term roadmap
@@ -17,6 +16,7 @@ Place: https://meet.jit.si/LibreCat
    - Demo of Kibana/LibreCat interaction --> Bielefeld
    - Audit by default --> Ghent
    - MD5 checksums by default --> Ghent
+   - Splitting of the file processing in a seperate process --> Ghent
 
 **Not finalized. Add your topics here.**
 
