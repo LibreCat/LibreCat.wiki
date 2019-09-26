@@ -8,7 +8,7 @@ Place: https://meet.jit.si/LibreCat
 ## Agenda
 
 - Long-term roadmap
-- short-term roadmap
+- Short-term roadmap
 
 
 **Not finalized. Add your topics here.**
