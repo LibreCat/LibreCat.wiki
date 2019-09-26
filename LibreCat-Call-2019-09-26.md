@@ -10,6 +10,7 @@ Place: https://meet.jit.si/LibreCat
 - We keep a monthly call every month
 - Tentative technical meeting in December or January in Bielefeld
 - Next meeting 31 october 2019 15:00
+- Fill in doodle: https://doodle.com/poll/2kpe7x4x7gudhhif
 - Homework: 
    - Start working on short term and show progress next time
 
