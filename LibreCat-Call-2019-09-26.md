@@ -11,6 +11,7 @@ Place: https://meet.jit.si/LibreCat
    - Splitting of the LibreCat front-end into a seperate project
    - Splitting of the file processing in a seperate process --> Ghent
    - MySQL -> Postgres
+   - Form generation replacement
 - Short-term roadmap
    - Docker --> Bielefeld
    - Demo of Kibana/LibreCat interaction --> Bielefeld
