@@ -22,7 +22,7 @@ Run the following command to import the Elasticsearch public GPG key into rpm:
 
 Create a new yum repository for ElasticSearch:
 
-    sudo cat > /etc/yum.repos.d/elasticsearch-.repo <<EOF
+    sudo cat > /etc/yum.repos.d/elasticsearch-6.repo <<EOF
     [elasticsearch-6.x]
     name=Elasticsearch repository for 6.x packages
     baseurl=https://artifacts.elastic.co/packages/6.x/yum
