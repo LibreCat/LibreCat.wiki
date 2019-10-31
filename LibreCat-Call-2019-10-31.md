@@ -13,3 +13,5 @@ Place: https://meet.jit.si/LibreCat
 
 ## Call highlights
 
+Vitali Peil
+Patrick Hochstenbach
