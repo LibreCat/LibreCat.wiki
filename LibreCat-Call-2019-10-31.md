@@ -9,6 +9,7 @@ Place: https://meet.jit.si/LibreCat
 
  - Version 2.0.2 release
  - Gearman
+ - Demo: Statistics with Kibana
 
 ## Call highlights
 
