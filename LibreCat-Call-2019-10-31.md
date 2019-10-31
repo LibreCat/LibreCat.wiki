@@ -1,1 +1,14 @@
-TODO
+
+LibreCat web call.
+
+Time 15:00 - 16:00
+
+Place: https://meet.jit.si/LibreCat
+
+## Agenda
+
+ - Version 2.0.2 release
+ - Gearman
+
+## Call highlights
+
