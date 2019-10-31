@@ -58,7 +58,7 @@
   * [[20160704-Workshop-Ghent]]
   * [[20160704-Architecture-Layers]]
 * Monthly Calls
-  * [[LibreCat-Call 2019-10-31]]
+  * [[LibreCat-Call-2019-10-31]]
   * [[LibreCat-Call-2019-09-26]]
   * [[LibreCat-Call-2019-08-29]]
 * Previous versions
