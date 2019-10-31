@@ -13,5 +13,11 @@ Place: https://meet.jit.si/LibreCat
 
 ## Call highlights
 
+* Updates on start worker/message queue updates by Nicolas Steenlant
+* Demo of the Kibana by Vitali , Vitali will share screenshots
+* Next meeting 28 november 2019 15:00
+
+Attendents:
+
 - Vitali Peil 
 - Patrick Hochstenbach
