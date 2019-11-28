@@ -17,7 +17,7 @@ Place: https://meet.jit.si/LibreCat
 * Demo of the Kibana by Vitali , Vitali will share screenshots
 * Next meeting 28 november 2019 15:00
 
-Attendents:
+Attendants:
 
 - Vitali Peil 
 - Patrick Hochstenbach
