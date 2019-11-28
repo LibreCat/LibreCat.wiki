@@ -24,3 +24,10 @@ Place: https://meet.jit.si/LibreCat
 - New scenario in Ghent for using LibreCat as master/thesis database?
 - We will meet next time in January 22-23-24 in Bielefeld in the LibreCat Workshop
    - Patrick will present something on Long Term Preservation (and maybe IIIF) in a 30-60 min talk
+
+Attendents:
+
+- Vitali Peil
+- Nicolas Steenlant
+- Jochen Schirrwagen
+- Patrick Hochstenbach
