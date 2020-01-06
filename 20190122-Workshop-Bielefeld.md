@@ -2,8 +2,8 @@
 
 ## Date
 
-Wednesday Januari 22 , 13:00  - 18:00
-Thursday November 23 ,  09:00 - 15:00
+Wednesday Januari 22 2020 , 13:00  - 18:00
+Thursday Januari 23 2020 ,  09:00 - 15:00
 
 ## Location
 
