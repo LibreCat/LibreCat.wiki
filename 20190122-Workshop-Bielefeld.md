@@ -13,11 +13,13 @@ Universitätsstr. 25
 
 # Participants
 
-- Vitali Peil
-- Petra Kohorst
+- Snorri Briem
+- Kevin Carnes
 - Nicolas Steenlant
 - Nicolas Franck
 - Patrick Hochstenbach
+- Petra Kohorst
+- Vitali Peil
 
 # Preliminary topics for the meeting
 
