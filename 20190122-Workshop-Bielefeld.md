@@ -7,7 +7,9 @@ Thursday November 23 ,  09:00 - 15:30
 
 ## Location
 
-Bielefeld University
+Room L3-108 in the main building of the university
+Universitätsstr. 25
+33615 Bielefeld
 
 # Participants
 
@@ -19,7 +21,14 @@ Bielefeld University
 
 # Preliminary topics for the meeting
 
-- Future of LibreCat project
+### General
+- Roadmap for the LibreCat software
+- Discussion of unsolved issues
+- Hands-on-Programming
+- Protocols for next generation repositories
+
+
+### UGent
 - Dancer out an Mojolicious in?
 - File Server abstration into a seperate Mojolicious process
 - Gearman out Minion on
