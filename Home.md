@@ -50,7 +50,7 @@
   * [[Testing]]
   * [[Workers]]
 * Events
-  * [[20190122-Workshop-Bielefeld]]
+  * [[20120122-Workshop-Bielefeld]]
   * [[20181112-Workshop-Gent]]
   * [[20180313-Workshop-Bielefeld]]
   * [[20170913-Workshop-Ghent]]
