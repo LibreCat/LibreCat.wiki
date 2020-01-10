@@ -2,8 +2,9 @@
 
 ## Date
 
-Wednesday Januari 22 2020 , 13:00  - 18:00
-Thursday Januari 23 2020 ,  09:00 - 15:00
+Wednesday January 22 2020 , 13:00  - 18:00
+
+Thursday January 23 2020 ,  09:00 - 15:00
 
 ## Location
 
@@ -31,9 +32,12 @@ Universitätsstr. 25
 
 
 ### UGent
-- Dancer out an Mojolicious in?
-- File Server abstration into a seperate Mojolicious process
-- Gearman out Minion on
+- Dancer out, and Mojolicious in?
+- File Server abstraction into a seperate Mojolicious process
+- Gearman out, Minion on
 - MySQL support out and default PostgreSQL
 - SWORD/JSON support?
  
+### UBielefeld
+- CRIS integration; LibreCat architecture?
+- Integration with publication router DeepGreen
