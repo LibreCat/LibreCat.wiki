@@ -41,3 +41,4 @@ Universitätsstr. 25
 ### UBielefeld
 - CRIS integration; LibreCat architecture?
 - Integration with publication router DeepGreen
+- Full ORCID-Sync
