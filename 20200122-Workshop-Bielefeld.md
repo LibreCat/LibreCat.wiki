@@ -27,6 +27,8 @@ Location: tba.
 - Patrick Hochstenbach
 - Petra Kohorst
 - Vitali Peil
+- Jochen Schirrwagen
+- Friedrich Summann
 
 # Preliminary topics for the meeting
 
