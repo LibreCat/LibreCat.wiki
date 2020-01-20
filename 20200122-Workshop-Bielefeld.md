@@ -12,6 +12,12 @@ Room L3-108 in the main building of the university
 Universitätsstr. 25
 33615 Bielefeld
 
+## Social Event
+
+Wednesday January 22, 19-ish
+
+Location: tba.
+
 # Participants
 
 - Snorri Briem
@@ -42,3 +48,4 @@ Universitätsstr. 25
 - CRIS integration; LibreCat architecture?
 - Integration with publication router DeepGreen
 - Full ORCID-Sync
+- Support different contributor roles
