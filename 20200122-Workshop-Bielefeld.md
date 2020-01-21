@@ -45,6 +45,7 @@ Location: tba.
 - Gearman out, Minion on
 - MySQL support out and default PostgreSQL
 - SWORD/JSON support?
+- introduce new routes for (new) forms
  
 ### UBielefeld
 - CRIS integration; LibreCat architecture?
