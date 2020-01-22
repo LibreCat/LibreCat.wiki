@@ -16,7 +16,7 @@ Universitätsstr. 25
 
 Wednesday January 22, 19-ish
 
-Location: tba.
+Location: [Kuyu](https://www.restaurant-kuyu.de/)
 
 # Participants
 
