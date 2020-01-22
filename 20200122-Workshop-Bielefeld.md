@@ -52,3 +52,10 @@ Location: [Kuyu](https://www.restaurant-kuyu.de/)
 - Integration with publication router DeepGreen
 - Full ORCID-Sync
 - Support different contributor roles
+
+### Agenda for Thursday
+
+- document code chunks to improve w.r.t file handling
+- polish existing PRs and probably merge them
+- TODO-list for the coming months
+- Start documention version 3.x (t.b.a)
