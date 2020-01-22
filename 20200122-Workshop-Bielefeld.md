@@ -14,7 +14,7 @@ Universitätsstr. 25
 
 ## Social Event
 
-Wednesday January 22, 19-ish
+Wednesday January 22, 19:00
 
 Location: [Kuyu](https://www.restaurant-kuyu.de/)
 
