@@ -2,4 +2,4 @@ The LibreCat developers are available on the Slack platform: https://librecat.sl
 
 We have monthly meetings at: https://meet.jit.si/LibreCat
 
-[[LibreCat Call 2019-08-29]]
+Join our mailing list https://lists.uni-bielefeld.de/mailman2/cgi/unibi/listinfo/librecat-dev
