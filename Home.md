@@ -66,3 +66,4 @@
 * Previous versions
   * [[1.X.X (Nora) | Version 1.X.X]]
 * [[LibreCat in the Wild]]
+* [[Nice-to-have]]
