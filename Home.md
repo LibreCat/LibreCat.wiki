@@ -17,6 +17,7 @@
 * [[Authentication]]
 * [[Citation Style Language]]
 * [[Command Line Tools]]
+* [[REST API]]
 * Customization
   * [[Layers]]
   * [[Hooks]]
