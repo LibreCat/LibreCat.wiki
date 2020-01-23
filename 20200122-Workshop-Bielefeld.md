@@ -55,7 +55,7 @@ Location: [Kuyu](https://www.restaurant-kuyu.de/)
 
 ### Agenda for Thursday
 
-- document code chunks to improve w.r.t file handling
+- document code chunks to improve w.r.t file handling: [[Code chunks for files]]
 - polish existing PRs and probably merge them
-- TODO-list for the coming months
+- [[Todo list 2020]]
 - Start documention version 3.x (t.b.a)
