@@ -4,3 +4,4 @@
 * display nested structure from Zip
 * generating cover sheets
 * support ORCID for external authors
+* update frontend
