@@ -1,2 +1,2 @@
-- support contributor roles
+- support contributor roles, casrai credit
 
