@@ -1,5 +1,7 @@
 - https://pub.uni-bielefeld.de/ - LibreCat at Bielefeld University , Bielefeld, Germany
 - https://biblio.ugent.be/ -  LibreCat at Ghent University , Ghent , Belgium
+- https://sharedcanvas.be/ - LibreCat for IIIF collections in Belgium, hosted by Ghent University , Ghent , Belgium
+- (non public website) - LibreCat as dark archive for data sets, hosted by Ghent University , Ghent , Belgium
 - https://pub.cshl.rule.edu.kh/ - LibreCat at University of Law and Economics, Phnom Penh, Cambodia
 - https://ris.uni-paderborn.de/ - LibreCat at Paderborn University, Paderborn, Germany
 - https://www.th-owl.de/elsa/ - LibreCat at TH OWL, Lemgo, Germany
