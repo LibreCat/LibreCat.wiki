@@ -2,7 +2,7 @@ LibreCat exposes an internal REST api for CRUD processes.
 
 # Configuration
 
-Before using this api one needs to configure an autorization header. In your `config/catmandu.local.yml` set the token_secret
+Before using this api one needs to configure an autorization header. In your `config/catmandu.local.yml` set the token_secret (add some random string or import some string from https://onlinerandomtools.com/generate-random-string):
 
 ```yaml
 api:
