@@ -1,0 +1,2 @@
+- https://pub.uni-bielefeld.de/ - LibreCat at Bielefeld University
+- https://biblio.ugent.be/ -  LibreCat at Ghent University
