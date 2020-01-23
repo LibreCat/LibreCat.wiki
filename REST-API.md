@@ -18,3 +18,6 @@ $ bin/librecat token encode
 
 and use the result as an Autorization header in all your requests.
 
+# Endpoint
+
+The endpoint of the api is `/api/v1`.
