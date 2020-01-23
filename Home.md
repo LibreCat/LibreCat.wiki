@@ -65,3 +65,4 @@
   * [[LibreCat-Call-2019-08-29]]
 * Previous versions
   * [[1.X.X (Nora) | Version 1.X.X]]
+* [[LibreCat in the Wild]]
