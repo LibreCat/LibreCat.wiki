@@ -1,3 +1,5 @@
 - https://pub.uni-bielefeld.de/ - LibreCat at Bielefeld University , Bielefeld, Germany
 - https://biblio.ugent.be/ -  LibreCat at Ghent University , Ghent , Belgium
 - https://pub.cshl.rule.edu.kh/ - LibreCat at University of Law and Economics, Phnom Penh, Cambodia
+- https://ris.uni-paderborn.de/ - LibreCat at Paderborn University
+- https://www.th-owl.de/elsa/ - LibreCat at TH OWL
