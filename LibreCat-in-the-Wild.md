@@ -3,3 +3,4 @@
 - https://pub.cshl.rule.edu.kh/ - LibreCat at University of Law and Economics, Phnom Penh, Cambodia
 - https://ris.uni-paderborn.de/ - LibreCat at Paderborn University
 - https://www.th-owl.de/elsa/ - LibreCat at TH OWL
+- https://research-explorer.app.ist.ac.at/ - LibreCat at IST Austria
