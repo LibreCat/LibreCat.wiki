@@ -5,3 +5,4 @@
 * generating cover sheets
 * support ORCID for external authors
 * update frontend
+* support mass edits
