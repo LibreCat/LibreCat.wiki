@@ -59,3 +59,18 @@ Location: [Kuyu](https://www.restaurant-kuyu.de/)
 - polish existing PRs and probably merge them
 - [[Todo list 2020]]
 - Start documention version 3.x (Pebbles)
+
+# Results + Agreements
+
+- Further new developments will be made using Mojolicious code. We keep the current backend function like it is.
+- We work on separating the front-end from the back-end into a separate project.
+- Version 3 (Pebbles) we be launched in Q2 with:
+    - PostGres as default
+    - Minion instead of Gearman
+    - Mojolious in place for future development
+- Roles and usersids should be encoded in the token (example will be made available)
+- ORCID sync will be part of the main code
+- File upload and permanent file storage needs to be rewritten
+- OpenAIRE4 defaults need to be more general
+- Put author roles with CASRAI vocabulary in the main code
+- Transform all editors, translators, etc into the correct CASRAI enhanced author(role)
