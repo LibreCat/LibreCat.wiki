@@ -7,7 +7,8 @@ To be able to compile LibreCat and run the system some RPM packages are require,
 with the 'yum' command:
 
     sudo yum groupinstall -y "Development Tools"
-    sudo yum install -y epel-release expat-devel expat openssl-devel openssl libxml2 libxml2-devel \
+    sudo yum install -y epel-release
+    sudo yum install -y expat-devel expat openssl-devel openssl libxml2 libxml2-devel \
                      automake libxslt libxslt-devel gdbm gdbm-devel ImageMagick ghostscript \
                      libgearman libgearman-devel gearmand java-1.8.0-openjdk \
                      mariadb mariadb-server mariadb-devel mariadb-libs mailx
