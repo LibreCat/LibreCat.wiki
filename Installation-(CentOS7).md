@@ -53,8 +53,8 @@ Make sure the ElasticSearch service starts at boot time and is up and running:
 Install the MySQL database and set an administrative password:
 
     sudo /bin/systemctl daemon-reload
-    sudo /bin/systemctl enable mysqld
-    sudo /bin/systemctl start mysqld
+    sudo /bin/systemctl enable mariadb
+    sudo /bin/systemctl start mariadb
     sudo mysql_secure_installation
 
 Reset the 'root' password for MariaDB. Don't remove the 'anonymous' user. Disallow remote 'root' login. Don't remove the 'test' database. Reload the privileges table.
