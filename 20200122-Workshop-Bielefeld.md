@@ -69,7 +69,8 @@ Location: [Kuyu](https://www.restaurant-kuyu.de/)
     - Minion instead of Gearman
     - Mojolious in place for future development
 - Roles and usersids should be encoded in the token (example will be made available)
-- ORCID sync will be part of the main code
+- Generic/reusable ORCID code will be moved to WWW::ORCID
+    - Any code that requires payed subscriptions will be moved to a layer or new project
 - File upload and permanent file storage needs to be rewritten
 - OpenAIRE4 defaults need to be more general
 - Put author roles with CASRAI vocabulary in the main code
