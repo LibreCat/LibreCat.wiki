@@ -14,10 +14,19 @@ Afterwards, to generate the actual `Authorization` header run the following comm
 
 ```
 $ bin/librecat token encode
+eyJhbGciOiJIUzUxMiJ9.e30.fcd2bqHkWn_ku_NU8moorb1wJ877-tCiYEVb6gQCs585Z4OKq_utm1DeF5uFX6pdFXp6V6m6u3kClf8qgJhOEw
 ```
 
-and use the result as an Autorization header in all your requests.
+and use the result as an Autorization header in all your requests:
+
+````
+Autorization: Bearer eyJhbGciOiJIUzUxMiJ9.e30.fcd2bqHkWn_ku_NU8moorb1wJ877-tCiYEVb6gQCs585Z4OKq_utm1DeF5uFX6pdFXp6V6m6u3kClf8qgJhOEw
+```
 
 # Endpoint
 
 The endpoint of the api is `/api/v1`.
+
+# Documentation
+
+See: https://jsonapi.org/format/#crud-creating
