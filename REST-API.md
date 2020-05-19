@@ -30,11 +30,10 @@ Autorization: Bearer eyJhbGciOiJIUzUxMiJ9.e30.fcd2bqHkWn_ku_NU8moorb1wJ877-tCiYE
 
 # Endpoint
 
-The endpoint of the api is `/api/v1`.
+- The endpoint of the api is `/api/v1`.
+- All requests sound send a HTTP header `Accept: application/vnd.api+json`
 
-# Documentation
-
-## Routes
+# Routes
 
 ### /publication
 
