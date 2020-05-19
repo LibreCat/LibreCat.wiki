@@ -34,4 +34,38 @@ The endpoint of the api is `/api/v1`.
 
 # Documentation
 
+## Routes
+
+### /publication
+
+#### Get a JSON record of a publication
+
+```
+GET /api/v1/publication/{ID}
+```
+
+### /project
+
+#### Get a JSON record of a project
+
+```
+GET /api/v1/project/{ID}
+```
+
+### /department
+
+#### Get a JSON record of a publication
+
+```
+GET /api/v1/department/{ID}
+```
+
+### /user
+
+#### Get a JSON record of a publication
+
+```
+GET /api/v1/user/{ID}
+```
+
 See: https://jsonapi.org/format/#crud-creating
