@@ -60,6 +60,7 @@
   * [[20160704-Workshop-Ghent]]
   * [[20160704-Architecture-Layers]]
 * Monthly Calls
+  * [[LibreCat-Call-2020-08-24]]
   * [[LibreCat-Call-2020-03-26]]
   * [[LibreCat-Meeting-2020-01-22| 20200122-Workshop-Bielefeld]]
   * [[LibreCat-Call-2019-11-28]]
