@@ -1,4 +1,4 @@
-LibreCat exposes an internal REST api for CRUD processes.
+LibreCat exposes an internal REST api for CRUD processes. This code is still **experimental** and subject to change.
 
 # Configuration
 
