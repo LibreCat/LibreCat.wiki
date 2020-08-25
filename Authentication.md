@@ -1,5 +1,36 @@
-Authentication in LibreCat is done via a sequence of authentication methods configured by the 'authentication' key found
-in the file 'config/catmandu.local.yml' (it is highly **recommended** to use the [[Layers]] feature when creating local settings):
+Authentication in LibreCat is a proces in two parts:
+
+1) The user login should exist in the local database. 
+2) The user password should match one of the configured authentication mechanisms.
+
+To get authentication working a first task is to create user records via the *admin* interface in the web forms, our uploading
+user records via the command line. 
+
+For instance, to upload one or more user records via the command line a YAML input file can be used:
+
+```
+$ cat /tmp/users.yml
+---
+account_status: active
+first_name: John F.
+full_name: Kennedy, John F.
+last_name: Kennedy
+login: john
+---
+account_status: active
+first_name: Natalie
+full_name: Portman, Natalie
+last_name: Portman
+login: natalie
+...
+$ bin/librecat user add /tmp/users.yml
+```
+
+When users exist they can have a password authentication via multiple mechanism. By default the LibreCat configuration gives
+an example how a password can be checked via the configuration file, the internal user database, or an LDAP query. But, also
+Single-Signon methods can be used (see: SSO).
+
+Check the 'authentication' key found in the file 'config/catmandu.local.yml' (it is highly **recommended** to use the [[Layers]] feature when creating local settings):
 
 ```(yaml)
 authentication:
