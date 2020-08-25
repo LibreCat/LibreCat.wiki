@@ -18,7 +18,7 @@ json_api_v1:
 Afterwards, to generate the actual `Authorization` header run the following command:
 
 ```
-# This is a JWT payload token that can execute all the REST command on all record models
+# This is an empty JWT payload token that can allows all the REST command on all models
 $ cat /tmp/all.yml
 ---{}
 ...
@@ -72,6 +72,7 @@ nbf: 1598357197
 exp: 1756123597
 iss: einstein@library.institution.org
 sub: customer@department.institution.org
+...
 ```
 
 # Endpoint
