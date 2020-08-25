@@ -53,7 +53,7 @@ By changing the JWT payload one can limit the records that can be accesed:
 - **exp** [integer] a Unix epoch time as maximum life time of a JWT token (e.g. use https://www.epochconverter.com/ to create this number)
 - **nbf** [integer] a Unix epoch time as minimum time before the JWT is not valid
 - **iss** [stringoruri] a string or uri that describes who issued the JWT payload (e.g. "einstein@library.institution.org")
-- **sub** [srtingoruri] a string or uti that describes for whom the JWT payload is created (e.g. "customer@department.institution.org")
+- **sub** [stringoruri] a string or uri that describes for whom the JWT payload is created (e.g. "customer@department.institution.org")
 
 Example JWT Yaml payload that allows all actions only in the publication with id=99 not before 2020-08-25 and not after 2025-08-25, the
 iss and sub is medadata
