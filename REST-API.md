@@ -18,14 +18,24 @@ json_api_v1:
 Afterwards, to generate the actual `Authorization` header run the following command:
 
 ```
-$ bin/librecat token encode
-eyJhbGciOiJIUzUxMiJ9.e30.fcd2bqHkWn_ku_NU8moorb1wJ877-tCiYEVb6gQCs585Z4OKq_utm1DeF5uFX6pdFXp6V6m6u3kClf8qgJhOEw
+# This is a JWT payload token that can execute all the REST command on all record models
+$ cat /tmp/all.yml
+---{}
+...
+$ bin/librecat jwt_payload add /tmp/all.yml
+---
+_id: 436a7370-e6c8-11ea-8ba3-906ee9944264
+date_created: 2020-08-25T11:43:58Z
+date_updated: 2020-08-25T11:43:58Z
+...
+$ bin/librecat jwt_payload encode 436a7370-e6c8-11ea-8ba3-906ee9944264
+eyJhbGciOiJIUzUxMiJ9.eyJkYXRlX2NyZWF0ZWQiOiIyMDIwLTA4LTI1VDExOjQzOjU4WiIsImRhdGVfdXBkYXRlZCI6IjIwMjAtMDgtMjVUMTE6NDM6NThaIiwiX2lkIjoiNDM2YTczNzAtZTZjOC0xMWVhLThiYTMtOTA2ZWU5OTQ0MjY0In0.8BN6QgMFxrfP0LDHpC1PKwpVgZJRo6-UwhJxqhvJGOmKq4hdzhjA2rd2of2HAK32Jg65dZoxQGFc8XbmuZoIdQ
 ```
 
 and use the result as an Autorization header in all your requests:
 
 ```
-Autorization: Bearer eyJhbGciOiJIUzUxMiJ9.e30.fcd2bqHkWn_ku_NU8moorb1wJ877-tCiYEVb6gQCs585Z4OKq_utm1DeF5uFX6pdFXp6V6m6u3kClf8qgJhOEw
+Autorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJkYXRlX2NyZWF0ZWQiOiIyMDIwLTA4LTI1VDExOjQzOjU4WiIsImRhdGVfdXBkYXRlZCI6IjIwMjAtMDgtMjVUMTE6NDM6NThaIiwiX2lkIjoiNDM2YTczNzAtZTZjOC0xMWVhLThiYTMtOTA2ZWU5OTQ0MjY0In0.8BN6QgMFxrfP0LDHpC1PKwpVgZJRo6-UwhJxqhvJGOmKq4hdzhjA2rd2of2HAK32Jg65dZoxQGFc8XbmuZoIdQ
 ```
 
 # Endpoint
