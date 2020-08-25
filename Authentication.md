@@ -101,5 +101,32 @@ For testing purposes you can also pass the parameters on the command line, for a
 $ bin/authentication_admin.pl --package=LibreCat::Auth::LDAP --param host=ldaps://ldaps.ugent.be --param password='********'  --param search_filter='(uid=%s)' --param search_base='dc=ugent, dc=be' --param search_attr=dn --param base='********' --param auth_base=ugentID=%s,ou=people,dc=UGent,dc=be -p einstein
 ```
 
-## Nested directories
-In a deeply nested tree (for example) the examples above won't work, since you can't use `auth_base` in a form like `ugentID=%s,ou=people,dc=UGent,dc=be`since you can't be sure at which level you have to put the user name into. To solve this problem you can search for the attribute which contains the `dn` by specifyngt the `search_attr` to be `entryDn`. Then it should be sufficient to set `auth_base` to `%s`.  Don't get fooled by the [documentation](http://search.cpan.org/~gbarr/perl-ldap/lib/Net/LDAP/FAQ.pod#Where_is_an_entry's_name_held?) of the Perl LDAP module, you can get the DN of en entry by asking for the `entryDn` attribute.
+# SSO
+
+LibreCat has basic support for Single-Signon authentication. The local user database still needs to be created, but the password will be checked
+by an external website.
+
+To activate the SSO feature edit the `config.yml` file (it is highly **recommended** to use the [[Layers]] feature when creating local settings).
+Add a section `auth_sso` and `session_sso` which looks like:
+
+```
+# SSO Login
+auth_sso:
+  - path: '/librecat/auth/cas'
+    class: auth-sso-link-cas
+    i18n: login_with_cas
+    package: CAS
+    options:
+      cas_url: "https://login.ugent.be"
+      authorization_path: '/librecat/auth/authorize'
+
+session_sso:
+  - path: '/librecat/auth/authorize'
+    package: Simple
+    options:
+      success_path: '/librecat'
+```
+
+The `cas_url` should be set to your local CAS application. Also probably one needs to register the local server at the CAS registry (this depends 
+how your local computing department allows services to use CAS authentication). When these settings are active, and the LibreCat is rebooted
+a new link will be added to the librecat login page to authenticate via CAS.
