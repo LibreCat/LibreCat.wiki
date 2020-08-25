@@ -38,6 +38,42 @@ and use the result as an Autorization header in all your requests:
 Autorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJkYXRlX2NyZWF0ZWQiOiIyMDIwLTA4LTI1VDExOjQzOjU4WiIsImRhdGVfdXBkYXRlZCI6IjIwMjAtMDgtMjVUMTE6NDM6NThaIiwiX2lkIjoiNDM2YTczNzAtZTZjOC0xMWVhLThiYTMtOTA2ZWU5OTQ0MjY0In0.8BN6QgMFxrfP0LDHpC1PKwpVgZJRo6-UwhJxqhvJGOmKq4hdzhjA2rd2of2HAK32Jg65dZoxQGFc8XbmuZoIdQ
 ```
 
+# Restrict access
+
+By changing the JWT payload one can limit the records that can be accesed:
+
+- **action** [array] optional containing zero or more of "show", "create", "update", "index" or "patch"
+     - *show* allows records to be displayed
+     - *create* allows records to be added
+     - *update* allows records to be updated
+     - *index* allows records to be listed
+     - *patch* allows single fields to be patched
+- **model* [string] optional containing a limit on the single model that can be accessed
+- **cql** [string] optional a selection of records in the model that can be accessed
+- **exp** [integer] a Unix epoch time as maximum life time of a JWT token (e.g. use https://www.epochconverter.com/ to create this number)
+- **nbf** [integer] a Unix epoch time as minimum time before the JWT is not valid
+- **iss** [stringoruri] a string or uri that describes who issued the JWT payload (e.g. "einstein@library.institution.org")
+- **sub** [srtingoruri] a string or uti that describes for whom the JWT payload is created (e.g. "customer@department.institution.org")
+
+Example JWT Yaml payload that allows all actions only in the publication with id=99 not before 2020-08-25 and not after 2025-08-25, the
+iss and sub is medadata
+
+```
+---
+action: 
+    - show
+    - create
+    - update
+    - index
+    - patch
+model: publication
+cql: "id=99"
+nbf: 1598357197
+exp: 1756123597
+iss: einstein@library.institution.org
+sub: customer@department.institution.org
+```
+
 # Endpoint
 
 - The endpoint of the api is `/api/v1`.
