@@ -48,7 +48,7 @@ By changing the JWT payload one can limit the records that can be accesed:
      - *update* allows records to be updated
      - *index* allows records to be listed
      - *patch* allows single fields to be patched
-- **model* [string] optional containing a limit on the single model that can be accessed
+- **model** [string] optional containing a limit on the single model that can be accessed
 - **cql** [string] optional a selection of records in the model that can be accessed
 - **exp** [integer] a Unix epoch time as maximum life time of a JWT token (e.g. use https://www.epochconverter.com/ to create this number)
 - **nbf** [integer] a Unix epoch time as minimum time before the JWT is not valid
