@@ -2,7 +2,7 @@ LibreCat exposes an internal REST api for CRUD processes. This code is still **e
 
 # Configuration
 
-Before using this api one needs to configure an autorization header. In your `config/catmandu.local.yml` set the token_secret (add some random string or import some string from https://onlinerandomtools.com/generate-random-string):
+Before using this api one needs to configure an authorization header. In your `config/catmandu.local.yml` set the token_secret (add some random string or import some string from https://onlinerandomtools.com/generate-random-string):
 
 ```yaml
 json_api_v1:
@@ -32,10 +32,10 @@ $ bin/librecat jwt_payload encode 436a7370-e6c8-11ea-8ba3-906ee9944264
 eyJhbGciOiJIUzUxMiJ9.eyJkYXRlX2NyZWF0ZWQiOiIyMDIwLTA4LTI1VDExOjQzOjU4WiIsImRhdGVfdXBkYXRlZCI6IjIwMjAtMDgtMjVUMTE6NDM6NThaIiwiX2lkIjoiNDM2YTczNzAtZTZjOC0xMWVhLThiYTMtOTA2ZWU5OTQ0MjY0In0.8BN6QgMFxrfP0LDHpC1PKwpVgZJRo6-UwhJxqhvJGOmKq4hdzhjA2rd2of2HAK32Jg65dZoxQGFc8XbmuZoIdQ
 ```
 
-and use the result as an Autorization header in all your requests:
+and use the result as an Authorization header in all your requests:
 
 ```
-Autorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJkYXRlX2NyZWF0ZWQiOiIyMDIwLTA4LTI1VDExOjQzOjU4WiIsImRhdGVfdXBkYXRlZCI6IjIwMjAtMDgtMjVUMTE6NDM6NThaIiwiX2lkIjoiNDM2YTczNzAtZTZjOC0xMWVhLThiYTMtOTA2ZWU5OTQ0MjY0In0.8BN6QgMFxrfP0LDHpC1PKwpVgZJRo6-UwhJxqhvJGOmKq4hdzhjA2rd2of2HAK32Jg65dZoxQGFc8XbmuZoIdQ
+Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJkYXRlX2NyZWF0ZWQiOiIyMDIwLTA4LTI1VDExOjQzOjU4WiIsImRhdGVfdXBkYXRlZCI6IjIwMjAtMDgtMjVUMTE6NDM6NThaIiwiX2lkIjoiNDM2YTczNzAtZTZjOC0xMWVhLThiYTMtOTA2ZWU5OTQ0MjY0In0.8BN6QgMFxrfP0LDHpC1PKwpVgZJRo6-UwhJxqhvJGOmKq4hdzhjA2rd2of2HAK32Jg65dZoxQGFc8XbmuZoIdQ
 ```
 
 # Restrict access
