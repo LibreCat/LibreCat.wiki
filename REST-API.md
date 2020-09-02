@@ -20,7 +20,8 @@ Afterwards, to generate the actual `Authorization` header run the following comm
 ```
 # This is an empty JWT payload token that can allows all the REST command on all models
 $ cat /tmp/all.yml
----{}
+---
+{}
 ...
 $ bin/librecat jwt_payload add /tmp/all.yml
 ---
