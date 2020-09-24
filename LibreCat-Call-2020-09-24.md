@@ -10,3 +10,5 @@ Place: https://meet.jit.si/LibreCat
 - Docker
 
 ## Call highlights
+
+- Bielefeld will go into production with version 2.0.3
