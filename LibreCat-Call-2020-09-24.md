@@ -7,5 +7,6 @@ Place: https://meet.jit.si/LibreCat
 ## Agenda
 
 - Local news from Bielefeld, Gent
+- Docker
 
 ## Call highlights
