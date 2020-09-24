@@ -12,3 +12,5 @@ Place: https://meet.jit.si/LibreCat
 ## Call highlights
 
 - Bielefeld will go into production with version 2.0.3
+- Data Vault and S3
+- Docker image pr/Docker
