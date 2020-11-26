@@ -6,7 +6,7 @@ Place: https://uni-bielefeld.zoom.us/j/96580717521
 
 ## Postponed
 
-The call will be on Thursday 2020-12-04 same time
+The call will be on Thursday 2020-12-04 11:00-12:00
  
 ## Agenda
 
