@@ -2,7 +2,7 @@ LibreCat web call.
 
 Time 15:00 - 16:00
 
-Place: https://uni-bielefeld.zoom.us/j/96580717521
+Place: https://teamconf.uni-bielefeld.de/librecat
 
 ## Postponed
 
