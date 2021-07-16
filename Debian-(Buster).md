@@ -265,11 +265,11 @@ Clone the CSL repository and build a new docker image:
 
 Start the CSL docker image:
 
-    # docker run -d -p 8085:8085 -t myciteproc
+    # docker run -d -p 127.0.0.1:8085:8085 -t myciteproc
 
 Or, start it automatically at boot time:
 
-    # docker run --restart=always -d -p 8085:8085 -t myciteproc
+    # docker run --restart=always -d -p 127.0.0.1:8085:8085 -t myciteproc
 
 Test if the CSL processor is running:
 
