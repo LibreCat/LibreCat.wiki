@@ -1,4 +1,4 @@
-The existing data schema is defined in the `catmandu.schemas.yml` file. The schemas belows contains the following entities: award, publication, researcher, department, project, research group. All provides data types reflect the input validation of the web forms and should be treated as a "loose", "good enough" validation when the web forms are a free text field and as a strict, exact validation when the forms use a selection.
+The existing data schema is defined in the `catmandu.schemas.yml` file. The schemas below contains the following entities: `award, publication, researcher, department, project, research group`. All provided data types reflect the input validation of the web forms and should be treated as a "loose", "good enough" validation when the web forms are a free text field and as a "strict", "exact" validation when the forms use a selection.
 
 Use the command line tool 'bin/librecat' to generate this documentation:
 
